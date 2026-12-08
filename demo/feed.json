@@ -26,6 +26,301 @@
       "saved": false
     },
     {
+      "id": "1974",
+      "title": {
+        "zh": "0.176.0-alpha.38",
+        "en": "0.176.0-alpha.38"
+      },
+      "summary": {
+        "zh": "Release 0.176.0-alpha.38",
+        "en": "Release 0.176.0-alpha.38"
+      },
+      "title_zh": "0.176.0-alpha.38",
+      "title_en": "0.176.0-alpha.38",
+      "summary_zh": "Release 0.176.0-alpha.38",
+      "summary_en": "Release 0.176.0-alpha.38",
+      "title_text": "0.176.0-alpha.38",
+      "summary_text": "Release 0.176.0-alpha.38",
+      "source_id": "10",
+      "source_name": "openai/codex releases",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38",
+      "published_at": "2026-12-08T01:17:11.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "1975",
+      "title": {
+        "zh": "Workflow SDK adds durable rate limits",
+        "en": "Workflow SDK adds durable rate limits"
+      },
+      "summary": {
+        "zh": "The Workflow SDK now has experimental_rateLimit() , which lets you control how often your workflows call an API, a model provider, or anything else you put behind a key. Every run in a project and environment shares the key's limit, so a thousand runs started at once stay under it instead of all firing together. The m…",
+        "en": "The Workflow SDK now has experimental_rateLimit() , which lets you control how often your workflows call an API, a model provider, or anything else you put behind a key. Every run in a project and environment shares the key's limit, so a thousand runs started at once stay under it instead of all firing together. The m…"
+      },
+      "title_zh": "Workflow SDK adds durable rate limits",
+      "title_en": "Workflow SDK adds durable rate limits",
+      "summary_zh": "The Workflow SDK now has experimental_rateLimit() , which lets you control how often your workflows call an API, a model provider, or anything else you put behind a key. Every run in a project and environment shares the key's limit, so a thousand runs started at once stay under it instead of all firing together. The m…",
+      "summary_en": "The Workflow SDK now has experimental_rateLimit() , which lets you control how often your workflows call an API, a model provider, or anything else you put behind a key. Every run in a project and environment shares the key's limit, so a thousand runs started at once stay under it instead of all firing together. The m…",
+      "title_text": "Workflow SDK adds durable rate limits",
+      "summary_text": "The Workflow SDK now has experimental_rateLimit() , which lets you control how often your workflows call an API, a model provider, or anything else you put behind a key. Every run in a project and environment shares the key's limit, so a thousand runs started at once stay under it instead of all firing together. The m…",
+      "source_id": "7",
+      "source_name": "Vercel Blog",
+      "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+      "published_at": "2026-12-08T01:00:00.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "1976",
+      "title": {
+        "zh": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+        "en": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)"
+      },
+      "summary": {
+        "zh": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, bo…",
+        "en": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, bo…"
+      },
+      "title_zh": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "title_en": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "summary_zh": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, bo…",
+      "summary_en": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, bo…",
+      "title_text": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "summary_text": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, bo…",
+      "source_id": "2",
+      "source_name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "published_at": "2026-12-07T23:57:32.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "1977",
+      "title": {
+        "zh": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+        "en": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs"
+      },
+      "summary": {
+        "zh": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+        "en": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t..."
+      },
+      "title_zh": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "title_en": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "summary_zh": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+      "summary_en": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+      "title_text": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "summary_text": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+      "source_id": "6",
+      "source_name": "Latent Space",
+      "url": "https://latent.space/p/multiply/",
+      "published_at": "2026-12-07T22:44:03.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "1978",
+      "title": {
+        "zh": "0.176.0-alpha.37",
+        "en": "0.176.0-alpha.37"
+      },
+      "summary": {
+        "zh": "Release 0.176.0-alpha.37",
+        "en": "Release 0.176.0-alpha.37"
+      },
+      "title_zh": "0.176.0-alpha.37",
+      "title_en": "0.176.0-alpha.37",
+      "summary_zh": "Release 0.176.0-alpha.37",
+      "summary_en": "Release 0.176.0-alpha.37",
+      "title_text": "0.176.0-alpha.37",
+      "summary_text": "Release 0.176.0-alpha.37",
+      "source_id": "10",
+      "source_name": "openai/codex releases",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.37",
+      "published_at": "2026-12-07T22:42:28.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "1979",
+      "title": {
+        "zh": "A web app for running live transcription through Cohere Transcribe 2",
+        "en": "A web app for running live transcription through Cohere Transcribe 2"
+      },
+      "summary": {
+        "zh": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on…",
+        "en": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on…"
+      },
+      "title_zh": "A web app for running live transcription through Cohere Transcribe 2",
+      "title_en": "A web app for running live transcription through Cohere Transcribe 2",
+      "summary_zh": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on…",
+      "summary_en": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on…",
+      "title_text": "A web app for running live transcription through Cohere Transcribe 2",
+      "summary_text": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on…",
+      "source_id": "2",
+      "source_name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "published_at": "2026-12-07T21:46:56.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "1980",
+      "title": {
+        "zh": "0.176.0-alpha.36",
+        "en": "0.176.0-alpha.36"
+      },
+      "summary": {
+        "zh": "Release 0.176.0-alpha.36",
+        "en": "Release 0.176.0-alpha.36"
+      },
+      "title_zh": "0.176.0-alpha.36",
+      "title_en": "0.176.0-alpha.36",
+      "summary_zh": "Release 0.176.0-alpha.36",
+      "summary_en": "Release 0.176.0-alpha.36",
+      "title_text": "0.176.0-alpha.36",
+      "summary_text": "Release 0.176.0-alpha.36",
+      "source_id": "10",
+      "source_name": "openai/codex releases",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.36",
+      "published_at": "2026-12-07T20:24:30.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "1981",
+      "title": {
+        "zh": "Join Google and Kaggle’s new AI Evaluation Intensive",
+        "en": "Join Google and Kaggle’s new AI Evaluation Intensive"
+      },
+      "summary": {
+        "zh": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+        "en": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
+      },
+      "title_zh": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "title_en": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary_zh": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "summary_en": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "title_text": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary_text": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "source_id": "9",
+      "source_name": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "published_at": "2026-12-07T18:00:00.000Z",
+      "tags": [
+        "Developer tools",
+        "AI",
+        "Gemini models",
+        "Google Cloud"
+      ],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "1982",
+      "title": {
+        "zh": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+        "en": "Copilot Fusion: #1 among coding agents, at one-third the cost"
+      },
+      "summary": {
+        "zh": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
+        "en": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog ."
+      },
+      "title_zh": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "title_en": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "summary_zh": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
+      "summary_en": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
+      "title_text": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "summary_text": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
+      "source_id": "5",
+      "source_name": "GitHub AI & ML",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "published_at": "2026-12-07T16:54:29.000Z",
+      "tags": [
+        "AI & ML"
+      ],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "1983",
+      "title": {
+        "zh": "0.176.0-alpha.35",
+        "en": "0.176.0-alpha.35"
+      },
+      "summary": {
+        "zh": "Release 0.176.0-alpha.35",
+        "en": "Release 0.176.0-alpha.35"
+      },
+      "title_zh": "0.176.0-alpha.35",
+      "title_en": "0.176.0-alpha.35",
+      "summary_zh": "Release 0.176.0-alpha.35",
+      "summary_en": "Release 0.176.0-alpha.35",
+      "title_text": "0.176.0-alpha.35",
+      "summary_text": "Release 0.176.0-alpha.35",
+      "source_id": "10",
+      "source_name": "openai/codex releases",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.35",
+      "published_at": "2026-12-07T14:16:38.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "1984",
+      "title": {
+        "zh": "0.176.0-alpha.34",
+        "en": "0.176.0-alpha.34"
+      },
+      "summary": {
+        "zh": "Release 0.176.0-alpha.34",
+        "en": "Release 0.176.0-alpha.34"
+      },
+      "title_zh": "0.176.0-alpha.34",
+      "title_en": "0.176.0-alpha.34",
+      "summary_zh": "Release 0.176.0-alpha.34",
+      "summary_en": "Release 0.176.0-alpha.34",
+      "title_text": "0.176.0-alpha.34",
+      "summary_text": "Release 0.176.0-alpha.34",
+      "source_id": "10",
+      "source_name": "openai/codex releases",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.34",
+      "published_at": "2026-12-07T13:05:51.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "1985",
+      "title": {
+        "zh": "0.176.0-alpha.33",
+        "en": "0.176.0-alpha.33"
+      },
+      "summary": {
+        "zh": "Release 0.176.0-alpha.33",
+        "en": "Release 0.176.0-alpha.33"
+      },
+      "title_zh": "0.176.0-alpha.33",
+      "title_en": "0.176.0-alpha.33",
+      "summary_zh": "Release 0.176.0-alpha.33",
+      "summary_en": "Release 0.176.0-alpha.33",
+      "title_text": "0.176.0-alpha.33",
+      "summary_text": "Release 0.176.0-alpha.33",
+      "source_id": "10",
+      "source_name": "openai/codex releases",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.33",
+      "published_at": "2026-12-07T10:57:11.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
       "id": "1965",
       "title": {
         "zh": "0.176.0-alpha.32",
@@ -44,7 +339,7 @@
       "source_id": "10",
       "source_name": "openai/codex releases",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.32",
-      "published_at": "2026-12-07T08:34:46.000Z",
+      "published_at": "2026-12-07T08:40:35.000Z",
       "tags": [],
       "read_at": null,
       "saved": false
@@ -74,6 +369,30 @@
       "saved": false
     },
     {
+      "id": "1986",
+      "title": {
+        "zh": "datasette-llm 0.3a0",
+        "en": "datasette-llm 0.3a0"
+      },
+      "summary": {
+        "zh": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed wha…",
+        "en": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed wha…"
+      },
+      "title_zh": "datasette-llm 0.3a0",
+      "title_en": "datasette-llm 0.3a0",
+      "summary_zh": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed wha…",
+      "summary_en": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed wha…",
+      "title_text": "datasette-llm 0.3a0",
+      "summary_text": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed wha…",
+      "source_id": "2",
+      "source_name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "published_at": "2026-12-07T07:03:41.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
       "id": "1967",
       "title": {
         "zh": "LLM UI Smells & How to Avoid Them",
@@ -93,6 +412,30 @@
       "source_name": "Simon Willison",
       "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
       "published_at": "2026-12-07T05:33:18.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "1987",
+      "title": {
+        "zh": "Stream a Vercel Sandbox desktop to your browser or chat client",
+        "en": "Stream a Vercel Sandbox desktop to your browser or chat client"
+      },
+      "summary": {
+        "zh": "You can now stream the desktop of a Vercel Sandbox to your browser or chat client with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control the remote desktop from your computer, watch your agent control it …",
+        "en": "You can now stream the desktop of a Vercel Sandbox to your browser or chat client with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control the remote desktop from your computer, watch your agent control it …"
+      },
+      "title_zh": "Stream a Vercel Sandbox desktop to your browser or chat client",
+      "title_en": "Stream a Vercel Sandbox desktop to your browser or chat client",
+      "summary_zh": "You can now stream the desktop of a Vercel Sandbox to your browser or chat client with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control the remote desktop from your computer, watch your agent control it …",
+      "summary_en": "You can now stream the desktop of a Vercel Sandbox to your browser or chat client with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control the remote desktop from your computer, watch your agent control it …",
+      "title_text": "Stream a Vercel Sandbox desktop to your browser or chat client",
+      "summary_text": "You can now stream the desktop of a Vercel Sandbox to your browser or chat client with screen-relay , an open-source tool from Vercel Labs. Anything displayed on the desktop streams live, like a browser, Blender, a game, or a terminal. You can control the remote desktop from your computer, watch your agent control it …",
+      "source_id": "7",
+      "source_name": "Vercel Blog",
+      "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+      "published_at": "2026-12-07T05:00:00.000Z",
       "tags": [],
       "read_at": null,
       "saved": false
@@ -146,49 +489,25 @@
       "saved": false
     },
     {
-      "id": "1970",
+      "id": "1988",
       "title": {
-        "zh": "0.176.0-alpha.28",
-        "en": "0.176.0-alpha.28"
+        "zh": "Harness Adapters for All, Now!",
+        "en": "Harness Adapters for All, Now!"
       },
       "summary": {
-        "zh": "Release 0.176.0-alpha.28",
-        "en": "Release 0.176.0-alpha.28"
+        "zh": "",
+        "en": ""
       },
-      "title_zh": "0.176.0-alpha.28",
-      "title_en": "0.176.0-alpha.28",
-      "summary_zh": "Release 0.176.0-alpha.28",
-      "summary_en": "Release 0.176.0-alpha.28",
-      "title_text": "0.176.0-alpha.28",
-      "summary_text": "Release 0.176.0-alpha.28",
-      "source_id": "10",
-      "source_name": "openai/codex releases",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28",
-      "published_at": "2026-12-07T00:05:27.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1971",
-      "title": {
-        "zh": "0.176.0-alpha.27",
-        "en": "0.176.0-alpha.27"
-      },
-      "summary": {
-        "zh": "Release 0.176.0-alpha.27",
-        "en": "Release 0.176.0-alpha.27"
-      },
-      "title_zh": "0.176.0-alpha.27",
-      "title_en": "0.176.0-alpha.27",
-      "summary_zh": "Release 0.176.0-alpha.27",
-      "summary_en": "Release 0.176.0-alpha.27",
-      "title_text": "0.176.0-alpha.27",
-      "summary_text": "Release 0.176.0-alpha.27",
-      "source_id": "10",
-      "source_name": "openai/codex releases",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.27",
-      "published_at": "2026-12-06T21:54:49.000Z",
+      "title_zh": "Harness Adapters for All, Now!",
+      "title_en": "Harness Adapters for All, Now!",
+      "summary_zh": "",
+      "summary_en": "",
+      "title_text": "Harness Adapters for All, Now!",
+      "summary_text": "",
+      "source_id": "8",
+      "source_name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "published_at": "2026-12-07T00:00:00.000Z",
       "tags": [],
       "read_at": null,
       "saved": false
@@ -242,121 +561,25 @@
       "saved": false
     },
     {
-      "id": "1963",
-      "title": {
-        "zh": "0.176.0-alpha.26",
-        "en": "0.176.0-alpha.26"
-      },
-      "summary": {
-        "zh": "Release 0.176.0-alpha.26",
-        "en": "Release 0.176.0-alpha.26"
-      },
-      "title_zh": "0.176.0-alpha.26",
-      "title_en": "0.176.0-alpha.26",
-      "summary_zh": "Release 0.176.0-alpha.26",
-      "summary_en": "Release 0.176.0-alpha.26",
-      "title_text": "0.176.0-alpha.26",
-      "summary_text": "Release 0.176.0-alpha.26",
-      "source_id": "10",
-      "source_name": "openai/codex releases",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26",
-      "published_at": "2026-12-06T18:35:08.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1956",
-      "title": {
-        "zh": "0.176.0-alpha.25",
-        "en": "0.176.0-alpha.25"
-      },
-      "summary": {
-        "zh": "Release 0.176.0-alpha.25",
-        "en": "Release 0.176.0-alpha.25"
-      },
-      "title_zh": "0.176.0-alpha.25",
-      "title_en": "0.176.0-alpha.25",
-      "summary_zh": "Release 0.176.0-alpha.25",
-      "summary_en": "Release 0.176.0-alpha.25",
-      "title_text": "0.176.0-alpha.25",
-      "summary_text": "Release 0.176.0-alpha.25",
-      "source_id": "10",
-      "source_name": "openai/codex releases",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25",
-      "published_at": "2026-12-06T07:37:08.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
       "id": "1964",
       "title": {
         "zh": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
         "en": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026"
       },
       "summary": {
-        "zh": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
-        "en": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th..."
+        "zh": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+        "en": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th..."
       },
       "title_zh": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
       "title_en": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-      "summary_zh": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
-      "summary_en": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+      "summary_zh": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+      "summary_en": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
       "title_text": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-      "summary_text": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+      "summary_text": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
       "source_id": "6",
       "source_name": "Latent Space",
       "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
       "published_at": "2026-12-06T05:37:01.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1958",
-      "title": {
-        "zh": "0.176.0-alpha.24",
-        "en": "0.176.0-alpha.24"
-      },
-      "summary": {
-        "zh": "Release 0.176.0-alpha.24",
-        "en": "Release 0.176.0-alpha.24"
-      },
-      "title_zh": "0.176.0-alpha.24",
-      "title_en": "0.176.0-alpha.24",
-      "summary_zh": "Release 0.176.0-alpha.24",
-      "summary_en": "Release 0.176.0-alpha.24",
-      "title_text": "0.176.0-alpha.24",
-      "summary_text": "Release 0.176.0-alpha.24",
-      "source_id": "10",
-      "source_name": "openai/codex releases",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.24",
-      "published_at": "2026-12-06T04:50:57.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1959",
-      "title": {
-        "zh": "0.176.0-alpha.23",
-        "en": "0.176.0-alpha.23"
-      },
-      "summary": {
-        "zh": "Release 0.176.0-alpha.23",
-        "en": "Release 0.176.0-alpha.23"
-      },
-      "title_zh": "0.176.0-alpha.23",
-      "title_en": "0.176.0-alpha.23",
-      "summary_zh": "Release 0.176.0-alpha.23",
-      "summary_en": "Release 0.176.0-alpha.23",
-      "title_text": "0.176.0-alpha.23",
-      "summary_text": "Release 0.176.0-alpha.23",
-      "source_id": "10",
-      "source_name": "openai/codex releases",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.23",
-      "published_at": "2026-12-06T02:38:26.000Z",
       "tags": [],
       "read_at": null,
       "saved": false
@@ -772,15 +995,15 @@
         "en": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt"
       },
       "summary": {
-        "zh": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
-        "en": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica..."
+        "zh": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+        "en": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica..."
       },
       "title_zh": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
       "title_en": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "summary_zh": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
-      "summary_en": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+      "summary_zh": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+      "summary_en": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
       "title_text": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "summary_text": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+      "summary_text": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
       "source_id": "6",
       "source_name": "Latent Space",
       "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
@@ -972,15 +1195,15 @@
         "en": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI"
       },
       "summary": {
-        "zh": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
-        "en": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s..."
+        "zh": "When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+        "en": "When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s..."
       },
       "title_zh": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
       "title_en": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
-      "summary_zh": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
-      "summary_en": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+      "summary_zh": "When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+      "summary_en": "When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
       "title_text": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
-      "summary_text": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+      "summary_text": "When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
       "source_id": "6",
       "source_name": "Latent Space",
       "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
@@ -1066,6 +1289,30 @@
       "tags": [
         "Startup"
       ],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "1989",
+      "title": {
+        "zh": "Vercel Drains can now deliver logs, traces, and analytics to Amazon S3",
+        "en": "Vercel Drains can now deliver logs, traces, and analytics to Amazon S3"
+      },
+      "summary": {
+        "zh": "Vercel Drains can now deliver all seven of its data types directly to Amazon S3 without an additional forwarder. Previously, only Audit Logs supported S3 as a destination. The seven data types are: Logs and Traces Web Analytics events and Speed Insights datapoints AI Gateway traces of model requests Connect events Aud…",
+        "en": "Vercel Drains can now deliver all seven of its data types directly to Amazon S3 without an additional forwarder. Previously, only Audit Logs supported S3 as a destination. The seven data types are: Logs and Traces Web Analytics events and Speed Insights datapoints AI Gateway traces of model requests Connect events Aud…"
+      },
+      "title_zh": "Vercel Drains can now deliver logs, traces, and analytics to Amazon S3",
+      "title_en": "Vercel Drains can now deliver logs, traces, and analytics to Amazon S3",
+      "summary_zh": "Vercel Drains can now deliver all seven of its data types directly to Amazon S3 without an additional forwarder. Previously, only Audit Logs supported S3 as a destination. The seven data types are: Logs and Traces Web Analytics events and Speed Insights datapoints AI Gateway traces of model requests Connect events Aud…",
+      "summary_en": "Vercel Drains can now deliver all seven of its data types directly to Amazon S3 without an additional forwarder. Previously, only Audit Logs supported S3 as a destination. The seven data types are: Logs and Traces Web Analytics events and Speed Insights datapoints AI Gateway traces of model requests Connect events Aud…",
+      "title_text": "Vercel Drains can now deliver logs, traces, and analytics to Amazon S3",
+      "summary_text": "Vercel Drains can now deliver all seven of its data types directly to Amazon S3 without an additional forwarder. Previously, only Audit Logs supported S3 as a destination. The seven data types are: Logs and Traces Web Analytics events and Speed Insights datapoints AI Gateway traces of model requests Connect events Aud…",
+      "source_id": "7",
+      "source_name": "Vercel Blog",
+      "url": "https://vercel.com/changelog/vercel-drains-can-now-deliver-logs-traces-and-analytics-to-amazon-s3",
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "tags": [],
       "read_at": null,
       "saved": false
     },
@@ -1734,256 +1981,6 @@
       "source_name": "Simon Willison",
       "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
       "published_at": "2026-12-02T23:59:03.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1853",
-      "title": {
-        "zh": "datasette 1.0a47",
-        "en": "datasette 1.0a47"
-      },
-      "summary": {
-        "zh": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns…",
-        "en": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns…"
-      },
-      "title_zh": "datasette 1.0a47",
-      "title_en": "datasette 1.0a47",
-      "summary_zh": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns…",
-      "summary_en": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns…",
-      "title_text": "datasette 1.0a47",
-      "summary_text": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns…",
-      "source_id": "2",
-      "source_name": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
-      "published_at": "2026-12-02T20:09:05.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1854",
-      "title": {
-        "zh": "The demand for frontier intelligence",
-        "en": "The demand for frontier intelligence"
-      },
-      "summary": {
-        "zh": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-        "en": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
-      },
-      "title_zh": "The demand for frontier intelligence",
-      "title_en": "The demand for frontier intelligence",
-      "summary_zh": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "summary_en": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "title_text": "The demand for frontier intelligence",
-      "summary_text": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "source_id": "3",
-      "source_name": "OpenAI Blog",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "published_at": "2026-12-02T20:00:00.000Z",
-      "tags": [
-        "Research"
-      ],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1855",
-      "title": {
-        "zh": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-        "en": "How Leave a Nest’s CIO caught an outdated slide with his dot"
-      },
-      "summary": {
-        "zh": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-        "en": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
-      },
-      "title_zh": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "title_en": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "summary_zh": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "summary_en": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "title_text": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "summary_text": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "source_id": "3",
-      "source_name": "OpenAI Blog",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "published_at": "2026-12-02T20:00:00.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1857",
-      "title": {
-        "zh": "How do you build securely when AI is writing more of the code?",
-        "en": "How do you build securely when AI is writing more of the code?"
-      },
-      "summary": {
-        "zh": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
-        "en": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog ."
-      },
-      "title_zh": "How do you build securely when AI is writing more of the code?",
-      "title_en": "How do you build securely when AI is writing more of the code?",
-      "summary_zh": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
-      "summary_en": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
-      "title_text": "How do you build securely when AI is writing more of the code?",
-      "summary_text": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
-      "source_id": "5",
-      "source_name": "GitHub AI & ML",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-      "published_at": "2026-12-02T18:30:34.000Z",
-      "tags": [
-        "Security",
-        "Application security",
-        "application security"
-      ],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1860",
-      "title": {
-        "zh": "Vercel MCP can now run AI Gateway models",
-        "en": "Vercel MCP can now run AI Gateway models"
-      },
-      "summary": {
-        "zh": "You can now use Vercel MCP to run AI Gateway models directly from your agent. Vercel MCP adds four tools: generate_ai_gateway_text sends a conversation to any AI Gateway text model and returns its reply. generate_ai_gateway_image creates up to 4 images from a text prompt, with size, quality, and output format options.…",
-        "en": "You can now use Vercel MCP to run AI Gateway models directly from your agent. Vercel MCP adds four tools: generate_ai_gateway_text sends a conversation to any AI Gateway text model and returns its reply. generate_ai_gateway_image creates up to 4 images from a text prompt, with size, quality, and output format options.…"
-      },
-      "title_zh": "Vercel MCP can now run AI Gateway models",
-      "title_en": "Vercel MCP can now run AI Gateway models",
-      "summary_zh": "You can now use Vercel MCP to run AI Gateway models directly from your agent. Vercel MCP adds four tools: generate_ai_gateway_text sends a conversation to any AI Gateway text model and returns its reply. generate_ai_gateway_image creates up to 4 images from a text prompt, with size, quality, and output format options.…",
-      "summary_en": "You can now use Vercel MCP to run AI Gateway models directly from your agent. Vercel MCP adds four tools: generate_ai_gateway_text sends a conversation to any AI Gateway text model and returns its reply. generate_ai_gateway_image creates up to 4 images from a text prompt, with size, quality, and output format options.…",
-      "title_text": "Vercel MCP can now run AI Gateway models",
-      "summary_text": "You can now use Vercel MCP to run AI Gateway models directly from your agent. Vercel MCP adds four tools: generate_ai_gateway_text sends a conversation to any AI Gateway text model and returns its reply. generate_ai_gateway_image creates up to 4 images from a text prompt, with size, quality, and output format options.…",
-      "source_id": "7",
-      "source_name": "Vercel Blog",
-      "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
-      "published_at": "2026-12-02T17:46:00.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1741",
-      "title": {
-        "zh": "Visual Studio Code 1.149",
-        "en": "Visual Studio Code 1.149"
-      },
-      "summary": {
-        "zh": "Learn what's new in Visual Studio Code 1.149 Read the full article",
-        "en": "Learn what's new in Visual Studio Code 1.149 Read the full article"
-      },
-      "title_zh": "Visual Studio Code 1.149",
-      "title_en": "Visual Studio Code 1.149",
-      "summary_zh": "Learn what's new in Visual Studio Code 1.149 Read the full article",
-      "summary_en": "Learn what's new in Visual Studio Code 1.149 Read the full article",
-      "title_text": "Visual Studio Code 1.149",
-      "summary_text": "Learn what's new in Visual Studio Code 1.149 Read the full article",
-      "source_id": "1",
-      "source_name": "VS Code Blog",
-      "url": "https://code.visualstudio.com/updates/v1_149",
-      "published_at": "2026-12-02T17:00:00.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1866",
-      "title": {
-        "zh": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-        "en": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
-      },
-      "summary": {
-        "zh": "",
-        "en": ""
-      },
-      "title_zh": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "title_en": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "summary_zh": "",
-      "summary_en": "",
-      "title_text": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "summary_text": "",
-      "source_id": "8",
-      "source_name": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "published_at": "2026-12-02T15:06:47.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1868",
-      "title": {
-        "zh": "Joint statement on transition to post-quantum cryptography",
-        "en": "Joint statement on transition to post-quantum cryptography"
-      },
-      "summary": {
-        "zh": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-        "en": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
-      },
-      "title_zh": "Joint statement on transition to post-quantum cryptography",
-      "title_en": "Joint statement on transition to post-quantum cryptography",
-      "summary_zh": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "summary_en": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "title_text": "Joint statement on transition to post-quantum cryptography",
-      "summary_text": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "source_id": "3",
-      "source_name": "OpenAI Blog",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "published_at": "2026-12-02T08:00:00.000Z",
-      "tags": [
-        "Security"
-      ],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1869",
-      "title": {
-        "zh": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-        "en": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
-      },
-      "summary": {
-        "zh": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-        "en": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
-      },
-      "title_zh": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "title_en": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "summary_zh": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "summary_en": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "title_text": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "summary_text": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "source_id": "3",
-      "source_name": "OpenAI Blog",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "published_at": "2026-12-02T01:05:00.000Z",
-      "tags": [
-        "Company"
-      ],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1807",
-      "title": {
-        "zh": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
-        "en": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?"
-      },
-      "summary": {
-        "zh": "December 1, 2026 — Amazon, the open frontier lab?",
-        "en": "December 1, 2026 — Amazon, the open frontier lab?"
-      },
-      "title_zh": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
-      "title_en": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
-      "summary_zh": "December 1, 2026 — Amazon, the open frontier lab?",
-      "summary_en": "December 1, 2026 — Amazon, the open frontier lab?",
-      "title_text": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
-      "summary_text": "December 1, 2026 — Amazon, the open frontier lab?",
-      "source_id": "6",
-      "source_name": "Latent Space",
-      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
-      "published_at": "2026-12-02T00:02:51.000Z",
       "tags": [],
       "read_at": null,
       "saved": false
