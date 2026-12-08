@@ -18,16 +18,95 @@
   "items": [
     {
       "rank": 1,
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "topics": [
+        "browser",
+        "chrome",
+        "chrome-devtools",
+        "debugging",
+        "devtools",
+        "mcp",
+        "mcp-server",
+        "puppeteer"
+      ],
+      "stars": 62143,
+      "stars_delta": 348,
+      "forks": 5258,
+      "forks_delta": 57,
+      "html_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
+      "purpose": {
+        "zh": "Chrome DevTools for coding agents",
+        "en": "Chrome DevTools for coding agents"
+      },
+      "strengths": {
+        "zh": "Chrome DevTools for agents Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Prot…",
+        "en": "Chrome DevTools for agents Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Prot…"
+      },
+      "innovations": {
+        "zh": "…formance analysis. [Tool reference][tool-reference] [CLI][cli] [Skills][skills] [Changelog][changelog] [Contributing][contributing] [Troubleshooting][troubleshooting] [Design Principles][design-principles] Key features - Get perfo…",
+        "en": "…formance analysis. [Tool reference][tool-reference] [CLI][cli] [Skills][skills] [Changelog][changelog] [Contributing][contributing] [Troubleshooting][troubleshooting] [Design Principles][design-principles] Key features - Get perfo…"
+      },
+      "purpose_zh": "Chrome DevTools for coding agents",
+      "purpose_en": "Chrome DevTools for coding agents",
+      "strengths_zh": "Chrome DevTools for agents Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Prot…",
+      "strengths_en": "Chrome DevTools for agents Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Prot…",
+      "innovations_zh": "…formance analysis. [Tool reference][tool-reference] [CLI][cli] [Skills][skills] [Changelog][changelog] [Contributing][contributing] [Troubleshooting][troubleshooting] [Design Principles][design-principles] Key features - Get perfo…",
+      "innovations_en": "…formance analysis. [Tool reference][tool-reference] [CLI][cli] [Skills][skills] [Changelog][changelog] [Contributing][contributing] [Troubleshooting][troubleshooting] [Design Principles][design-principles] Key features - Get perfo…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 2,
+      "full_name": "helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "language": "Go",
+      "topics": [
+        "chart",
+        "charts",
+        "cncf",
+        "helm",
+        "kubernetes"
+      ],
+      "stars": 30691,
+      "stars_delta": 60,
+      "forks": 7989,
+      "forks_delta": 0,
+      "html_url": "https://github.com/helm/helm",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
+      "purpose": {
+        "zh": "The Kubernetes Package Manager",
+        "en": "The Kubernetes Package Manager"
+      },
+      "strengths": {
+        "zh": "Helm Helm is a tool for managing Charts. Charts are packages of pre-configured Kubernetes resources. Use Helm to: - Find and use popular software packaged as Helm Charts to run in Kubernetes - Share your own applications as Helm C…",
+        "en": "Helm Helm is a tool for managing Charts. Charts are packages of pre-configured Kubernetes resources. Use Helm to: - Find and use popular software packaged as Helm Charts to run in Kubernetes - Share your own applications as Helm C…"
+      },
+      "innovations": {
+        "zh": "…basket Helm is a tool that streamlines installing and managing Kubernetes applications. Think of it like apt/yum/homebrew for Kubernetes. - Helm renders your templates and communicates with the Kubernetes API - Helm runs on your l…",
+        "en": "…basket Helm is a tool that streamlines installing and managing Kubernetes applications. Think of it like apt/yum/homebrew for Kubernetes. - Helm renders your templates and communicates with the Kubernetes API - Helm runs on your l…"
+      },
+      "purpose_zh": "The Kubernetes Package Manager",
+      "purpose_en": "The Kubernetes Package Manager",
+      "strengths_zh": "Helm Helm is a tool for managing Charts. Charts are packages of pre-configured Kubernetes resources. Use Helm to: - Find and use popular software packaged as Helm Charts to run in Kubernetes - Share your own applications as Helm C…",
+      "strengths_en": "Helm Helm is a tool for managing Charts. Charts are packages of pre-configured Kubernetes resources. Use Helm to: - Find and use popular software packaged as Helm Charts to run in Kubernetes - Share your own applications as Helm C…",
+      "innovations_zh": "…basket Helm is a tool that streamlines installing and managing Kubernetes applications. Think of it like apt/yum/homebrew for Kubernetes. - Helm renders your templates and communicates with the Kubernetes API - Helm runs on your l…",
+      "innovations_en": "…basket Helm is a tool that streamlines installing and managing Kubernetes applications. Think of it like apt/yum/homebrew for Kubernetes. - Helm renders your templates and communicates with the Kubernetes API - Helm runs on your l…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 3,
       "full_name": "RinDig/icm-architect",
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "topics": [],
-      "stars": 8929,
-      "stars_delta": 1211,
-      "forks": 828,
-      "forks_delta": 130,
+      "stars": 9859,
+      "stars_delta": 930,
+      "forks": 959,
+      "forks_delta": 131,
       "html_url": "https://github.com/RinDig/icm-architect",
-      "snapshot_at": "2026-12-08T02:17:38.948Z",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
       "purpose": {
         "zh": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
         "en": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
@@ -49,77 +128,203 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 2,
-      "full_name": "Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "language": "C++",
-      "topics": [],
-      "stars": 56344,
-      "stars_delta": 1331,
-      "forks": 6533,
-      "forks_delta": 182,
-      "html_url": "https://github.com/Niko1221/Strata",
-      "snapshot_at": "2026-12-08T02:17:38.948Z",
-      "purpose": {
-        "zh": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-        "en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
-      },
-      "strengths": {
-        "zh": "Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and y…",
-        "en": "Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and y…"
-      },
-      "innovations": {
-        "zh": "…ere a compatible model fits. &nbsp; Qwen4-35B-A3B Pack Size Made for --- --- --- Strata Compact 11.49 GB 12 GiB graphics card Strata Balanced 22.64 GB 24 GiB graphics card Strata Ultra 28.08 GB 32 GiB graphics card Unsloth: UD-Q4K…",
-        "en": "…ere a compatible model fits. &nbsp; Qwen4-35B-A3B Pack Size Made for --- --- --- Strata Compact 11.49 GB 12 GiB graphics card Strata Balanced 22.64 GB 24 GiB graphics card Strata Ultra 28.08 GB 32 GiB graphics card Unsloth: UD-Q4K…"
-      },
-      "purpose_zh": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "purpose_en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "strengths_zh": "Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and y…",
-      "strengths_en": "Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and y…",
-      "innovations_zh": "…ere a compatible model fits. &nbsp; Qwen4-35B-A3B Pack Size Made for --- --- --- Strata Compact 11.49 GB 12 GiB graphics card Strata Balanced 22.64 GB 24 GiB graphics card Strata Ultra 28.08 GB 32 GiB graphics card Unsloth: UD-Q4K…",
-      "innovations_en": "…ere a compatible model fits. &nbsp; Qwen4-35B-A3B Pack Size Made for --- --- --- Strata Compact 11.49 GB 12 GiB graphics card Strata Balanced 22.64 GB 24 GiB graphics card Strata Ultra 28.08 GB 32 GiB graphics card Unsloth: UD-Q4K…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 3,
-      "full_name": "bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "topics": [
-        "bitcoin",
-        "c-plus-plus",
-        "cryptocurrency",
-        "cryptography",
-        "p2p"
-      ],
-      "stars": 92083,
-      "stars_delta": 192,
-      "forks": 39854,
-      "forks_delta": 78,
-      "html_url": "https://github.com/bitcoin/bitcoin",
-      "snapshot_at": "2026-12-08T02:17:38.948Z",
-      "purpose": {
-        "zh": "Bitcoin Core integration/staging tree",
-        "en": "Bitcoin Core integration/staging tree"
-      },
-      "strengths": {
-        "zh": "Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin…",
-        "en": "Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin…"
-      },
-      "innovations": {
-        "zh": "…d graphical user interface, which can be optionally built. Further information about Bitcoin Core is available in the doc folder. License ------- Bitcoin Core is released under the terms of the MIT license. See COPYING for more in…",
-        "en": "…d graphical user interface, which can be optionally built. Further information about Bitcoin Core is available in the doc folder. License ------- Bitcoin Core is released under the terms of the MIT license. See COPYING for more in…"
-      },
-      "purpose_zh": "Bitcoin Core integration/staging tree",
-      "purpose_en": "Bitcoin Core integration/staging tree",
-      "strengths_zh": "Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin…",
-      "strengths_en": "Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin…",
-      "innovations_zh": "…d graphical user interface, which can be optionally built. Further information about Bitcoin Core is available in the doc folder. License ------- Bitcoin Core is released under the terms of the MIT license. See COPYING for more in…",
-      "innovations_en": "…d graphical user interface, which can be optionally built. Further information about Bitcoin Core is available in the doc folder. License ------- Bitcoin Core is released under the terms of the MIT license. See COPYING for more in…",
-      "insights_source": "readme-excerpt"
-    },
-    {
       "rank": 4,
+      "full_name": "ruvnet/ruflo",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "language": "TypeScript",
+      "topics": [
+        "agent-memory",
+        "agent-orchestration",
+        "agentic-ai",
+        "agentic-workflow",
+        "ai-agents",
+        "autonomous-agents",
+        "claude",
+        "claude-code",
+        "codex",
+        "hnsw",
+        "mcp",
+        "mcp-server",
+        "multi-agent",
+        "multi-agent-systems",
+        "plugins",
+        "rvf",
+        "swarm",
+        "swarm-intelligence",
+        "typescript",
+        "vector-search"
+      ],
+      "stars": 83310,
+      "stars_delta": 222,
+      "forks": 9852,
+      "forks_delta": 0,
+      "html_url": "https://github.com/ruvnet/ruflo",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
+      "purpose": {
+        "zh": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+        "en": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated"
+      },
+      "strengths": {
+        "zh": "An agent meta-harness for Claude Code and Codex. ruOS Desktop Get ruOS free → · Connect it to ChatGPT or Claude via MCP: https://ruos.cognitum.one/mcp Run your first task Run this in your project folder: Then open Claude Code in t…",
+        "en": "An agent meta-harness for Claude Code and Codex. ruOS Desktop Get ruOS free → · Connect it to ChatGPT or Claude via MCP: https://ruos.cognitum.one/mcp Run your first task Run this in your project folder: Then open Claude Code in t…"
+      },
+      "innovations": {
+        "zh": "…t. Codex and other MCP clients work too: point them at npx -y ruflo@latest mcp start. Check the result. Ask the agent to name the module it chose, show the test it added, and report the test command and result. Review the diff in…",
+        "en": "…t. Codex and other MCP clients work too: point them at npx -y ruflo@latest mcp start. Check the result. Ask the agent to name the module it chose, show the test it added, and report the test command and result. Review the diff in…"
+      },
+      "purpose_zh": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "purpose_en": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "strengths_zh": "An agent meta-harness for Claude Code and Codex. ruOS Desktop Get ruOS free → · Connect it to ChatGPT or Claude via MCP: https://ruos.cognitum.one/mcp Run your first task Run this in your project folder: Then open Claude Code in t…",
+      "strengths_en": "An agent meta-harness for Claude Code and Codex. ruOS Desktop Get ruOS free → · Connect it to ChatGPT or Claude via MCP: https://ruos.cognitum.one/mcp Run your first task Run this in your project folder: Then open Claude Code in t…",
+      "innovations_zh": "…t. Codex and other MCP clients work too: point them at npx -y ruflo@latest mcp start. Check the result. Ask the agent to name the module it chose, show the test it added, and report the test command and result. Review the diff in…",
+      "innovations_en": "…t. Codex and other MCP clients work too: point them at npx -y ruflo@latest mcp start. Check the result. Ask the agent to name the module it chose, show the test it added, and report the test command and result. Review the diff in…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 5,
+      "full_name": "prettier/prettier",
+      "description": "Prettier is an opinionated code formatter.",
+      "language": "JavaScript",
+      "topics": [
+        "angular",
+        "ast",
+        "css",
+        "flow",
+        "formatter",
+        "graphql",
+        "html",
+        "javascript",
+        "json",
+        "jsx",
+        "less",
+        "markdown",
+        "prettier",
+        "printer",
+        "scss",
+        "typescript",
+        "vue",
+        "yaml"
+      ],
+      "stars": 52610,
+      "stars_delta": 17,
+      "forks": 5116,
+      "forks_delta": 0,
+      "html_url": "https://github.com/prettier/prettier",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
+      "purpose": {
+        "zh": "Prettier is an opinionated code formatter.",
+        "en": "Prettier is an opinionated code formatter."
+      },
+      "strengths": {
+        "zh": "Opinionated Code Formatter JavaScript · TypeScript · Flow · JSX · JSON CSS · SCSS · Less HTML · Vue · Angular GraphQL · Markdown · YAML Your favorite language? Intro Prettier is an opinionated code formatter. It enforces a consist…",
+        "en": "Opinionated Code Formatter JavaScript · TypeScript · Flow · JSX · JSON CSS · SCSS · Less HTML · Vue · Angular GraphQL · Markdown · YAML Your favorite language? Intro Prettier is an opinionated code formatter. It enforces a consist…"
+      },
+      "innovations": {
+        "zh": "…an be run in your editor on-save, in a pre-commit hook, or in CI environments to ensure your codebase has a consistent style without devs ever having to post a nit-picky comment on a code review ever again! --- Documentation Insta…",
+        "en": "…an be run in your editor on-save, in a pre-commit hook, or in CI environments to ensure your codebase has a consistent style without devs ever having to post a nit-picky comment on a code review ever again! --- Documentation Insta…"
+      },
+      "purpose_zh": "Prettier is an opinionated code formatter.",
+      "purpose_en": "Prettier is an opinionated code formatter.",
+      "strengths_zh": "Opinionated Code Formatter JavaScript · TypeScript · Flow · JSX · JSON CSS · SCSS · Less HTML · Vue · Angular GraphQL · Markdown · YAML Your favorite language? Intro Prettier is an opinionated code formatter. It enforces a consist…",
+      "strengths_en": "Opinionated Code Formatter JavaScript · TypeScript · Flow · JSX · JSON CSS · SCSS · Less HTML · Vue · Angular GraphQL · Markdown · YAML Your favorite language? Intro Prettier is an opinionated code formatter. It enforces a consist…",
+      "innovations_zh": "…an be run in your editor on-save, in a pre-commit hook, or in CI environments to ensure your codebase has a consistent style without devs ever having to post a nit-picky comment on a code review ever again! --- Documentation Insta…",
+      "innovations_en": "…an be run in your editor on-save, in a pre-commit hook, or in CI environments to ensure your codebase has a consistent style without devs ever having to post a nit-picky comment on a code review ever again! --- Documentation Insta…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 6,
+      "full_name": "fluxcd/flux2",
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "language": "Go",
+      "topics": [
+        "continuous-delivery",
+        "gitops",
+        "gitops-toolkit",
+        "helm",
+        "kubernetes",
+        "kustomize"
+      ],
+      "stars": 8651,
+      "stars_delta": 58,
+      "forks": 864,
+      "forks_delta": 0,
+      "html_url": "https://github.com/fluxcd/flux2",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
+      "purpose": {
+        "zh": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+        "en": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit."
+      },
+      "strengths": {
+        "zh": "Flux version 2 Flux is a tool for keeping Kubernetes clusters in sync with sources of configuration (like Git repositories and OCI artifacts), and automating updates to configuration when there is new code to deploy. Flux version…",
+        "en": "Flux version 2 Flux is a tool for keeping Kubernetes clusters in sync with sources of configuration (like Git repositories and OCI artifacts), and automating updates to configuration when there is new code to deploy. Flux version…"
+      },
+      "innovations": {
+        "zh": "…ersion 2, Flux supports multi-tenancy and support for syncing an arbitrary number of Git repositories, among other long-requested features. Flux v2 is constructed with the GitOps Toolkit, a set of composable APIs and specialized t…",
+        "en": "…ersion 2, Flux supports multi-tenancy and support for syncing an arbitrary number of Git repositories, among other long-requested features. Flux v2 is constructed with the GitOps Toolkit, a set of composable APIs and specialized t…"
+      },
+      "purpose_zh": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "purpose_en": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "strengths_zh": "Flux version 2 Flux is a tool for keeping Kubernetes clusters in sync with sources of configuration (like Git repositories and OCI artifacts), and automating updates to configuration when there is new code to deploy. Flux version…",
+      "strengths_en": "Flux version 2 Flux is a tool for keeping Kubernetes clusters in sync with sources of configuration (like Git repositories and OCI artifacts), and automating updates to configuration when there is new code to deploy. Flux version…",
+      "innovations_zh": "…ersion 2, Flux supports multi-tenancy and support for syncing an arbitrary number of Git repositories, among other long-requested features. Flux v2 is constructed with the GitOps Toolkit, a set of composable APIs and specialized t…",
+      "innovations_en": "…ersion 2, Flux supports multi-tenancy and support for syncing an arbitrary number of Git repositories, among other long-requested features. Flux v2 is constructed with the GitOps Toolkit, a set of composable APIs and specialized t…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 7,
+      "full_name": "rohitg00/ai-engineering-from-scratch",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-engineering",
+        "computer-vision",
+        "course",
+        "deep-learning",
+        "dsh",
+        "from-scratch",
+        "generative-ai",
+        "llm",
+        "machine-learning",
+        "mcp",
+        "python",
+        "rea",
+        "reinforcement-learning",
+        "rust",
+        "transformers",
+        "tutorial",
+        "typescript"
+      ],
+      "stars": 82307,
+      "stars_delta": 219,
+      "forks": 14883,
+      "forks_delta": 0,
+      "html_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
+      "purpose": {
+        "zh": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+        "en": "Learn AI Engineering! Learn it. Build it. Ship it for others."
+      },
+      "strengths": {
+        "zh": "Implement model internals, retrieval pipelines, and agent runtimes. Test them, inspect failures, and keep the code and evaluation results. Start learning · Choose a path · Try a lab · Build a project · Browse the curriculum Free,…",
+        "en": "Implement model internals, retrieval pipelines, and agent runtimes. Test them, inspect failures, and keep the code and evaluation results. Start learning · Choose a path · Try a lab · Build a project · Browse the curriculum Free,…"
+      },
+      "innovations": {
+        "zh": "…into a tutor with one command: Read in your language 🇬🇧 English · 🇨🇳 简体中文 · 🇹🇼 繁體中文（台灣） · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇵🇹 Português · 🇧🇷 Português (Brasil) · 🇪🇸 Español · 🇩🇪 Deutsch · 🇫🇷 Français · 🇮🇹 Italiano · 🇳🇱 N…",
+        "en": "…into a tutor with one command: Read in your language 🇬🇧 English · 🇨🇳 简体中文 · 🇹🇼 繁體中文（台灣） · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇵🇹 Português · 🇧🇷 Português (Brasil) · 🇪🇸 Español · 🇩🇪 Deutsch · 🇫🇷 Français · 🇮🇹 Italiano · 🇳🇱 N…"
+      },
+      "purpose_zh": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "purpose_en": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "strengths_zh": "Implement model internals, retrieval pipelines, and agent runtimes. Test them, inspect failures, and keep the code and evaluation results. Start learning · Choose a path · Try a lab · Build a project · Browse the curriculum Free,…",
+      "strengths_en": "Implement model internals, retrieval pipelines, and agent runtimes. Test them, inspect failures, and keep the code and evaluation results. Start learning · Choose a path · Try a lab · Build a project · Browse the curriculum Free,…",
+      "innovations_zh": "…into a tutor with one command: Read in your language 🇬🇧 English · 🇨🇳 简体中文 · 🇹🇼 繁體中文（台灣） · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇵🇹 Português · 🇧🇷 Português (Brasil) · 🇪🇸 Español · 🇩🇪 Deutsch · 🇫🇷 Français · 🇮🇹 Italiano · 🇳🇱 N…",
+      "innovations_en": "…into a tutor with one command: Read in your language 🇬🇧 English · 🇨🇳 简体中文 · 🇹🇼 繁體中文（台灣） · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇵🇹 Português · 🇧🇷 Português (Brasil) · 🇪🇸 Español · 🇩🇪 Deutsch · 🇫🇷 Français · 🇮🇹 Italiano · 🇳🇱 N…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 8,
       "full_name": "thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
@@ -135,12 +340,12 @@
         "mastra",
         "react"
       ],
-      "stars": 20690,
-      "stars_delta": 908,
-      "forks": 1606,
-      "forks_delta": 111,
+      "stars": 21381,
+      "stars_delta": 691,
+      "forks": 1680,
+      "forks_delta": 74,
       "html_url": "https://github.com/thesysdev/openui",
-      "snapshot_at": "2026-12-08T02:17:38.948Z",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
       "purpose": {
         "zh": "The Open Standard for Generative UI",
         "en": "The Open Standard for Generative UI"
@@ -162,102 +367,95 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 5,
-      "full_name": "Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
+      "rank": 9,
+      "full_name": "elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "language": "Java",
       "topics": [
-        "acme",
-        "agents",
-        "ai-agents",
-        "certificate-management",
-        "devsecops",
-        "environment-variables",
-        "kubernetes",
-        "open-source",
-        "pam",
-        "pki",
-        "postgres",
-        "private-ca",
-        "privileged-access-management",
-        "secret-management",
-        "secret-manager",
-        "secrets",
-        "secrets-management",
-        "security",
-        "security-tools",
-        "vault"
+        "elasticsearch",
+        "java",
+        "search-engine"
       ],
-      "stars": 33108,
-      "stars_delta": 343,
-      "forks": 2921,
-      "forks_delta": 79,
-      "html_url": "https://github.com/Infisical/infisical",
-      "snapshot_at": "2026-12-08T02:17:38.948Z",
+      "stars": 79056,
+      "stars_delta": 71,
+      "forks": 26173,
+      "forks_delta": 0,
+      "html_url": "https://github.com/elastic/elasticsearch",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
       "purpose": {
-        "zh": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-        "en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+        "zh": "Free and Open Source, Distributed, RESTful Search Engine",
+        "en": "Free and Open Source, Distributed, RESTful Search Engine"
       },
       "strengths": {
-        "zh": "The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. Community Infisical Cloud Self-Hosting Docs Website X Hiring (Remote/SF) Introduction I…",
-        "en": "The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. Community Infisical Cloud Self-Hosting Docs Website X Hiring (Remote/SF) Introduction I…"
+        "zh": "= Elasticsearch Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open…",
+        "en": "= Elasticsearch Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open…"
       },
       "innovations": {
-        "zh": "…on to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Features Secrets Management Centralize your application secrets and confi…",
-        "en": "…on to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Features Secrets Management Centralize your application secrets and confi…"
+        "zh": "…lasticsearch include: https://www.elastic.co/search-labs/blog/retrieval-augmented-generation-rag[Retrieval Augmented Generation (RAG)] https://www.elastic.co/search-labs/blog/category/vector-search[Vector search] Full-text search…",
+        "en": "…lasticsearch include: https://www.elastic.co/search-labs/blog/retrieval-augmented-generation-rag[Retrieval Augmented Generation (RAG)] https://www.elastic.co/search-labs/blog/category/vector-search[Vector search] Full-text search…"
       },
-      "purpose_zh": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "purpose_en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "strengths_zh": "The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. Community Infisical Cloud Self-Hosting Docs Website X Hiring (Remote/SF) Introduction I…",
-      "strengths_en": "The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. Community Infisical Cloud Self-Hosting Docs Website X Hiring (Remote/SF) Introduction I…",
-      "innovations_zh": "…on to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Features Secrets Management Centralize your application secrets and confi…",
-      "innovations_en": "…on to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Features Secrets Management Centralize your application secrets and confi…",
+      "purpose_zh": "Free and Open Source, Distributed, RESTful Search Engine",
+      "purpose_en": "Free and Open Source, Distributed, RESTful Search Engine",
+      "strengths_zh": "= Elasticsearch Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open…",
+      "strengths_en": "= Elasticsearch Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open…",
+      "innovations_zh": "…lasticsearch include: https://www.elastic.co/search-labs/blog/retrieval-augmented-generation-rag[Retrieval Augmented Generation (RAG)] https://www.elastic.co/search-labs/blog/category/vector-search[Vector search] Full-text search…",
+      "innovations_en": "…lasticsearch include: https://www.elastic.co/search-labs/blog/retrieval-augmented-generation-rag[Retrieval Augmented Generation (RAG)] https://www.elastic.co/search-labs/blog/category/vector-search[Vector search] Full-text search…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 6,
-      "full_name": "jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "language": "C++",
-      "topics": [],
-      "stars": 4065,
-      "stars_delta": 413,
-      "forks": 786,
-      "forks_delta": 99,
-      "html_url": "https://github.com/jesdga95/basalt",
-      "snapshot_at": "2026-12-08T02:17:38.948Z",
+      "rank": 10,
+      "full_name": "nodejs/node",
+      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "language": "JavaScript",
+      "topics": [
+        "javascript",
+        "js",
+        "linux",
+        "macos",
+        "mit",
+        "node",
+        "nodejs",
+        "runtime",
+        "windows"
+      ],
+      "stars": 123713,
+      "stars_delta": 79,
+      "forks": 37992,
+      "forks_delta": 0,
+      "html_url": "https://github.com/nodejs/node",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
       "purpose": {
-        "zh": "Local inference engine optimized for NVIDIA Blackwell",
-        "en": "Local inference engine optimized for NVIDIA Blackwell"
+        "zh": "Node.js JavaScript runtime ✨🐢🚀✨",
+        "en": "Node.js JavaScript runtime ✨🐢🚀✨"
       },
       "strengths": {
-        "zh": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…",
-        "en": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…"
+        "zh": "Node.js Node.js is an open-source, cross-platform JavaScript runtime environment. For information on using Node.js, see the [Node.js website][]. The Node.js project uses an open governance model. The [OpenJS Foundation][] provides…",
+        "en": "Node.js Node.js is an open-source, cross-platform JavaScript runtime environment. For information on using Node.js, see the [Node.js website][]. The Node.js project uses an open governance model. The [OpenJS Foundation][] provides…"
       },
       "innovations": {
-        "zh": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…",
-        "en": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…"
+        "zh": "…ons and compromise. The TSC reserves the right to limit or block contributors who repeatedly act in ways that discourage, exhaust, or otherwise negatively affect other participants. This project has a [Code of Conduct][]. Table of…",
+        "en": "…ons and compromise. The TSC reserves the right to limit or block contributors who repeatedly act in ways that discourage, exhaust, or otherwise negatively affect other participants. This project has a [Code of Conduct][]. Table of…"
       },
-      "purpose_zh": "Local inference engine optimized for NVIDIA Blackwell",
-      "purpose_en": "Local inference engine optimized for NVIDIA Blackwell",
-      "strengths_zh": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…",
-      "strengths_en": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…",
-      "innovations_zh": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…",
-      "innovations_en": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…",
+      "purpose_zh": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "purpose_en": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "strengths_zh": "Node.js Node.js is an open-source, cross-platform JavaScript runtime environment. For information on using Node.js, see the [Node.js website][]. The Node.js project uses an open governance model. The [OpenJS Foundation][] provides…",
+      "strengths_en": "Node.js Node.js is an open-source, cross-platform JavaScript runtime environment. For information on using Node.js, see the [Node.js website][]. The Node.js project uses an open governance model. The [OpenJS Foundation][] provides…",
+      "innovations_zh": "…ons and compromise. The TSC reserves the right to limit or block contributors who repeatedly act in ways that discourage, exhaust, or otherwise negatively affect other participants. This project has a [Code of Conduct][]. Table of…",
+      "innovations_en": "…ons and compromise. The TSC reserves the right to limit or block contributors who repeatedly act in ways that discourage, exhaust, or otherwise negatively affect other participants. This project has a [Code of Conduct][]. Table of…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 7,
+      "rank": 11,
       "full_name": "magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "topics": [],
-      "stars": 11878,
-      "stars_delta": 1026,
-      "forks": 952,
-      "forks_delta": 0,
+      "stars": 12848,
+      "stars_delta": 970,
+      "forks": 1086,
+      "forks_delta": 134,
       "html_url": "https://github.com/magnitudedev/magnitude",
-      "snapshot_at": "2026-12-08T02:17:38.948Z",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
       "purpose": {
         "zh": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
@@ -279,7 +477,52 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 8,
+      "rank": 12,
+      "full_name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "stars": 9084,
+      "stars_delta": 503,
+      "forks": 1823,
+      "forks_delta": 99,
+      "html_url": "https://github.com/BitterSecurity/Decepticon",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
+      "purpose": {
+        "zh": "Autonomous Hacking Agent for Red Team",
+        "en": "Autonomous Hacking Agent for Red Team"
+      },
+      "strengths": {
+        "zh": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
+        "en": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…"
+      },
+      "innovations": {
+        "zh": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
+        "en": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…"
+      },
+      "purpose_zh": "Autonomous Hacking Agent for Red Team",
+      "purpose_en": "Autonomous Hacking Agent for Red Team",
+      "strengths_zh": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
+      "strengths_en": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
+      "innovations_zh": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
+      "innovations_en": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 13,
       "full_name": "unslothai/unsloth",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
@@ -305,12 +548,12 @@
         "ui",
         "unsloth"
       ],
-      "stars": 82149,
-      "stars_delta": 321,
-      "forks": 7860,
-      "forks_delta": 74,
+      "stars": 82466,
+      "stars_delta": 317,
+      "forks": 7943,
+      "forks_delta": 83,
       "html_url": "https://github.com/unslothai/unsloth",
-      "snapshot_at": "2026-12-08T02:17:38.948Z",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
       "purpose": {
         "zh": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
         "en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
@@ -332,153 +575,268 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 9,
-      "full_name": "jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "language": "Python",
+      "rank": 14,
+      "full_name": "rancher/rancher",
+      "description": "Complete container management platform",
+      "language": "Go",
       "topics": [
-        "apple-silicon",
-        "inference-server",
-        "llm",
-        "macos",
-        "mlx",
-        "openai-api"
+        "cattle",
+        "containers",
+        "docker",
+        "kubernetes",
+        "orchestration",
+        "rancher"
       ],
-      "stars": 25032,
-      "stars_delta": 176,
-      "forks": 2550,
-      "forks_delta": 82,
-      "html_url": "https://github.com/jundot/omlx",
-      "snapshot_at": "2026-12-08T02:17:38.948Z",
-      "purpose": {
-        "zh": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-        "en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
-      },
-      "strengths": {
-        "zh": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…",
-        "en": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…"
-      },
-      "innovations": {
-        "zh": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
-        "en": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…"
-      },
-      "purpose_zh": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "purpose_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "strengths_zh": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…",
-      "strengths_en": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…",
-      "innovations_zh": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
-      "innovations_en": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 10,
-      "full_name": "lukasz-madon/awesome-remote-job",
-      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
-      "language": "",
-      "topics": [
-        "awesome",
-        "awesome-list",
-        "list"
-      ],
-      "stars": 54376,
-      "stars_delta": 1780,
-      "forks": 5263,
+      "stars": 26178,
+      "stars_delta": 58,
+      "forks": 3277,
       "forks_delta": 0,
-      "html_url": "https://github.com/lukasz-madon/awesome-remote-job",
-      "snapshot_at": "2026-12-08T02:17:38.948Z",
+      "html_url": "https://github.com/rancher/rancher",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
       "purpose": {
-        "zh": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
-        "en": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python"
+        "zh": "Complete container management platform",
+        "en": "Complete container management platform"
       },
       "strengths": {
-        "zh": "Awesome Remote Job A curated list of awesome remote working resources. Languages - English (default) - Español - Français - 简体中文 - 日本語 To contribute, click README.md and then the pencil icon. Make your changes and click the \"Propo…",
-        "en": "Awesome Remote Job A curated list of awesome remote working resources. Languages - English (default) - Español - Français - 简体中文 - 日本語 To contribute, click README.md and then the pencil icon. Make your changes and click the \"Propo…"
+        "zh": "Rancher Rancher is an open source container management platform built for organizations that deploy containers in production. Rancher makes it easy to run Kubernetes everywhere, meet IT requirements, and empower DevOps teams. Stab…",
+        "en": "Rancher Rancher is an open source container management platform built for organizations that deploy containers in production. Rancher makes it easy to run Kubernetes everywhere, meet IT requirements, and empower DevOps teams. Stab…"
       },
       "innovations": {
-        "zh": "…- Articles \\& Posts - Videos - Books - Humor - Job boards - Job boards aggregators - Housing - Relocation Incentives - Interviewing - Events - Newsletters - Podcasts - Companies with \"remote DNA\" - Q\\&A - Communities - Conferences…",
-        "en": "…- Articles \\& Posts - Videos - Books - Humor - Job boards - Job boards aggregators - Housing - Relocation Incentives - Interviewing - Events - Newsletters - Podcasts - Companies with \"remote DNA\" - Q\\&A - Communities - Conferences…"
+        "zh": "…he announcements category in our forums, or subscribe to the RSS feed https://forums.suse.com/c/announcements/12.rss. Quick Start sudo docker run -d --restart=unless-stopped -p 80:80 -p 443:443 --privileged rancher/rancher Open yo…",
+        "en": "…he announcements category in our forums, or subscribe to the RSS feed https://forums.suse.com/c/announcements/12.rss. Quick Start sudo docker run -d --restart=unless-stopped -p 80:80 -p 443:443 --privileged rancher/rancher Open yo…"
       },
-      "purpose_zh": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
-      "purpose_en": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
-      "strengths_zh": "Awesome Remote Job A curated list of awesome remote working resources. Languages - English (default) - Español - Français - 简体中文 - 日本語 To contribute, click README.md and then the pencil icon. Make your changes and click the \"Propo…",
-      "strengths_en": "Awesome Remote Job A curated list of awesome remote working resources. Languages - English (default) - Español - Français - 简体中文 - 日本語 To contribute, click README.md and then the pencil icon. Make your changes and click the \"Propo…",
-      "innovations_zh": "…- Articles \\& Posts - Videos - Books - Humor - Job boards - Job boards aggregators - Housing - Relocation Incentives - Interviewing - Events - Newsletters - Podcasts - Companies with \"remote DNA\" - Q\\&A - Communities - Conferences…",
-      "innovations_en": "…- Articles \\& Posts - Videos - Books - Humor - Job boards - Job boards aggregators - Housing - Relocation Incentives - Interviewing - Events - Newsletters - Podcasts - Companies with \"remote DNA\" - Q\\&A - Communities - Conferences…",
+      "purpose_zh": "Complete container management platform",
+      "purpose_en": "Complete container management platform",
+      "strengths_zh": "Rancher Rancher is an open source container management platform built for organizations that deploy containers in production. Rancher makes it easy to run Kubernetes everywhere, meet IT requirements, and empower DevOps teams. Stab…",
+      "strengths_en": "Rancher Rancher is an open source container management platform built for organizations that deploy containers in production. Rancher makes it easy to run Kubernetes everywhere, meet IT requirements, and empower DevOps teams. Stab…",
+      "innovations_zh": "…he announcements category in our forums, or subscribe to the RSS feed https://forums.suse.com/c/announcements/12.rss. Quick Start sudo docker run -d --restart=unless-stopped -p 80:80 -p 443:443 --privileged rancher/rancher Open yo…",
+      "innovations_en": "…he announcements category in our forums, or subscribe to the RSS feed https://forums.suse.com/c/announcements/12.rss. Quick Start sudo docker run -d --restart=unless-stopped -p 80:80 -p 443:443 --privileged rancher/rancher Open yo…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 11,
-      "full_name": "flectar/mail",
-      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-      "language": "Rust",
+      "rank": 15,
+      "full_name": "goharbor/harbor",
+      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "language": "Go",
       "topics": [
-        "android",
-        "caldav",
-        "calendar",
-        "contacts",
-        "cross-platform",
-        "desktop-app",
-        "email",
-        "email-client",
-        "groupware",
-        "imap",
-        "ios",
-        "jmap",
-        "lightweight",
-        "linux",
-        "macos",
-        "mail-client",
-        "rust",
-        "slint",
-        "smtp",
-        "windows"
+        "cloud-native",
+        "cncf",
+        "cncf-project",
+        "container",
+        "container-management",
+        "container-registry",
+        "containers",
+        "docker",
+        "hacktoberfest",
+        "helm",
+        "kubernetes",
+        "registry"
       ],
-      "stars": 3083,
-      "stars_delta": 270,
-      "forks": 250,
+      "stars": 29973,
+      "stars_delta": 22,
+      "forks": 5493,
       "forks_delta": 0,
-      "html_url": "https://github.com/flectar/mail",
-      "snapshot_at": "2026-12-08T02:17:38.948Z",
+      "html_url": "https://github.com/goharbor/harbor",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
       "purpose": {
-        "zh": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-        "en": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle."
+        "zh": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+        "en": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing."
       },
       "strengths": {
-        "zh": "Flectar Mail English · Español · Deutsch · Français · Português (Brasil) · Русский · हिन्दी · العربية · 简体中文 Email, made fast again Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and…",
-        "en": "Flectar Mail English · Español · Deutsch · Français · Português (Brasil) · Русский · हिन्दी · العربية · 简体中文 Email, made fast again Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and…"
+        "zh": "Harbor Community Meeting ------------------ The Harbor Project holds bi-weekly community calls in two different timezones. To join the community calls or to watch previous meeting notes and recordings, please visit the meeting sch…",
+        "en": "Harbor Community Meeting ------------------ The Harbor Project holds bi-weekly community calls in two different timezones. To join the community calls or to watch previous meeting notes and recordings, please visit the meeting sch…"
       },
       "innovations": {
-        "zh": "…ngineered to open instantly, stay responsive, and use a fraction of the memory of a typical web-based mail client. ❓ Why Flectar Mail? Benefit Details --- --- Fast from the first click A native interface and local-first data path…",
-        "en": "…ngineered to open instantly, stay responsive, and use a fraction of the memory of a typical web-based mail client. ❓ Why Flectar Mail? Benefit Details --- --- Fast from the first click A native interface and local-first data path…"
+        "zh": "…binaries. Harbor is an open source trusted cloud native registry project that stores, signs, and scans content. Harbor extends the open source Docker Distribution by adding the functionalities usually required by users such as se…",
+        "en": "…binaries. Harbor is an open source trusted cloud native registry project that stores, signs, and scans content. Harbor extends the open source Docker Distribution by adding the functionalities usually required by users such as se…"
       },
-      "purpose_zh": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-      "purpose_en": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-      "strengths_zh": "Flectar Mail English · Español · Deutsch · Français · Português (Brasil) · Русский · हिन्दी · العربية · 简体中文 Email, made fast again Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and…",
-      "strengths_en": "Flectar Mail English · Español · Deutsch · Français · Português (Brasil) · Русский · हिन्दी · العربية · 简体中文 Email, made fast again Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and…",
-      "innovations_zh": "…ngineered to open instantly, stay responsive, and use a fraction of the memory of a typical web-based mail client. ❓ Why Flectar Mail? Benefit Details --- --- Fast from the first click A native interface and local-first data path…",
-      "innovations_en": "…ngineered to open instantly, stay responsive, and use a fraction of the memory of a typical web-based mail client. ❓ Why Flectar Mail? Benefit Details --- --- Fast from the first click A native interface and local-first data path…",
+      "purpose_zh": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "purpose_en": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "strengths_zh": "Harbor Community Meeting ------------------ The Harbor Project holds bi-weekly community calls in two different timezones. To join the community calls or to watch previous meeting notes and recordings, please visit the meeting sch…",
+      "strengths_en": "Harbor Community Meeting ------------------ The Harbor Project holds bi-weekly community calls in two different timezones. To join the community calls or to watch previous meeting notes and recordings, please visit the meeting sch…",
+      "innovations_zh": "…binaries. Harbor is an open source trusted cloud native registry project that stores, signs, and scans content. Harbor extends the open source Docker Distribution by adding the functionalities usually required by users such as se…",
+      "innovations_en": "…binaries. Harbor is an open source trusted cloud native registry project that stores, signs, and scans content. Harbor extends the open source Docker Distribution by adding the functionalities usually required by users such as se…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 12,
+      "rank": 16,
+      "full_name": "zeux/meshoptimizer",
+      "description": "Mesh optimization library that makes meshes smaller and faster to render",
+      "language": "C++",
+      "topics": [
+        "compression",
+        "gltf",
+        "gpu",
+        "mesh-processing",
+        "optimization",
+        "simplification"
+      ],
+      "stars": 9267,
+      "stars_delta": 54,
+      "forks": 823,
+      "forks_delta": 0,
+      "html_url": "https://github.com/zeux/meshoptimizer",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
+      "purpose": {
+        "zh": "Mesh optimization library that makes meshes smaller and faster to render",
+        "en": "Mesh optimization library that makes meshes smaller and faster to render"
+      },
+      "strengths": {
+        "zh": "🐇 meshoptimizer Purpose When a GPU renders triangle meshes, various stages of the GPU pipeline have to process vertex and index data. The efficiency of these stages depends on the data you feed to them; this library provides algo…",
+        "en": "🐇 meshoptimizer Purpose When a GPU renders triangle meshes, various stages of the GPU pipeline have to process vertex and index data. The efficiency of these stages depends on the data you feed to them; this library provides algo…"
+      },
+      "innovations": {
+        "zh": "…all algorithms; you can use it from C/C++ or from other languages via FFI (such as P/Invoke). If you want to use this library from Rust, you should use meshopt crate. JavaScript interface for some algorithms is available through m…",
+        "en": "…all algorithms; you can use it from C/C++ or from other languages via FFI (such as P/Invoke). If you want to use this library from Rust, you should use meshopt crate. JavaScript interface for some algorithms is available through m…"
+      },
+      "purpose_zh": "Mesh optimization library that makes meshes smaller and faster to render",
+      "purpose_en": "Mesh optimization library that makes meshes smaller and faster to render",
+      "strengths_zh": "🐇 meshoptimizer Purpose When a GPU renders triangle meshes, various stages of the GPU pipeline have to process vertex and index data. The efficiency of these stages depends on the data you feed to them; this library provides algo…",
+      "strengths_en": "🐇 meshoptimizer Purpose When a GPU renders triangle meshes, various stages of the GPU pipeline have to process vertex and index data. The efficiency of these stages depends on the data you feed to them; this library provides algo…",
+      "innovations_zh": "…all algorithms; you can use it from C/C++ or from other languages via FFI (such as P/Invoke). If you want to use this library from Rust, you should use meshopt crate. JavaScript interface for some algorithms is available through m…",
+      "innovations_en": "…all algorithms; you can use it from C/C++ or from other languages via FFI (such as P/Invoke). If you want to use this library from Rust, you should use meshopt crate. JavaScript interface for some algorithms is available through m…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 17,
+      "full_name": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "topics": [],
+      "stars": 4509,
+      "stars_delta": 444,
+      "forks": 901,
+      "forks_delta": 115,
+      "html_url": "https://github.com/jesdga95/basalt",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
+      "purpose": {
+        "zh": "Local inference engine optimized for NVIDIA Blackwell",
+        "en": "Local inference engine optimized for NVIDIA Blackwell"
+      },
+      "strengths": {
+        "zh": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…",
+        "en": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…"
+      },
+      "innovations": {
+        "zh": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…",
+        "en": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…"
+      },
+      "purpose_zh": "Local inference engine optimized for NVIDIA Blackwell",
+      "purpose_en": "Local inference engine optimized for NVIDIA Blackwell",
+      "strengths_zh": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…",
+      "strengths_en": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…",
+      "innovations_zh": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…",
+      "innovations_en": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 18,
+      "full_name": "prometheus/prometheus",
+      "description": "The Prometheus monitoring system and time series database.",
+      "language": "Go",
+      "topics": [
+        "alerting",
+        "graphing",
+        "hacktoberfest",
+        "metrics",
+        "monitoring",
+        "prometheus",
+        "time-series"
+      ],
+      "stars": 68360,
+      "stars_delta": 42,
+      "forks": 11151,
+      "forks_delta": 0,
+      "html_url": "https://github.com/prometheus/prometheus",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
+      "purpose": {
+        "zh": "The Prometheus monitoring system and time series database.",
+        "en": "The Prometheus monitoring system and time series database."
+      },
+      "strengths": {
+        "zh": "Prometheus Visit prometheus.io for the full documentation, examples and guides. [ ][quay] [ ][hub] Prometheus, a Cloud Native Computing Foundation project, is a systems and service monitoring system. It collects metrics from confi…",
+        "en": "Prometheus Visit prometheus.io for the full documentation, examples and guides. [ ][quay] [ ][hub] Prometheus, a Cloud Native Computing Foundation project, is a systems and service monitoring system. It collects metrics from confi…"
+      },
+      "innovations": {
+        "zh": "…nguish Prometheus from other metrics and monitoring systems are: A multi-dimensional data model (time series defined by metric name and set of key/value dimensions) PromQL, a powerful and flexible query language to leverage this d…",
+        "en": "…nguish Prometheus from other metrics and monitoring systems are: A multi-dimensional data model (time series defined by metric name and set of key/value dimensions) PromQL, a powerful and flexible query language to leverage this d…"
+      },
+      "purpose_zh": "The Prometheus monitoring system and time series database.",
+      "purpose_en": "The Prometheus monitoring system and time series database.",
+      "strengths_zh": "Prometheus Visit prometheus.io for the full documentation, examples and guides. [ ][quay] [ ][hub] Prometheus, a Cloud Native Computing Foundation project, is a systems and service monitoring system. It collects metrics from confi…",
+      "strengths_en": "Prometheus Visit prometheus.io for the full documentation, examples and guides. [ ][quay] [ ][hub] Prometheus, a Cloud Native Computing Foundation project, is a systems and service monitoring system. It collects metrics from confi…",
+      "innovations_zh": "…nguish Prometheus from other metrics and monitoring systems are: A multi-dimensional data model (time series defined by metric name and set of key/value dimensions) PromQL, a powerful and flexible query language to leverage this d…",
+      "innovations_en": "…nguish Prometheus from other metrics and monitoring systems are: A multi-dimensional data model (time series defined by metric name and set of key/value dimensions) PromQL, a powerful and flexible query language to leverage this d…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 19,
+      "full_name": "grafana/loki",
+      "description": "Like Prometheus, but for logs.",
+      "language": "Go",
+      "topics": [
+        "cloudnative",
+        "grafana",
+        "hacktoberfest",
+        "logging",
+        "loki",
+        "prometheus"
+      ],
+      "stars": 29464,
+      "stars_delta": 28,
+      "forks": 4265,
+      "forks_delta": 0,
+      "html_url": "https://github.com/grafana/loki",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
+      "purpose": {
+        "zh": "Like Prometheus, but for logs.",
+        "en": "Like Prometheus, but for logs."
+      },
+      "strengths": {
+        "zh": "Loki: like Prometheus, but for logs. Loki is a horizontally-scalable, highly-available, multi-tenant log aggregation system inspired by Prometheus. It is designed to be very cost effective and easy to operate. It does not index th…",
+        "en": "Loki: like Prometheus, but for logs. Loki is a horizontally-scalable, highly-available, multi-tenant log aggregation system inspired by Prometheus. It is designed to be very cost effective and easy to operate. It does not index th…"
+      },
+      "innovations": {
+        "zh": "…ing compressed, unstructured logs and only indexing metadata, Loki is simpler to operate and cheaper to run. - indexes and groups log streams using the same labels you’re already using with Prometheus, enabling you to seamlessly s…",
+        "en": "…ing compressed, unstructured logs and only indexing metadata, Loki is simpler to operate and cheaper to run. - indexes and groups log streams using the same labels you’re already using with Prometheus, enabling you to seamlessly s…"
+      },
+      "purpose_zh": "Like Prometheus, but for logs.",
+      "purpose_en": "Like Prometheus, but for logs.",
+      "strengths_zh": "Loki: like Prometheus, but for logs. Loki is a horizontally-scalable, highly-available, multi-tenant log aggregation system inspired by Prometheus. It is designed to be very cost effective and easy to operate. It does not index th…",
+      "strengths_en": "Loki: like Prometheus, but for logs. Loki is a horizontally-scalable, highly-available, multi-tenant log aggregation system inspired by Prometheus. It is designed to be very cost effective and easy to operate. It does not index th…",
+      "innovations_zh": "…ing compressed, unstructured logs and only indexing metadata, Loki is simpler to operate and cheaper to run. - indexes and groups log streams using the same labels you’re already using with Prometheus, enabling you to seamlessly s…",
+      "innovations_en": "…ing compressed, unstructured logs and only indexing metadata, Loki is simpler to operate and cheaper to run. - indexes and groups log streams using the same labels you’re already using with Prometheus, enabling you to seamlessly s…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 20,
       "full_name": "jackwener/OpenCLI",
-      "description": "Make Any Website into CLI & Use your logged-in browser by AI agent. ",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "topics": [
+        "agent-browser",
         "ai-agent",
         "ai-agents",
         "ai-tools",
+        "automation",
         "browser-automation",
         "browser-use",
+        "chrome-extension",
+        "claude-code",
         "cli",
-        "playwright"
+        "cursor",
+        "developer-tools",
+        "mcp",
+        "opencli",
+        "playwright",
+        "web-automation"
       ],
-      "stars": 32246,
-      "stars_delta": 124,
-      "forks": 3204,
-      "forks_delta": 0,
+      "stars": 32677,
+      "stars_delta": 431,
+      "forks": 3292,
+      "forks_delta": 88,
       "html_url": "https://github.com/jackwener/OpenCLI",
-      "snapshot_at": "2026-12-08T02:17:38.948Z",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
       "purpose": {
         "zh": "Make Any Website into CLI & Use your logged-in browser by AI agent. ",
         "en": "Make Any Website into CLI & Use your logged-in browser by AI agent. "
@@ -500,181 +858,35 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 13,
-      "full_name": "ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "topics": [
-        "browser",
-        "chrome",
-        "chrome-devtools",
-        "debugging",
-        "devtools",
-        "mcp",
-        "mcp-server",
-        "puppeteer"
-      ],
-      "stars": 61795,
-      "stars_delta": 281,
-      "forks": 5201,
-      "forks_delta": 55,
-      "html_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "snapshot_at": "2026-12-08T02:17:38.948Z",
-      "purpose": {
-        "zh": "Chrome DevTools for coding agents",
-        "en": "Chrome DevTools for coding agents"
-      },
-      "strengths": {
-        "zh": "Chrome DevTools for agents Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Prot…",
-        "en": "Chrome DevTools for agents Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Prot…"
-      },
-      "innovations": {
-        "zh": "…formance analysis. [Tool reference][tool-reference] [CLI][cli] [Skills][skills] [Changelog][changelog] [Contributing][contributing] [Troubleshooting][troubleshooting] [Design Principles][design-principles] Key features - Get perfo…",
-        "en": "…formance analysis. [Tool reference][tool-reference] [CLI][cli] [Skills][skills] [Changelog][changelog] [Contributing][contributing] [Troubleshooting][troubleshooting] [Design Principles][design-principles] Key features - Get perfo…"
-      },
-      "purpose_zh": "Chrome DevTools for coding agents",
-      "purpose_en": "Chrome DevTools for coding agents",
-      "strengths_zh": "Chrome DevTools for agents Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Prot…",
-      "strengths_en": "Chrome DevTools for agents Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Prot…",
-      "innovations_zh": "…formance analysis. [Tool reference][tool-reference] [CLI][cli] [Skills][skills] [Changelog][changelog] [Contributing][contributing] [Troubleshooting][troubleshooting] [Design Principles][design-principles] Key features - Get perfo…",
-      "innovations_en": "…formance analysis. [Tool reference][tool-reference] [CLI][cli] [Skills][skills] [Changelog][changelog] [Contributing][contributing] [Troubleshooting][troubleshooting] [Design Principles][design-principles] Key features - Get perfo…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 14,
-      "full_name": "avelino/awesome-go",
-      "description": "A curated list of awesome Go frameworks, libraries and software",
-      "language": "Go",
-      "topics": [
-        "awesome",
-        "awesome-list",
-        "go",
-        "golang",
-        "golang-library",
-        "hacktoberfest"
-      ],
-      "stars": 198236,
-      "stars_delta": 219,
-      "forks": 13884,
-      "forks_delta": 0,
-      "html_url": "https://github.com/avelino/awesome-go",
-      "snapshot_at": "2026-12-08T02:17:38.948Z",
-      "purpose": {
-        "zh": "A curated list of awesome Go frameworks, libraries and software",
-        "en": "A curated list of awesome Go frameworks, libraries and software"
-      },
-      "strengths": {
-        "zh": "Awesome Go We use the Golang Bridge community Slack for instant communication, follow the form here to join. Sponsorships: Special thanks to Awesome Go has no monthly fee, but we have employees who work hard to keep it running. Wi…",
-        "en": "Awesome Go We use the Golang Bridge community Slack for instant communication, follow the form here to join. Sponsorships: Special thanks to Awesome Go has no monthly fee, but we have employees who work hard to keep it running. Wi…"
-      },
-      "innovations": {
-        "zh": "…be a supporter of the project click here. A curated list of awesome Go frameworks, libraries, and software. Inspired by awesome-python. Contributing: Please take a quick gander at the contribution guidelines first. Thanks to all…",
-        "en": "…be a supporter of the project click here. A curated list of awesome Go frameworks, libraries, and software. Inspired by awesome-python. Contributing: Please take a quick gander at the contribution guidelines first. Thanks to all…"
-      },
-      "purpose_zh": "A curated list of awesome Go frameworks, libraries and software",
-      "purpose_en": "A curated list of awesome Go frameworks, libraries and software",
-      "strengths_zh": "Awesome Go We use the Golang Bridge community Slack for instant communication, follow the form here to join. Sponsorships: Special thanks to Awesome Go has no monthly fee, but we have employees who work hard to keep it running. Wi…",
-      "strengths_en": "Awesome Go We use the Golang Bridge community Slack for instant communication, follow the form here to join. Sponsorships: Special thanks to Awesome Go has no monthly fee, but we have employees who work hard to keep it running. Wi…",
-      "innovations_zh": "…be a supporter of the project click here. A curated list of awesome Go frameworks, libraries, and software. Inspired by awesome-python. Contributing: Please take a quick gander at the contribution guidelines first. Thanks to all…",
-      "innovations_en": "…be a supporter of the project click here. A curated list of awesome Go frameworks, libraries, and software. Inspired by awesome-python. Contributing: Please take a quick gander at the contribution guidelines first. Thanks to all…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 15,
-      "full_name": "tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "language": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "architecture-diagram",
-        "claude-code",
-        "claude-skills",
-        "code-analysis",
-        "codex",
-        "coding-agents",
-        "deepseek-harness",
-        "developer-tools",
-        "diagrams",
-        "diagrams-as-code",
-        "dsh-plugin",
-        "flowchart",
-        "llm",
-        "mermaid",
-        "opencode",
-        "software-architecture",
-        "system-design",
-        "visualization"
-      ],
-      "stars": 105548,
-      "stars_delta": 712,
-      "forks": 7267,
-      "forks_delta": 0,
-      "html_url": "https://github.com/tt-a1i/archify",
-      "snapshot_at": "2026-12-08T02:17:38.948Z",
-      "purpose": {
-        "zh": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-        "en": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
-      },
-      "strengths": {
-        "zh": "Turn anything you want to understand, plan, or share into an interactive visual. Official channels： archify.si · GitHub Archify is free and open source. Third-party online services and paid plans are operated by their respective p…",
-        "en": "Turn anything you want to understand, plan, or share into an interactive visual. Official channels： archify.si · GitHub Archify is free and open source. Third-party online services and paid plans are operated by their respective p…"
-      },
-      "innovations": {
-        "zh": "…HTML you can explore, customize, and share. From travel itineraries and learning maps to complex systems—make it your own. 10 diagram types · One-page answers in 4 styles · Architecture Diagnosis · Story walkthroughs with 1080p v…",
-        "en": "…HTML you can explore, customize, and share. From travel itineraries and learning maps to complex systems—make it your own. 10 diagram types · One-page answers in 4 styles · Architecture Diagnosis · Story walkthroughs with 1080p v…"
-      },
-      "purpose_zh": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "purpose_en": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "strengths_zh": "Turn anything you want to understand, plan, or share into an interactive visual. Official channels： archify.si · GitHub Archify is free and open source. Third-party online services and paid plans are operated by their respective p…",
-      "strengths_en": "Turn anything you want to understand, plan, or share into an interactive visual. Official channels： archify.si · GitHub Archify is free and open source. Third-party online services and paid plans are operated by their respective p…",
-      "innovations_zh": "…HTML you can explore, customize, and share. From travel itineraries and learning maps to complex systems—make it your own. 10 diagram types · One-page answers in 4 styles · Architecture Diagnosis · Story walkthroughs with 1080p v…",
-      "innovations_en": "…HTML you can explore, customize, and share. From travel itineraries and learning maps to complex systems—make it your own. 10 diagram types · One-page answers in 4 styles · Architecture Diagnosis · Story walkthroughs with 1080p v…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 16,
-      "full_name": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "rank": 21,
+      "full_name": "andrewyng/openworker",
+      "description": "",
       "language": "Python",
-      "topics": [
-        "agent",
-        "ai",
-        "ai-penetration-testing",
-        "autonomous-exploit-testing",
-        "cybersecurity",
-        "generative-ai",
-        "hacking",
-        "langchain",
-        "langgraph",
-        "llm",
-        "pentest",
-        "pentesting"
-      ],
-      "stars": 8581,
-      "stars_delta": 501,
-      "forks": 1724,
-      "forks_delta": 95,
-      "html_url": "https://github.com/BitterSecurity/Decepticon",
-      "snapshot_at": "2026-12-08T02:17:38.948Z",
+      "topics": [],
+      "stars": 22098,
+      "stars_delta": 241,
+      "forks": 3285,
+      "forks_delta": 0,
+      "html_url": "https://github.com/andrewyng/openworker",
+      "snapshot_at": "2026-12-08T18:46:53.211Z",
       "purpose": {
-        "zh": "Autonomous Hacking Agent for Red Team",
-        "en": "Autonomous Hacking Agent for Red Team"
+        "zh": "",
+        "en": ""
       },
       "strengths": {
-        "zh": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
-        "en": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…"
+        "zh": "OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the t…",
+        "en": "OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the t…"
       },
       "innovations": {
-        "zh": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
-        "en": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…"
+        "zh": "…agents and decide which actions need your approval. This README mainly covers the OpenWorker Desktop App. For SDK setup, examples and architecture, see the OpenWorker Harness SDK README. Use the OpenWorker Desktop App An AI cowor…",
+        "en": "…agents and decide which actions need your approval. This README mainly covers the OpenWorker Desktop App. For SDK setup, examples and architecture, see the OpenWorker Harness SDK README. Use the OpenWorker Desktop App An AI cowor…"
       },
-      "purpose_zh": "Autonomous Hacking Agent for Red Team",
-      "purpose_en": "Autonomous Hacking Agent for Red Team",
-      "strengths_zh": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
-      "strengths_en": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
-      "innovations_zh": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
-      "innovations_en": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
+      "purpose_zh": "",
+      "purpose_en": "",
+      "strengths_zh": "OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the t…",
+      "strengths_en": "OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the t…",
+      "innovations_zh": "…agents and decide which actions need your approval. This README mainly covers the OpenWorker Desktop App. For SDK setup, examples and architecture, see the OpenWorker Harness SDK README. Use the OpenWorker Desktop App An AI cowor…",
+      "innovations_en": "…agents and decide which actions need your approval. This README mainly covers the OpenWorker Desktop App. For SDK setup, examples and architecture, see the OpenWorker Harness SDK README. Use the OpenWorker Desktop App An AI cowor…",
       "insights_source": "readme-excerpt"
     }
   ]
