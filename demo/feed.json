@@ -2,21 +2,45 @@
   "source": "db",
   "items": [
     {
-      "id": "1841",
+      "id": "2005",
       "title": {
-        "zh": "Visual Studio Code 1.150 (Insiders)",
-        "en": "Visual Studio Code 1.150 (Insiders)"
+        "zh": "Visual Studio Code 1.151 (Insiders)",
+        "en": "Visual Studio Code 1.151 (Insiders)"
       },
       "summary": {
-        "zh": "Learn what is new in Visual Studio Code 1.150 (Insiders) Read the full article",
-        "en": "Learn what is new in Visual Studio Code 1.150 (Insiders) Read the full article"
+        "zh": "Learn what's new in Visual Studio Code 1.151 (Insiders) Read the full article",
+        "en": "Learn what's new in Visual Studio Code 1.151 (Insiders) Read the full article"
       },
-      "title_zh": "Visual Studio Code 1.150 (Insiders)",
-      "title_en": "Visual Studio Code 1.150 (Insiders)",
-      "summary_zh": "Learn what is new in Visual Studio Code 1.150 (Insiders) Read the full article",
-      "summary_en": "Learn what is new in Visual Studio Code 1.150 (Insiders) Read the full article",
-      "title_text": "Visual Studio Code 1.150 (Insiders)",
-      "summary_text": "Learn what is new in Visual Studio Code 1.150 (Insiders) Read the full article",
+      "title_zh": "Visual Studio Code 1.151 (Insiders)",
+      "title_en": "Visual Studio Code 1.151 (Insiders)",
+      "summary_zh": "Learn what's new in Visual Studio Code 1.151 (Insiders) Read the full article",
+      "summary_en": "Learn what's new in Visual Studio Code 1.151 (Insiders) Read the full article",
+      "title_text": "Visual Studio Code 1.151 (Insiders)",
+      "summary_text": "Learn what's new in Visual Studio Code 1.151 (Insiders) Read the full article",
+      "source_id": "1",
+      "source_name": "VS Code Blog",
+      "url": "https://code.visualstudio.com/updates/v1_151",
+      "published_at": "2026-12-15T17:00:00.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "1841",
+      "title": {
+        "zh": "Visual Studio Code 1.150",
+        "en": "Visual Studio Code 1.150"
+      },
+      "summary": {
+        "zh": "Learn what's new in Visual Studio Code 1.150 Read the full article",
+        "en": "Learn what's new in Visual Studio Code 1.150 Read the full article"
+      },
+      "title_zh": "Visual Studio Code 1.150",
+      "title_en": "Visual Studio Code 1.150",
+      "summary_zh": "Learn what's new in Visual Studio Code 1.150 Read the full article",
+      "summary_en": "Learn what's new in Visual Studio Code 1.150 Read the full article",
+      "title_text": "Visual Studio Code 1.150",
+      "summary_text": "Learn what's new in Visual Studio Code 1.150 Read the full article",
       "source_id": "1",
       "source_name": "VS Code Blog",
       "url": "https://code.visualstudio.com/updates/v1_150",
@@ -26,26 +50,502 @@
       "saved": false
     },
     {
+      "id": "2006",
+      "title": {
+        "zh": "rust-v0.177.0-alpha.2",
+        "en": "rust-v0.177.0-alpha.2"
+      },
+      "summary": {
+        "zh": "Release 0.177.0-alpha.2",
+        "en": "Release 0.177.0-alpha.2"
+      },
+      "title_zh": "rust-v0.177.0-alpha.2",
+      "title_en": "rust-v0.177.0-alpha.2",
+      "summary_zh": "Release 0.177.0-alpha.2",
+      "summary_en": "Release 0.177.0-alpha.2",
+      "title_text": "rust-v0.177.0-alpha.2",
+      "summary_text": "Release 0.177.0-alpha.2",
+      "source_id": "10",
+      "source_name": "openai/codex releases",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2",
+      "published_at": "2026-12-09T10:47:36.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2007",
+      "title": {
+        "zh": "datasette 1.0a48",
+        "en": "datasette 1.0a48"
+      },
+      "summary": {
+        "zh": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in yester…",
+        "en": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in yester…"
+      },
+      "title_zh": "datasette 1.0a48",
+      "title_en": "datasette 1.0a48",
+      "summary_zh": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in yester…",
+      "summary_en": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in yester…",
+      "title_text": "datasette 1.0a48",
+      "summary_text": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in yester…",
+      "source_id": "2",
+      "source_name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "published_at": "2026-12-09T05:52:48.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2008",
+      "title": {
+        "zh": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+        "en": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky"
+      },
+      "summary": {
+        "zh": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the proto…",
+        "en": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the proto…"
+      },
+      "title_zh": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "title_en": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "summary_zh": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the proto…",
+      "summary_en": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the proto…",
+      "title_text": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "summary_text": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the proto…",
+      "source_id": "2",
+      "source_name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "published_at": "2026-12-09T04:01:29.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2009",
+      "title": {
+        "zh": "0.175.0",
+        "en": "0.175.0"
+      },
+      "summary": {
+        "zh": "New Features Run Cloud tasks from scripts with codex exec --cloud , resume existing Cloud threads, and stream results as JSON. ( #65586 ) /diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. ( #65094 , #65211 ) Set tui.max_conversation_width in config.toml to li…",
+        "en": "New Features Run Cloud tasks from scripts with codex exec --cloud , resume existing Cloud threads, and stream results as JSON. ( #65586 ) /diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. ( #65094 , #65211 ) Set tui.max_conversation_width in config.toml to li…"
+      },
+      "title_zh": "0.175.0",
+      "title_en": "0.175.0",
+      "summary_zh": "New Features Run Cloud tasks from scripts with codex exec --cloud , resume existing Cloud threads, and stream results as JSON. ( #65586 ) /diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. ( #65094 , #65211 ) Set tui.max_conversation_width in config.toml to li…",
+      "summary_en": "New Features Run Cloud tasks from scripts with codex exec --cloud , resume existing Cloud threads, and stream results as JSON. ( #65586 ) /diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. ( #65094 , #65211 ) Set tui.max_conversation_width in config.toml to li…",
+      "title_text": "0.175.0",
+      "summary_text": "New Features Run Cloud tasks from scripts with codex exec --cloud , resume existing Cloud threads, and stream results as JSON. ( #65586 ) /diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. ( #65094 , #65211 ) Set tui.max_conversation_width in config.toml to li…",
+      "source_id": "10",
+      "source_name": "openai/codex releases",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "published_at": "2026-12-09T01:56:07.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2010",
+      "title": {
+        "zh": "0.177.0-alpha.1",
+        "en": "0.177.0-alpha.1"
+      },
+      "summary": {
+        "zh": "Release 0.177.0-alpha.1",
+        "en": "Release 0.177.0-alpha.1"
+      },
+      "title_zh": "0.177.0-alpha.1",
+      "title_en": "0.177.0-alpha.1",
+      "summary_zh": "Release 0.177.0-alpha.1",
+      "summary_en": "Release 0.177.0-alpha.1",
+      "title_text": "0.177.0-alpha.1",
+      "summary_text": "Release 0.177.0-alpha.1",
+      "source_id": "10",
+      "source_name": "openai/codex releases",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.1",
+      "published_at": "2026-12-09T01:24:32.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2011",
+      "title": {
+        "zh": "0.176.0-alpha.45",
+        "en": "0.176.0-alpha.45"
+      },
+      "summary": {
+        "zh": "Release 0.176.0-alpha.45",
+        "en": "Release 0.176.0-alpha.45"
+      },
+      "title_zh": "0.176.0-alpha.45",
+      "title_en": "0.176.0-alpha.45",
+      "summary_zh": "Release 0.176.0-alpha.45",
+      "summary_en": "Release 0.176.0-alpha.45",
+      "title_text": "0.176.0-alpha.45",
+      "summary_text": "Release 0.176.0-alpha.45",
+      "source_id": "10",
+      "source_name": "openai/codex releases",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45",
+      "published_at": "2026-12-09T01:13:21.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2012",
+      "title": {
+        "zh": "Create custom monitors for Speed Insights and Web Analytics",
+        "en": "Create custom monitors for Speed Insights and Web Analytics"
+      },
+      "summary": {
+        "zh": "Custom monitors for Speed Insights and Web Analytics are now available to Pro and Enterprise teams without an Observability Plus subscription, which these metrics previously required. A custom monitor evaluates a metric and notifies you when it crosses a threshold or moves anomalously, such as LCP p75 rising above you…",
+        "en": "Custom monitors for Speed Insights and Web Analytics are now available to Pro and Enterprise teams without an Observability Plus subscription, which these metrics previously required. A custom monitor evaluates a metric and notifies you when it crosses a threshold or moves anomalously, such as LCP p75 rising above you…"
+      },
+      "title_zh": "Create custom monitors for Speed Insights and Web Analytics",
+      "title_en": "Create custom monitors for Speed Insights and Web Analytics",
+      "summary_zh": "Custom monitors for Speed Insights and Web Analytics are now available to Pro and Enterprise teams without an Observability Plus subscription, which these metrics previously required. A custom monitor evaluates a metric and notifies you when it crosses a threshold or moves anomalously, such as LCP p75 rising above you…",
+      "summary_en": "Custom monitors for Speed Insights and Web Analytics are now available to Pro and Enterprise teams without an Observability Plus subscription, which these metrics previously required. A custom monitor evaluates a metric and notifies you when it crosses a threshold or moves anomalously, such as LCP p75 rising above you…",
+      "title_text": "Create custom monitors for Speed Insights and Web Analytics",
+      "summary_text": "Custom monitors for Speed Insights and Web Analytics are now available to Pro and Enterprise teams without an Observability Plus subscription, which these metrics previously required. A custom monitor evaluates a metric and notifies you when it crosses a threshold or moves anomalously, such as LCP p75 rising above you…",
+      "source_id": "7",
+      "source_name": "Vercel Blog",
+      "url": "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+      "published_at": "2026-12-09T00:00:00.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2013",
+      "title": {
+        "zh": "The Datasette JSON API (Datasette Advent Day 8)",
+        "en": "The Datasette JSON API (Datasette Advent Day 8)"
+      },
+      "summary": {
+        "zh": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's per…",
+        "en": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's per…"
+      },
+      "title_zh": "The Datasette JSON API (Datasette Advent Day 8)",
+      "title_en": "The Datasette JSON API (Datasette Advent Day 8)",
+      "summary_zh": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's per…",
+      "summary_en": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's per…",
+      "title_text": "The Datasette JSON API (Datasette Advent Day 8)",
+      "summary_text": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's per…",
+      "source_id": "2",
+      "source_name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "published_at": "2026-12-08T23:58:28.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2014",
+      "title": {
+        "zh": "Earshot: speech to text that stays on your device",
+        "en": "Earshot: speech to text that stays on your device"
+      },
+      "summary": {
+        "zh": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.…",
+        "en": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.…"
+      },
+      "title_zh": "Earshot: speech to text that stays on your device",
+      "title_en": "Earshot: speech to text that stays on your device",
+      "summary_zh": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.…",
+      "summary_en": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.…",
+      "title_text": "Earshot: speech to text that stays on your device",
+      "summary_text": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.…",
+      "source_id": "2",
+      "source_name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "published_at": "2026-12-08T22:38:00.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2015",
+      "title": {
+        "zh": "Dependabot self-hosted runners will require Docker 23+",
+        "en": "Dependabot self-hosted runners will require Docker 23+"
+      },
+      "summary": {
+        "zh": "Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a… The post Dependabot self-hosted runners will require Docker 23+ appeared first on The GitHub Blog .",
+        "en": "Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a… The post Dependabot self-hosted runners will require Docker 23+ appeared first on The GitHub Blog ."
+      },
+      "title_zh": "Dependabot self-hosted runners will require Docker 23+",
+      "title_en": "Dependabot self-hosted runners will require Docker 23+",
+      "summary_zh": "Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a… The post Dependabot self-hosted runners will require Docker 23+ appeared first on The GitHub Blog .",
+      "summary_en": "Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a… The post Dependabot self-hosted runners will require Docker 23+ appeared first on The GitHub Blog .",
+      "title_text": "Dependabot self-hosted runners will require Docker 23+",
+      "summary_text": "Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a… The post Dependabot self-hosted runners will require Docker 23+ appeared first on The GitHub Blog .",
+      "source_id": "4",
+      "source_name": "GitHub Changelog",
+      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
+      "published_at": "2026-12-08T22:21:55.000Z",
+      "tags": [
+        "Improvement",
+        "Supply Chain Security"
+      ],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2016",
+      "title": {
+        "zh": "Dependabot alerts now pause on inactive repositories",
+        "en": "Dependabot alerts now pause on inactive repositories"
+      },
+      "summary": {
+        "zh": "GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabilit… The post Dependabot alerts now pause on inactive repositories appeared first on The GitHub Blog .",
+        "en": "GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabilit… The post Dependabot alerts now pause on inactive repositories appeared first on The GitHub Blog ."
+      },
+      "title_zh": "Dependabot alerts now pause on inactive repositories",
+      "title_en": "Dependabot alerts now pause on inactive repositories",
+      "summary_zh": "GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabilit… The post Dependabot alerts now pause on inactive repositories appeared first on The GitHub Blog .",
+      "summary_en": "GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabilit… The post Dependabot alerts now pause on inactive repositories appeared first on The GitHub Blog .",
+      "title_text": "Dependabot alerts now pause on inactive repositories",
+      "summary_text": "GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabilit… The post Dependabot alerts now pause on inactive repositories appeared first on The GitHub Blog .",
+      "source_id": "4",
+      "source_name": "GitHub Changelog",
+      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
+      "published_at": "2026-12-08T21:56:45.000Z",
+      "tags": [
+        "Improvement",
+        "Supply Chain Security"
+      ],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2017",
+      "title": {
+        "zh": "Manage custom pattern dry runs via REST API",
+        "en": "Manage custom pattern dry runs via REST API"
+      },
+      "summary": {
+        "zh": "You can now start, monitor, and request cancellation of secret scanning custom pattern dry runs with the REST API. The post Manage custom pattern dry runs via REST API appeared first on The GitHub Blog .",
+        "en": "You can now start, monitor, and request cancellation of secret scanning custom pattern dry runs with the REST API. The post Manage custom pattern dry runs via REST API appeared first on The GitHub Blog ."
+      },
+      "title_zh": "Manage custom pattern dry runs via REST API",
+      "title_en": "Manage custom pattern dry runs via REST API",
+      "summary_zh": "You can now start, monitor, and request cancellation of secret scanning custom pattern dry runs with the REST API. The post Manage custom pattern dry runs via REST API appeared first on The GitHub Blog .",
+      "summary_en": "You can now start, monitor, and request cancellation of secret scanning custom pattern dry runs with the REST API. The post Manage custom pattern dry runs via REST API appeared first on The GitHub Blog .",
+      "title_text": "Manage custom pattern dry runs via REST API",
+      "summary_text": "You can now start, monitor, and request cancellation of secret scanning custom pattern dry runs with the REST API. The post Manage custom pattern dry runs via REST API appeared first on The GitHub Blog .",
+      "source_id": "4",
+      "source_name": "GitHub Changelog",
+      "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/",
+      "published_at": "2026-12-08T21:56:25.000Z",
+      "tags": [
+        "Improvement",
+        "Application Security"
+      ],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2018",
+      "title": {
+        "zh": "Secret scanning for GitHub Actions workflow logs is generally available",
+        "en": "Secret scanning for GitHub Actions workflow logs is generally available"
+      },
+      "summary": {
+        "zh": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies. The post Secret scanning for GitHub Actions workflow logs is generally available appeared first on The GitHub Blog .",
+        "en": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies. The post Secret scanning for GitHub Actions workflow logs is generally available appeared first on The GitHub Blog ."
+      },
+      "title_zh": "Secret scanning for GitHub Actions workflow logs is generally available",
+      "title_en": "Secret scanning for GitHub Actions workflow logs is generally available",
+      "summary_zh": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies. The post Secret scanning for GitHub Actions workflow logs is generally available appeared first on The GitHub Blog .",
+      "summary_en": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies. The post Secret scanning for GitHub Actions workflow logs is generally available appeared first on The GitHub Blog .",
+      "title_text": "Secret scanning for GitHub Actions workflow logs is generally available",
+      "summary_text": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies. The post Secret scanning for GitHub Actions workflow logs is generally available appeared first on The GitHub Blog .",
+      "source_id": "4",
+      "source_name": "GitHub Changelog",
+      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+      "published_at": "2026-12-08T21:48:06.000Z",
+      "tags": [
+        "Release",
+        "Application Security"
+      ],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2019",
+      "title": {
+        "zh": "Giving new grads tokens to build the future",
+        "en": "Giving new grads tokens to build the future"
+      },
+      "summary": {
+        "zh": "The people who will build the future with AI are still in the classroom. News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating all kinds of work. But I’ve never been more optimistic about the opportunity each new graduate has to make a lasting i…",
+        "en": "The people who will build the future with AI are still in the classroom. News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating all kinds of work. But I’ve never been more optimistic about the opportunity each new graduate has to make a lasting i…"
+      },
+      "title_zh": "Giving new grads tokens to build the future",
+      "title_en": "Giving new grads tokens to build the future",
+      "summary_zh": "The people who will build the future with AI are still in the classroom. News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating all kinds of work. But I’ve never been more optimistic about the opportunity each new graduate has to make a lasting i…",
+      "summary_en": "The people who will build the future with AI are still in the classroom. News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating all kinds of work. But I’ve never been more optimistic about the opportunity each new graduate has to make a lasting i…",
+      "title_text": "Giving new grads tokens to build the future",
+      "summary_text": "The people who will build the future with AI are still in the classroom. News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating all kinds of work. But I’ve never been more optimistic about the opportunity each new graduate has to make a lasting i…",
+      "source_id": "7",
+      "source_name": "Vercel Blog",
+      "url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+      "published_at": "2026-12-08T21:34:00.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2020",
+      "title": {
+        "zh": "Secure your repository in two minutes with gh secure",
+        "en": "Secure your repository in two minutes with gh secure"
+      },
+      "summary": {
+        "zh": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+        "en": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog ."
+      },
+      "title_zh": "Secure your repository in two minutes with gh secure",
+      "title_en": "Secure your repository in two minutes with gh secure",
+      "summary_zh": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+      "summary_en": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+      "title_text": "Secure your repository in two minutes with gh secure",
+      "summary_text": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+      "source_id": "5",
+      "source_name": "GitHub AI & ML",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "published_at": "2026-12-08T20:06:26.000Z",
+      "tags": [
+        "Security",
+        "GitHub Security Lab"
+      ],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2021",
+      "title": {
+        "zh": "SPECTER3: Embeddings for scientific search and patent retrieval",
+        "en": "SPECTER3: Embeddings for scientific search and patent retrieval"
+      },
+      "summary": {
+        "zh": "",
+        "en": ""
+      },
+      "title_zh": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "title_en": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "summary_zh": "",
+      "summary_en": "",
+      "title_text": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "summary_text": "",
+      "source_id": "8",
+      "source_name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "published_at": "2026-12-08T20:06:21.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
       "id": "1990",
       "title": {
-        "zh": "rust-v0.176.0-alpha.44",
-        "en": "rust-v0.176.0-alpha.44"
+        "zh": "0.176.0-alpha.44",
+        "en": "0.176.0-alpha.44"
       },
       "summary": {
         "zh": "Release 0.176.0-alpha.44",
         "en": "Release 0.176.0-alpha.44"
       },
-      "title_zh": "rust-v0.176.0-alpha.44",
-      "title_en": "rust-v0.176.0-alpha.44",
+      "title_zh": "0.176.0-alpha.44",
+      "title_en": "0.176.0-alpha.44",
       "summary_zh": "Release 0.176.0-alpha.44",
       "summary_en": "Release 0.176.0-alpha.44",
-      "title_text": "rust-v0.176.0-alpha.44",
+      "title_text": "0.176.0-alpha.44",
       "summary_text": "Release 0.176.0-alpha.44",
       "source_id": "10",
       "source_name": "openai/codex releases",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44",
-      "published_at": "2026-12-08T17:37:44.000Z",
+      "published_at": "2026-12-08T19:41:08.000Z",
       "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2022",
+      "title": {
+        "zh": "New Lightfield detector, fewer Google false positives",
+        "en": "New Lightfield detector, fewer Google false positives"
+      },
+      "summary": {
+        "zh": "This update expands secret scanning's detection coverage: The post New Lightfield detector, fewer Google false positives appeared first on The GitHub Blog .",
+        "en": "This update expands secret scanning's detection coverage: The post New Lightfield detector, fewer Google false positives appeared first on The GitHub Blog ."
+      },
+      "title_zh": "New Lightfield detector, fewer Google false positives",
+      "title_en": "New Lightfield detector, fewer Google false positives",
+      "summary_zh": "This update expands secret scanning's detection coverage: The post New Lightfield detector, fewer Google false positives appeared first on The GitHub Blog .",
+      "summary_en": "This update expands secret scanning's detection coverage: The post New Lightfield detector, fewer Google false positives appeared first on The GitHub Blog .",
+      "title_text": "New Lightfield detector, fewer Google false positives",
+      "summary_text": "This update expands secret scanning's detection coverage: The post New Lightfield detector, fewer Google false positives appeared first on The GitHub Blog .",
+      "source_id": "4",
+      "source_name": "GitHub Changelog",
+      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
+      "published_at": "2026-12-08T19:32:08.000Z",
+      "tags": [
+        "Improvement",
+        "Application Security"
+      ],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2023",
+      "title": {
+        "zh": "Quoting Anthropic",
+        "en": "Quoting Anthropic"
+      },
+      "summary": {
+        "zh": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-et…",
+        "en": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-et…"
+      },
+      "title_zh": "Quoting Anthropic",
+      "title_en": "Quoting Anthropic",
+      "summary_zh": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-et…",
+      "summary_en": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-et…",
+      "title_text": "Quoting Anthropic",
+      "summary_text": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-et…",
+      "source_id": "2",
+      "source_name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "published_at": "2026-12-08T19:17:25.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2024",
+      "title": {
+        "zh": "Scaling a coordinated response to critical vulnerabilities",
+        "en": "Scaling a coordinated response to critical vulnerabilities"
+      },
+      "summary": {
+        "zh": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+        "en": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+      },
+      "title_zh": "Scaling a coordinated response to critical vulnerabilities",
+      "title_en": "Scaling a coordinated response to critical vulnerabilities",
+      "summary_zh": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "summary_en": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "title_text": "Scaling a coordinated response to critical vulnerabilities",
+      "summary_text": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "source_id": "3",
+      "source_name": "OpenAI Blog",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "published_at": "2026-12-08T18:00:00.000Z",
+      "tags": [
+        "Security"
+      ],
       "read_at": null,
       "saved": false
     },
@@ -124,6 +624,30 @@
       "source_name": "openai/codex releases",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43",
       "published_at": "2026-12-08T16:52:53.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2025",
+      "title": {
+        "zh": "Vercel Toolbar now supports custom commands",
+        "en": "Vercel Toolbar now supports custom commands"
+      },
+      "summary": {
+        "zh": "You can now add custom commands to the Vercel Toolbar . Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to its CMS entry or autofilling a form. Commands are visible only to your team's members. Site visitors…",
+        "en": "You can now add custom commands to the Vercel Toolbar . Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to its CMS entry or autofilling a form. Commands are visible only to your team's members. Site visitors…"
+      },
+      "title_zh": "Vercel Toolbar now supports custom commands",
+      "title_en": "Vercel Toolbar now supports custom commands",
+      "summary_zh": "You can now add custom commands to the Vercel Toolbar . Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to its CMS entry or autofilling a form. Commands are visible only to your team's members. Site visitors…",
+      "summary_en": "You can now add custom commands to the Vercel Toolbar . Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to its CMS entry or autofilling a form. Commands are visible only to your team's members. Site visitors…",
+      "title_text": "Vercel Toolbar now supports custom commands",
+      "summary_text": "You can now add custom commands to the Vercel Toolbar . Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to its CMS entry or autofilling a form. Commands are visible only to your team's members. Site visitors…",
+      "source_id": "7",
+      "source_name": "Vercel Blog",
+      "url": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
+      "published_at": "2026-12-08T16:25:00.000Z",
       "tags": [],
       "read_at": null,
       "saved": false
@@ -351,25 +875,25 @@
       "saved": false
     },
     {
-      "id": "1974",
+      "id": "2026",
       "title": {
-        "zh": "0.176.0-alpha.38",
-        "en": "0.176.0-alpha.38"
+        "zh": "datasette 0.65.7",
+        "en": "datasette 0.65.7"
       },
       "summary": {
-        "zh": "Release 0.176.0-alpha.38",
-        "en": "Release 0.176.0-alpha.38"
+        "zh": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
+        "en": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette"
       },
-      "title_zh": "0.176.0-alpha.38",
-      "title_en": "0.176.0-alpha.38",
-      "summary_zh": "Release 0.176.0-alpha.38",
-      "summary_en": "Release 0.176.0-alpha.38",
-      "title_text": "0.176.0-alpha.38",
-      "summary_text": "Release 0.176.0-alpha.38",
-      "source_id": "10",
-      "source_name": "openai/codex releases",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38",
-      "published_at": "2026-12-08T01:17:11.000Z",
+      "title_zh": "datasette 0.65.7",
+      "title_en": "datasette 0.65.7",
+      "summary_zh": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
+      "summary_en": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
+      "title_text": "datasette 0.65.7",
+      "summary_text": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
+      "source_id": "2",
+      "source_name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/8/datasette/",
+      "published_at": "2026-12-08T03:34:43.000Z",
       "tags": [],
       "read_at": null,
       "saved": false
@@ -394,6 +918,30 @@
       "source_name": "Vercel Blog",
       "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
       "published_at": "2026-12-08T01:00:00.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2027",
+      "title": {
+        "zh": "Gemini Nano Banana 3 now available on AI Gateway",
+        "en": "Gemini Nano Banana 3 now available on AI Gateway"
+      },
+      "summary": {
+        "zh": "Gemini Nano Banana 3 from Google is now available on AI Gateway. It generates images from text prompts and edits existing images from an instruction, with output up to 4K, and upscales existing images to 2K or 4K. Use generateText or streamText in AI SDK to receive the generated image as a file. Set the output size ( …",
+        "en": "Gemini Nano Banana 3 from Google is now available on AI Gateway. It generates images from text prompts and edits existing images from an instruction, with output up to 4K, and upscales existing images to 2K or 4K. Use generateText or streamText in AI SDK to receive the generated image as a file. Set the output size ( …"
+      },
+      "title_zh": "Gemini Nano Banana 3 now available on AI Gateway",
+      "title_en": "Gemini Nano Banana 3 now available on AI Gateway",
+      "summary_zh": "Gemini Nano Banana 3 from Google is now available on AI Gateway. It generates images from text prompts and edits existing images from an instruction, with output up to 4K, and upscales existing images to 2K or 4K. Use generateText or streamText in AI SDK to receive the generated image as a file. Set the output size ( …",
+      "summary_en": "Gemini Nano Banana 3 from Google is now available on AI Gateway. It generates images from text prompts and edits existing images from an instruction, with output up to 4K, and upscales existing images to 2K or 4K. Use generateText or streamText in AI SDK to receive the generated image as a file. Set the output size ( …",
+      "title_text": "Gemini Nano Banana 3 now available on AI Gateway",
+      "summary_text": "Gemini Nano Banana 3 from Google is now available on AI Gateway. It generates images from text prompts and edits existing images from an instruction, with output up to 4K, and upscales existing images to 2K or 4K. Use generateText or streamText in AI SDK to receive the generated image as a file. Set the output size ( …",
+      "source_id": "7",
+      "source_name": "Vercel Blog",
+      "url": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
+      "published_at": "2026-12-08T00:00:00.000Z",
       "tags": [],
       "read_at": null,
       "saved": false
@@ -495,30 +1043,6 @@
       "saved": false
     },
     {
-      "id": "1978",
-      "title": {
-        "zh": "0.176.0-alpha.37",
-        "en": "0.176.0-alpha.37"
-      },
-      "summary": {
-        "zh": "Release 0.176.0-alpha.37",
-        "en": "Release 0.176.0-alpha.37"
-      },
-      "title_zh": "0.176.0-alpha.37",
-      "title_en": "0.176.0-alpha.37",
-      "summary_zh": "Release 0.176.0-alpha.37",
-      "summary_en": "Release 0.176.0-alpha.37",
-      "title_text": "0.176.0-alpha.37",
-      "summary_text": "Release 0.176.0-alpha.37",
-      "source_id": "10",
-      "source_name": "openai/codex releases",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.37",
-      "published_at": "2026-12-07T22:42:28.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
       "id": "1979",
       "title": {
         "zh": "A web app for running live transcription through Cohere Transcribe 2",
@@ -538,30 +1062,6 @@
       "source_name": "Simon Willison",
       "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
       "published_at": "2026-12-07T21:46:56.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1980",
-      "title": {
-        "zh": "0.176.0-alpha.36",
-        "en": "0.176.0-alpha.36"
-      },
-      "summary": {
-        "zh": "Release 0.176.0-alpha.36",
-        "en": "Release 0.176.0-alpha.36"
-      },
-      "title_zh": "0.176.0-alpha.36",
-      "title_en": "0.176.0-alpha.36",
-      "summary_zh": "Release 0.176.0-alpha.36",
-      "summary_en": "Release 0.176.0-alpha.36",
-      "title_text": "0.176.0-alpha.36",
-      "summary_text": "Release 0.176.0-alpha.36",
-      "source_id": "10",
-      "source_name": "openai/codex releases",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.36",
-      "published_at": "2026-12-07T20:24:30.000Z",
       "tags": [],
       "read_at": null,
       "saved": false
@@ -618,30 +1118,6 @@
       "tags": [
         "AI & ML"
       ],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1983",
-      "title": {
-        "zh": "0.176.0-alpha.35",
-        "en": "0.176.0-alpha.35"
-      },
-      "summary": {
-        "zh": "Release 0.176.0-alpha.35",
-        "en": "Release 0.176.0-alpha.35"
-      },
-      "title_zh": "0.176.0-alpha.35",
-      "title_en": "0.176.0-alpha.35",
-      "summary_zh": "Release 0.176.0-alpha.35",
-      "summary_en": "Release 0.176.0-alpha.35",
-      "title_text": "0.176.0-alpha.35",
-      "summary_text": "Release 0.176.0-alpha.35",
-      "source_id": "10",
-      "source_name": "openai/codex releases",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.35",
-      "published_at": "2026-12-07T14:16:38.000Z",
-      "tags": [],
       "read_at": null,
       "saved": false
     },
@@ -1367,33 +1843,6 @@
       "saved": false
     },
     {
-      "id": "1928",
-      "title": {
-        "zh": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-        "en": "CodeQL 2.27.5/6 improves precision and updates bundled JDK"
-      },
-      "summary": {
-        "zh": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec… The post CodeQL 2.27.5/6 improves precision and updates bundled JDK appeared first on The GitHub Blog .",
-        "en": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec… The post CodeQL 2.27.5/6 improves precision and updates bundled JDK appeared first on The GitHub Blog ."
-      },
-      "title_zh": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-      "title_en": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-      "summary_zh": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec… The post CodeQL 2.27.5/6 improves precision and updates bundled JDK appeared first on The GitHub Blog .",
-      "summary_en": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec… The post CodeQL 2.27.5/6 improves precision and updates bundled JDK appeared first on The GitHub Blog .",
-      "title_text": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-      "summary_text": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec… The post CodeQL 2.27.5/6 improves precision and updates bundled JDK appeared first on The GitHub Blog .",
-      "source_id": "4",
-      "source_name": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
-      "published_at": "2026-12-04T09:57:29.000Z",
-      "tags": [
-        "Improvement",
-        "Application Security"
-      ],
-      "read_at": null,
-      "saved": false
-    },
-    {
       "id": "1882",
       "title": {
         "zh": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
@@ -1438,60 +1887,6 @@
       "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
       "published_at": "2026-12-04T04:16:07.000Z",
       "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1886",
-      "title": {
-        "zh": "GitHub Copilot server-to-server authentication is now generally available",
-        "en": "GitHub Copilot server-to-server authentication is now generally available"
-      },
-      "summary": {
-        "zh": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog .",
-        "en": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog ."
-      },
-      "title_zh": "GitHub Copilot server-to-server authentication is now generally available",
-      "title_en": "GitHub Copilot server-to-server authentication is now generally available",
-      "summary_zh": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog .",
-      "summary_en": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog .",
-      "title_text": "GitHub Copilot server-to-server authentication is now generally available",
-      "summary_text": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog .",
-      "source_id": "4",
-      "source_name": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
-      "published_at": "2026-12-04T01:29:34.000Z",
-      "tags": [
-        "Improvement",
-        "Copilot"
-      ],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1888",
-      "title": {
-        "zh": "Pull request Overview updates for comments and reviews",
-        "en": "Pull request Overview updates for comments and reviews"
-      },
-      "summary": {
-        "zh": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page. The post Pull request Overview updates for comments and reviews appeared first on The GitHub Blog .",
-        "en": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page. The post Pull request Overview updates for comments and reviews appeared first on The GitHub Blog ."
-      },
-      "title_zh": "Pull request Overview updates for comments and reviews",
-      "title_en": "Pull request Overview updates for comments and reviews",
-      "summary_zh": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page. The post Pull request Overview updates for comments and reviews appeared first on The GitHub Blog .",
-      "summary_en": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page. The post Pull request Overview updates for comments and reviews appeared first on The GitHub Blog .",
-      "title_text": "Pull request Overview updates for comments and reviews",
-      "summary_text": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page. The post Pull request Overview updates for comments and reviews appeared first on The GitHub Blog .",
-      "source_id": "4",
-      "source_name": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
-      "published_at": "2026-12-04T00:30:02.000Z",
-      "tags": [
-        "Improvement",
-        "Collaboration Tools"
-      ],
       "read_at": null,
       "saved": false
     },
@@ -1589,411 +1984,6 @@
       "source_name": "Vercel Blog",
       "url": "https://vercel.com/changelog/vercel-sandbox-now-supports-arm",
       "published_at": "2026-12-04T00:00:00.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1948",
-      "title": {
-        "zh": "Vercel Connect adds Jira webhook events",
-        "en": "Vercel Connect adds Jira webhook events"
-      },
-      "summary": {
-        "zh": "Vercel Connect now supports webhook triggers for Jira . Connect registers the webhook with Jira Cloud, verifies each event, and forwards it to your project. Triggers cover all 20 Jira dynamic webhook events across issues, comments, sprints, and project versions. Normally, webhooks stay active in Jira for only 30 days,…",
-        "en": "Vercel Connect now supports webhook triggers for Jira . Connect registers the webhook with Jira Cloud, verifies each event, and forwards it to your project. Triggers cover all 20 Jira dynamic webhook events across issues, comments, sprints, and project versions. Normally, webhooks stay active in Jira for only 30 days,…"
-      },
-      "title_zh": "Vercel Connect adds Jira webhook events",
-      "title_en": "Vercel Connect adds Jira webhook events",
-      "summary_zh": "Vercel Connect now supports webhook triggers for Jira . Connect registers the webhook with Jira Cloud, verifies each event, and forwards it to your project. Triggers cover all 20 Jira dynamic webhook events across issues, comments, sprints, and project versions. Normally, webhooks stay active in Jira for only 30 days,…",
-      "summary_en": "Vercel Connect now supports webhook triggers for Jira . Connect registers the webhook with Jira Cloud, verifies each event, and forwards it to your project. Triggers cover all 20 Jira dynamic webhook events across issues, comments, sprints, and project versions. Normally, webhooks stay active in Jira for only 30 days,…",
-      "title_text": "Vercel Connect adds Jira webhook events",
-      "summary_text": "Vercel Connect now supports webhook triggers for Jira . Connect registers the webhook with Jira Cloud, verifies each event, and forwards it to your project. Triggers cover all 20 Jira dynamic webhook events across issues, comments, sprints, and project versions. Normally, webhooks stay active in Jira for only 30 days,…",
-      "source_id": "7",
-      "source_name": "Vercel Blog",
-      "url": "https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1889",
-      "title": {
-        "zh": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-        "en": "Welcome Qwen 4: Cutting-edge intelligence on-device"
-      },
-      "summary": {
-        "zh": "",
-        "en": ""
-      },
-      "title_zh": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "title_en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "summary_zh": "",
-      "summary_en": "",
-      "title_text": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "summary_text": "",
-      "source_id": "8",
-      "source_name": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/qwen4",
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1890",
-      "title": {
-        "zh": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-        "en": "Creating tables and data entry in Datasette (Datasette Advent Day 3)"
-      },
-      "summary": {
-        "zh": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.…",
-        "en": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.…"
-      },
-      "title_zh": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-      "title_en": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-      "summary_zh": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.…",
-      "summary_en": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.…",
-      "title_text": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-      "summary_text": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.…",
-      "source_id": "2",
-      "source_name": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
-      "published_at": "2026-12-03T23:59:21.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1891",
-      "title": {
-        "zh": "Copilot code review: Dependency vulnerability and license compliance scans",
-        "en": "Copilot code review: Dependency vulnerability and license compliance scans"
-      },
-      "summary": {
-        "zh": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog .",
-        "en": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog ."
-      },
-      "title_zh": "Copilot code review: Dependency vulnerability and license compliance scans",
-      "title_en": "Copilot code review: Dependency vulnerability and license compliance scans",
-      "summary_zh": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog .",
-      "summary_en": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog .",
-      "title_text": "Copilot code review: Dependency vulnerability and license compliance scans",
-      "summary_text": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog .",
-      "source_id": "4",
-      "source_name": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
-      "published_at": "2026-12-03T23:47:58.000Z",
-      "tags": [
-        "Release",
-        "Copilot",
-        "Supply Chain Security"
-      ],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1894",
-      "title": {
-        "zh": "Focused issue timeline in public preview",
-        "en": "Focused issue timeline in public preview"
-      },
-      "summary": {
-        "zh": "Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation. The post Focused issue timeline in public preview appeared first on The GitHub Blog .",
-        "en": "Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation. The post Focused issue timeline in public preview appeared first on The GitHub Blog ."
-      },
-      "title_zh": "Focused issue timeline in public preview",
-      "title_en": "Focused issue timeline in public preview",
-      "summary_zh": "Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation. The post Focused issue timeline in public preview appeared first on The GitHub Blog .",
-      "summary_en": "Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation. The post Focused issue timeline in public preview appeared first on The GitHub Blog .",
-      "title_text": "Focused issue timeline in public preview",
-      "summary_text": "Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation. The post Focused issue timeline in public preview appeared first on The GitHub Blog .",
-      "source_id": "4",
-      "source_name": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
-      "published_at": "2026-12-03T20:26:56.000Z",
-      "tags": [
-        "Release",
-        "Projects and Issues"
-      ],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1897",
-      "title": {
-        "zh": "datasette-graphql 3.1a0",
-        "en": "datasette-graphql 3.1a0"
-      },
-      "summary": {
-        "zh": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundle…",
-        "en": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundle…"
-      },
-      "title_zh": "datasette-graphql 3.1a0",
-      "title_en": "datasette-graphql 3.1a0",
-      "summary_zh": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundle…",
-      "summary_en": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundle…",
-      "title_text": "datasette-graphql 3.1a0",
-      "summary_text": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundle…",
-      "source_id": "2",
-      "source_name": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-      "published_at": "2026-12-03T19:04:57.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1898",
-      "title": {
-        "zh": "Vercel CDN adds cache bypass rules for frameworks",
-        "en": "Vercel CDN adds cache bypass rules for frameworks"
-      },
-      "summary": {
-        "zh": "Frameworks can now add afterCacheBypass rules that serve or bypass a cached page based on headers from the request, the cached response, or both. Bypass rules are set through the Build Output API , which frameworks can use to produce a Vercel deployment with platform features like Vercel Functions, routing, and cachin…",
-        "en": "Frameworks can now add afterCacheBypass rules that serve or bypass a cached page based on headers from the request, the cached response, or both. Bypass rules are set through the Build Output API , which frameworks can use to produce a Vercel deployment with platform features like Vercel Functions, routing, and cachin…"
-      },
-      "title_zh": "Vercel CDN adds cache bypass rules for frameworks",
-      "title_en": "Vercel CDN adds cache bypass rules for frameworks",
-      "summary_zh": "Frameworks can now add afterCacheBypass rules that serve or bypass a cached page based on headers from the request, the cached response, or both. Bypass rules are set through the Build Output API , which frameworks can use to produce a Vercel deployment with platform features like Vercel Functions, routing, and cachin…",
-      "summary_en": "Frameworks can now add afterCacheBypass rules that serve or bypass a cached page based on headers from the request, the cached response, or both. Bypass rules are set through the Build Output API , which frameworks can use to produce a Vercel deployment with platform features like Vercel Functions, routing, and cachin…",
-      "title_text": "Vercel CDN adds cache bypass rules for frameworks",
-      "summary_text": "Frameworks can now add afterCacheBypass rules that serve or bypass a cached page based on headers from the request, the cached response, or both. Bypass rules are set through the Build Output API , which frameworks can use to produce a Vercel deployment with platform features like Vercel Functions, routing, and cachin…",
-      "source_id": "7",
-      "source_name": "Vercel Blog",
-      "url": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
-      "published_at": "2026-12-03T18:08:00.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1899",
-      "title": {
-        "zh": "Introducing mid-conversation instructions in the Gemini API",
-        "en": "Introducing mid-conversation instructions in the Gemini API"
-      },
-      "summary": {
-        "zh": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-        "en": "Update system instructions and tools mid-conversation while preserving your prompt cache."
-      },
-      "title_zh": "Introducing mid-conversation instructions in the Gemini API",
-      "title_en": "Introducing mid-conversation instructions in the Gemini API",
-      "summary_zh": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "summary_en": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "title_text": "Introducing mid-conversation instructions in the Gemini API",
-      "summary_text": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "source_id": "9",
-      "source_name": "Google AI Blog",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "published_at": "2026-12-03T18:00:00.000Z",
-      "tags": [
-        "Developer tools",
-        "AI"
-      ],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1902",
-      "title": {
-        "zh": "The latest AI news we announced in November 2026",
-        "en": "The latest AI news we announced in November 2026"
-      },
-      "summary": {
-        "zh": "Here are Google’s latest AI updates from November 2026",
-        "en": "Here are Google’s latest AI updates from November 2026"
-      },
-      "title_zh": "The latest AI news we announced in November 2026",
-      "title_en": "The latest AI news we announced in November 2026",
-      "summary_zh": "Here are Google’s latest AI updates from November 2026",
-      "summary_en": "Here are Google’s latest AI updates from November 2026",
-      "title_text": "The latest AI news we announced in November 2026",
-      "summary_text": "Here are Google’s latest AI updates from November 2026",
-      "source_id": "9",
-      "source_name": "Google AI Blog",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "published_at": "2026-12-03T17:00:00.000Z",
-      "tags": [
-        "AI",
-        "Google DeepMind",
-        "Gemini models",
-        "Gemini App"
-      ],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1903",
-      "title": {
-        "zh": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-        "en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
-      },
-      "summary": {
-        "zh": "",
-        "en": ""
-      },
-      "title_zh": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "title_en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "summary_zh": "",
-      "summary_en": "",
-      "title_text": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "summary_text": "",
-      "source_id": "8",
-      "source_name": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "published_at": "2026-12-03T15:55:32.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1904",
-      "title": {
-        "zh": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-        "en": "Intuit and OpenAI build NightFalcon to secure complex workflows"
-      },
-      "summary": {
-        "zh": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-        "en": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
-      },
-      "title_zh": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "title_en": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary_zh": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "summary_en": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "title_text": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary_text": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "source_id": "3",
-      "source_name": "OpenAI Blog",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "published_at": "2026-12-03T14:00:00.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1905",
-      "title": {
-        "zh": "3 Gemini holiday trends — and prompts to try",
-        "en": "3 Gemini holiday trends — and prompts to try"
-      },
-      "summary": {
-        "zh": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-        "en": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
-      },
-      "title_zh": "3 Gemini holiday trends — and prompts to try",
-      "title_en": "3 Gemini holiday trends — and prompts to try",
-      "summary_zh": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "summary_en": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "title_text": "3 Gemini holiday trends — and prompts to try",
-      "summary_text": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "source_id": "9",
-      "source_name": "Google AI Blog",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "published_at": "2026-12-03T14:00:00.000Z",
-      "tags": [
-        "Gemini App",
-        "Gemini",
-        "AI"
-      ],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1906",
-      "title": {
-        "zh": "How we measure alignment",
-        "en": "How we measure alignment"
-      },
-      "summary": {
-        "zh": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-        "en": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
-      },
-      "title_zh": "How we measure alignment",
-      "title_en": "How we measure alignment",
-      "summary_zh": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "summary_en": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "title_text": "How we measure alignment",
-      "summary_text": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "source_id": "3",
-      "source_name": "OpenAI Blog",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "published_at": "2026-12-03T12:00:00.000Z",
-      "tags": [
-        "Safety and Alignment"
-      ],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1907",
-      "title": {
-        "zh": "Builds now initialize up to 14s faster",
-        "en": "Builds now initialize up to 14s faster"
-      },
-      "summary": {
-        "zh": "The slowest build cache restores dropped from seconds to milliseconds. The gain carries into build initialization, the stretch between build start and the build command running. Across all plans that phase is now 2.3s faster on average, and 6.5s faster at P90. The improvement grows with build cache size, with P99 impr…",
-        "en": "The slowest build cache restores dropped from seconds to milliseconds. The gain carries into build initialization, the stretch between build start and the build command running. Across all plans that phase is now 2.3s faster on average, and 6.5s faster at P90. The improvement grows with build cache size, with P99 impr…"
-      },
-      "title_zh": "Builds now initialize up to 14s faster",
-      "title_en": "Builds now initialize up to 14s faster",
-      "summary_zh": "The slowest build cache restores dropped from seconds to milliseconds. The gain carries into build initialization, the stretch between build start and the build command running. Across all plans that phase is now 2.3s faster on average, and 6.5s faster at P90. The improvement grows with build cache size, with P99 impr…",
-      "summary_en": "The slowest build cache restores dropped from seconds to milliseconds. The gain carries into build initialization, the stretch between build start and the build command running. Across all plans that phase is now 2.3s faster on average, and 6.5s faster at P90. The improvement grows with build cache size, with P99 impr…",
-      "title_text": "Builds now initialize up to 14s faster",
-      "summary_text": "The slowest build cache restores dropped from seconds to milliseconds. The gain carries into build initialization, the stretch between build start and the build command running. Across all plans that phase is now 2.3s faster on average, and 6.5s faster at P90. The improvement grows with build cache size, with P99 impr…",
-      "source_id": "7",
-      "source_name": "Vercel Blog",
-      "url": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
-      "published_at": "2026-12-03T11:52:44.606Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1908",
-      "title": {
-        "zh": "Pillsbury is rethinking access to its collective legal knowledge",
-        "en": "Pillsbury is rethinking access to its collective legal knowledge"
-      },
-      "summary": {
-        "zh": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-        "en": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
-      },
-      "title_zh": "Pillsbury is rethinking access to its collective legal knowledge",
-      "title_en": "Pillsbury is rethinking access to its collective legal knowledge",
-      "summary_zh": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "summary_en": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "title_text": "Pillsbury is rethinking access to its collective legal knowledge",
-      "summary_text": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "source_id": "3",
-      "source_name": "OpenAI Blog",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "published_at": "2026-12-03T08:00:00.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1843",
-      "title": {
-        "zh": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-        "en": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now"
-      },
-      "summary": {
-        "zh": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
-        "en": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory."
-      },
-      "title_zh": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-      "title_en": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-      "summary_zh": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
-      "summary_en": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
-      "title_text": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-      "summary_text": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
-      "source_id": "6",
-      "source_name": "Latent Space",
-      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-      "published_at": "2026-12-03T06:03:43.000Z",
       "tags": [],
       "read_at": null,
       "saved": false
