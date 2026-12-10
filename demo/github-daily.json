@@ -18,16 +18,69 @@
   "items": [
     {
       "rank": 1,
+      "full_name": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "coze",
+        "deepseek",
+        "dify",
+        "dingtalk",
+        "discord",
+        "feishu",
+        "kook",
+        "langbot",
+        "lark",
+        "line",
+        "llm",
+        "n8n",
+        "ollama",
+        "openai",
+        "plugins",
+        "qq",
+        "rag",
+        "telegram",
+        "wechat"
+      ],
+      "stars": 21681,
+      "stars_delta": 949,
+      "forks": 2034,
+      "forks_delta": 86,
+      "html_url": "https://github.com/langbot-app/LangBot",
+      "snapshot_at": "2026-12-10T23:06:40.714Z",
+      "purpose": {
+        "zh": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+        "en": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow"
+      },
+      "strengths": {
+        "zh": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…",
+        "en": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…"
+      },
+      "innovations": {
+        "zh": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…",
+        "en": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…"
+      },
+      "purpose_zh": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "purpose_en": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "strengths_zh": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…",
+      "strengths_en": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…",
+      "innovations_zh": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…",
+      "innovations_en": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 2,
       "full_name": "magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "topics": [],
-      "stars": 15025,
-      "stars_delta": 1061,
-      "forks": 1263,
-      "forks_delta": 89,
+      "stars": 16372,
+      "stars_delta": 1347,
+      "forks": 1377,
+      "forks_delta": 114,
       "html_url": "https://github.com/magnitudedev/magnitude",
-      "snapshot_at": "2026-12-10T03:20:46.430Z",
+      "snapshot_at": "2026-12-10T23:06:40.714Z",
       "purpose": {
         "zh": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
@@ -49,195 +102,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 2,
-      "full_name": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "ai",
-        "ai-penetration-testing",
-        "autonomous-exploit-testing",
-        "cybersecurity",
-        "generative-ai",
-        "hacking",
-        "langchain",
-        "langgraph",
-        "llm",
-        "pentest",
-        "pentesting"
-      ],
-      "stars": 10058,
-      "stars_delta": 574,
-      "forks": 1898,
-      "forks_delta": 40,
-      "html_url": "https://github.com/BitterSecurity/Decepticon",
-      "snapshot_at": "2026-12-10T03:20:46.430Z",
-      "purpose": {
-        "zh": "Autonomous Hacking Agent for Red Team",
-        "en": "Autonomous Hacking Agent for Red Team"
-      },
-      "strengths": {
-        "zh": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
-        "en": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…"
-      },
-      "innovations": {
-        "zh": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
-        "en": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…"
-      },
-      "purpose_zh": "Autonomous Hacking Agent for Red Team",
-      "purpose_en": "Autonomous Hacking Agent for Red Team",
-      "strengths_zh": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
-      "strengths_en": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
-      "innovations_zh": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
-      "innovations_en": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
-      "insights_source": "readme-excerpt"
-    },
-    {
       "rank": 3,
-      "full_name": "unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "ai",
-        "chatgpt",
-        "deepseek",
-        "fine-tuning",
-        "gemma",
-        "image-generation",
-        "llama",
-        "llm",
-        "llms",
-        "openai",
-        "python",
-        "qwen",
-        "reinforcement-learning",
-        "self-hosted",
-        "stable-diffusion",
-        "text-to-speech",
-        "tts",
-        "ui",
-        "unsloth"
-      ],
-      "stars": 82930,
-      "stars_delta": 256,
-      "forks": 7977,
-      "forks_delta": 21,
-      "html_url": "https://github.com/unslothai/unsloth",
-      "snapshot_at": "2026-12-10T03:20:46.430Z",
-      "purpose": {
-        "zh": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-        "en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
-      },
-      "strengths": {
-        "zh": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…",
-        "en": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…"
-      },
-      "innovations": {
-        "zh": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…",
-        "en": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…"
-      },
-      "purpose_zh": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "purpose_en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "strengths_zh": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…",
-      "strengths_en": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…",
-      "innovations_zh": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…",
-      "innovations_en": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 4,
-      "full_name": "hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "language": "Python",
-      "topics": [
-        "agentic-ai",
-        "agents",
-        "ai-memory",
-        "memory"
-      ],
-      "stars": 68507,
-      "stars_delta": 1576,
-      "forks": 8231,
-      "forks_delta": 347,
-      "html_url": "https://github.com/hindsightai/hindsight",
-      "snapshot_at": "2026-12-10T03:20:46.430Z",
-      "purpose": {
-        "zh": "Hindsight: Agent Memory That Learns",
-        "en": "Hindsight: Agent Memory That Learns"
-      },
-      "strengths": {
-        "zh": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud --- What is Hindsight? Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on rec…",
-        "en": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud --- What is Hindsight? Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on rec…"
-      },
-      "innovations": {
-        "zh": "…knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 Vectorize is now Hindsight AI: the company behind Hindsight now goes by its name, at hindsight.ai. The project stays MIT licensed, now at git…",
-        "en": "…knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 Vectorize is now Hindsight AI: the company behind Hindsight now goes by its name, at hindsight.ai. The project stays MIT licensed, now at git…"
-      },
-      "purpose_zh": "Hindsight: Agent Memory That Learns",
-      "purpose_en": "Hindsight: Agent Memory That Learns",
-      "strengths_zh": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud --- What is Hindsight? Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on rec…",
-      "strengths_en": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud --- What is Hindsight? Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on rec…",
-      "innovations_zh": "…knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 Vectorize is now Hindsight AI: the company behind Hindsight now goes by its name, at hindsight.ai. The project stays MIT licensed, now at git…",
-      "innovations_en": "…knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 Vectorize is now Hindsight AI: the company behind Hindsight now goes by its name, at hindsight.ai. The project stays MIT licensed, now at git…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 5,
-      "full_name": "ruvnet/ruflo",
-      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-      "language": "TypeScript",
-      "topics": [
-        "agent-memory",
-        "agent-orchestration",
-        "agentic-ai",
-        "agentic-workflow",
-        "ai-agents",
-        "autonomous-agents",
-        "claude",
-        "claude-code",
-        "codex",
-        "hnsw",
-        "mcp",
-        "mcp-server",
-        "multi-agent",
-        "multi-agent-systems",
-        "plugins",
-        "rvf",
-        "swarm",
-        "swarm-intelligence",
-        "typescript",
-        "vector-search"
-      ],
-      "stars": 83853,
-      "stars_delta": 234,
-      "forks": 9889,
-      "forks_delta": 16,
-      "html_url": "https://github.com/ruvnet/ruflo",
-      "snapshot_at": "2026-12-10T03:20:46.430Z",
-      "purpose": {
-        "zh": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-        "en": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated"
-      },
-      "strengths": {
-        "zh": "An agent meta-harness for Claude Code and Codex. ruOS Desktop Get ruOS free → · Connect it to ChatGPT or Claude via MCP: https://ruos.cognitum.one/mcp Run your first task Run this in your project folder: Then open Claude Code in t…",
-        "en": "An agent meta-harness for Claude Code and Codex. ruOS Desktop Get ruOS free → · Connect it to ChatGPT or Claude via MCP: https://ruos.cognitum.one/mcp Run your first task Run this in your project folder: Then open Claude Code in t…"
-      },
-      "innovations": {
-        "zh": "…t. Codex and other MCP clients work too: point them at npx -y ruflo@latest mcp start. Check the result. Ask the agent to name the module it chose, show the test it added, and report the test command and result. Review the diff in…",
-        "en": "…t. Codex and other MCP clients work too: point them at npx -y ruflo@latest mcp start. Check the result. Ask the agent to name the module it chose, show the test it added, and report the test command and result. Review the diff in…"
-      },
-      "purpose_zh": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-      "purpose_en": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-      "strengths_zh": "An agent meta-harness for Claude Code and Codex. ruOS Desktop Get ruOS free → · Connect it to ChatGPT or Claude via MCP: https://ruos.cognitum.one/mcp Run your first task Run this in your project folder: Then open Claude Code in t…",
-      "strengths_en": "An agent meta-harness for Claude Code and Codex. ruOS Desktop Get ruOS free → · Connect it to ChatGPT or Claude via MCP: https://ruos.cognitum.one/mcp Run your first task Run this in your project folder: Then open Claude Code in t…",
-      "innovations_zh": "…t. Codex and other MCP clients work too: point them at npx -y ruflo@latest mcp start. Check the result. Ask the agent to name the module it chose, show the test it added, and report the test command and result. Review the diff in…",
-      "innovations_en": "…t. Codex and other MCP clients work too: point them at npx -y ruflo@latest mcp start. Check the result. Ask the agent to name the module it chose, show the test it added, and report the test command and result. Review the diff in…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 6,
       "full_name": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
@@ -263,12 +128,12 @@
         "skills",
         "zed-extension"
       ],
-      "stars": 35455,
-      "stars_delta": 246,
-      "forks": 2445,
-      "forks_delta": 16,
+      "stars": 35832,
+      "stars_delta": 377,
+      "forks": 2451,
+      "forks_delta": 6,
       "html_url": "https://github.com/mksglu/context-mode",
-      "snapshot_at": "2026-12-10T03:20:46.430Z",
+      "snapshot_at": "2026-12-10T23:06:40.714Z",
       "purpose": {
         "zh": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
@@ -290,7 +155,318 @@
       "insights_source": "readme-excerpt"
     },
     {
+      "rank": 4,
+      "full_name": "forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "topics": [],
+      "stars": 1331,
+      "stars_delta": 4,
+      "forks": 454,
+      "forks_delta": 0,
+      "html_url": "https://github.com/forcedotcom/sf-skills",
+      "snapshot_at": "2026-12-10T23:06:40.714Z",
+      "purpose": {
+        "zh": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "en": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
+      },
+      "strengths": {
+        "zh": "Salesforce Skills and Plugins Library This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web…",
+        "en": "Salesforce Skills and Plugins Library This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web…"
+      },
+      "innovations": {
+        "zh": "…s, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest. The skills are contributed by Salesforce and the broader community. The skills library is optimized for A…",
+        "en": "…s, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest. The skills are contributed by Salesforce and the broader community. The skills library is optimized for A…"
+      },
+      "purpose_zh": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "purpose_en": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "strengths_zh": "Salesforce Skills and Plugins Library This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web…",
+      "strengths_en": "Salesforce Skills and Plugins Library This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web…",
+      "innovations_zh": "…s, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest. The skills are contributed by Salesforce and the broader community. The skills library is optimized for A…",
+      "innovations_en": "…s, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest. The skills are contributed by Salesforce and the broader community. The skills library is optimized for A…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 5,
+      "full_name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "hermes",
+        "hermes-agent",
+        "llm",
+        "nous-research",
+        "openai"
+      ],
+      "stars": 270191,
+      "stars_delta": 376,
+      "forks": 61707,
+      "forks_delta": 0,
+      "html_url": "https://github.com/NousResearch/hermes-agent",
+      "snapshot_at": "2026-12-10T23:06:40.714Z",
+      "purpose": {
+        "zh": "The agent that grows with you",
+        "en": "The agent that grows with you"
+      },
+      "strengths": {
+        "zh": "Hermes Agent ☤ Hermes Agent Hermes Desktop The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persi…",
+        "en": "Hermes Agent ☤ Hermes Agent Hermes Desktop The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persi…"
+      },
+      "innovations": {
+        "zh": "…cture that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch…",
+        "en": "…cture that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch…"
+      },
+      "purpose_zh": "The agent that grows with you",
+      "purpose_en": "The agent that grows with you",
+      "strengths_zh": "Hermes Agent ☤ Hermes Agent Hermes Desktop The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persi…",
+      "strengths_en": "Hermes Agent ☤ Hermes Agent Hermes Desktop The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persi…",
+      "innovations_zh": "…cture that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch…",
+      "innovations_en": "…cture that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 6,
+      "full_name": "hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai-memory",
+        "memory"
+      ],
+      "stars": 69622,
+      "stars_delta": 1115,
+      "forks": 8437,
+      "forks_delta": 206,
+      "html_url": "https://github.com/hindsightai/hindsight",
+      "snapshot_at": "2026-12-10T23:06:40.714Z",
+      "purpose": {
+        "zh": "Hindsight: Agent Memory That Learns",
+        "en": "Hindsight: Agent Memory That Learns"
+      },
+      "strengths": {
+        "zh": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud --- What is Hindsight? Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on rec…",
+        "en": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud --- What is Hindsight? Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on rec…"
+      },
+      "innovations": {
+        "zh": "…knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 Vectorize is now Hindsight AI: the company behind Hindsight now goes by its name, at hindsight.ai. The project stays MIT licensed, now at git…",
+        "en": "…knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 Vectorize is now Hindsight AI: the company behind Hindsight now goes by its name, at hindsight.ai. The project stays MIT licensed, now at git…"
+      },
+      "purpose_zh": "Hindsight: Agent Memory That Learns",
+      "purpose_en": "Hindsight: Agent Memory That Learns",
+      "strengths_zh": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud --- What is Hindsight? Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on rec…",
+      "strengths_en": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud --- What is Hindsight? Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on rec…",
+      "innovations_zh": "…knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 Vectorize is now Hindsight AI: the company behind Hindsight now goes by its name, at hindsight.ai. The project stays MIT licensed, now at git…",
+      "innovations_en": "…knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 Vectorize is now Hindsight AI: the company behind Hindsight now goes by its name, at hindsight.ai. The project stays MIT licensed, now at git…",
+      "insights_source": "readme-excerpt"
+    },
+    {
       "rank": 7,
+      "full_name": "XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "language": "CSS",
+      "topics": [
+        "awesome",
+        "jobleap"
+      ],
+      "stars": 10928,
+      "stars_delta": 1008,
+      "forks": 1003,
+      "forks_delta": 79,
+      "html_url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "snapshot_at": "2026-12-10T23:06:40.714Z",
+      "purpose": {
+        "zh": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+        "en": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights."
+      },
+      "strengths": {
+        "zh": "兼职赚钱方案博物馆 贡献方式 欢迎大家贡献关于使用AI赚钱的案例，包括文章、网站、博客、推文等。 贡献方法 - 欢迎投稿，推荐或自荐文章/软件/资源，请提交 issue 。 AI副业赚钱资讯合集 这是一个关于AI副业赚钱方法、工具和平台的合集，希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入。 如何开始副业最稳妥 四条建议 - 做内容搞流量：通过搞流量找到需要产品的用户，与别人合作促成交易。 - 卖铲子而非挖金子：挖金子风险大，卖工具更容易。 -…",
+        "en": "兼职赚钱方案博物馆 贡献方式 欢迎大家贡献关于使用AI赚钱的案例，包括文章、网站、博客、推文等。 贡献方法 - 欢迎投稿，推荐或自荐文章/软件/资源，请提交 issue 。 AI副业赚钱资讯合集 这是一个关于AI副业赚钱方法、工具和平台的合集，希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入。 如何开始副业最稳妥 四条建议 - 做内容搞流量：通过搞流量找到需要产品的用户，与别人合作促成交易。 - 卖铲子而非挖金子：挖金子风险大，卖工具更容易。 -…"
+      },
+      "innovations": {
+        "zh": "…航站点数据集 🧠 世界上覆盖最全的优秀Qwen提示语大全 写给 0-1 岁的初创公司合伙人 系列文章汇总 1. 什么是 MAU 指标，什么是 ARR、PMF 2. 可转债和可转换优先股区别 3. 新型融资工具 SAFE 的定义和方案 4. 出海产品运营的推广渠道 5. 应用发布上线启动前的自查清单 6. 出海常用技术栈组合 7. 一文看懂：天使轮、A 轮、B 轮… 创业公司的融资轮次到底是啥？ 8. LTV/CAC ＞ 3？详解单位经济模型的健康度 9.…",
+        "en": "…航站点数据集 🧠 世界上覆盖最全的优秀Qwen提示语大全 写给 0-1 岁的初创公司合伙人 系列文章汇总 1. 什么是 MAU 指标，什么是 ARR、PMF 2. 可转债和可转换优先股区别 3. 新型融资工具 SAFE 的定义和方案 4. 出海产品运营的推广渠道 5. 应用发布上线启动前的自查清单 6. 出海常用技术栈组合 7. 一文看懂：天使轮、A 轮、B 轮… 创业公司的融资轮次到底是啥？ 8. LTV/CAC ＞ 3？详解单位经济模型的健康度 9.…"
+      },
+      "purpose_zh": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "purpose_en": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "strengths_zh": "兼职赚钱方案博物馆 贡献方式 欢迎大家贡献关于使用AI赚钱的案例，包括文章、网站、博客、推文等。 贡献方法 - 欢迎投稿，推荐或自荐文章/软件/资源，请提交 issue 。 AI副业赚钱资讯合集 这是一个关于AI副业赚钱方法、工具和平台的合集，希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入。 如何开始副业最稳妥 四条建议 - 做内容搞流量：通过搞流量找到需要产品的用户，与别人合作促成交易。 - 卖铲子而非挖金子：挖金子风险大，卖工具更容易。 -…",
+      "strengths_en": "兼职赚钱方案博物馆 贡献方式 欢迎大家贡献关于使用AI赚钱的案例，包括文章、网站、博客、推文等。 贡献方法 - 欢迎投稿，推荐或自荐文章/软件/资源，请提交 issue 。 AI副业赚钱资讯合集 这是一个关于AI副业赚钱方法、工具和平台的合集，希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入。 如何开始副业最稳妥 四条建议 - 做内容搞流量：通过搞流量找到需要产品的用户，与别人合作促成交易。 - 卖铲子而非挖金子：挖金子风险大，卖工具更容易。 -…",
+      "innovations_zh": "…航站点数据集 🧠 世界上覆盖最全的优秀Qwen提示语大全 写给 0-1 岁的初创公司合伙人 系列文章汇总 1. 什么是 MAU 指标，什么是 ARR、PMF 2. 可转债和可转换优先股区别 3. 新型融资工具 SAFE 的定义和方案 4. 出海产品运营的推广渠道 5. 应用发布上线启动前的自查清单 6. 出海常用技术栈组合 7. 一文看懂：天使轮、A 轮、B 轮… 创业公司的融资轮次到底是啥？ 8. LTV/CAC ＞ 3？详解单位经济模型的健康度 9.…",
+      "innovations_en": "…航站点数据集 🧠 世界上覆盖最全的优秀Qwen提示语大全 写给 0-1 岁的初创公司合伙人 系列文章汇总 1. 什么是 MAU 指标，什么是 ARR、PMF 2. 可转债和可转换优先股区别 3. 新型融资工具 SAFE 的定义和方案 4. 出海产品运营的推广渠道 5. 应用发布上线启动前的自查清单 6. 出海常用技术栈组合 7. 一文看懂：天使轮、A 轮、B 轮… 创业公司的融资轮次到底是啥？ 8. LTV/CAC ＞ 3？详解单位经济模型的健康度 9.…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 8,
+      "full_name": "zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "topics": [
+        "cross-platform",
+        "desktop",
+        "framework",
+        "gpu",
+        "gpu-acceleration",
+        "gpui",
+        "gui",
+        "mobile",
+        "rust",
+        "web"
+      ],
+      "stars": 4471,
+      "stars_delta": 918,
+      "forks": 144,
+      "forks_delta": 0,
+      "html_url": "https://github.com/zed-industries/gpui",
+      "snapshot_at": "2026-12-10T23:06:40.714Z",
+      "purpose": {
+        "zh": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
+      },
+      "strengths": {
+        "zh": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly (with experimental iOS support), and is free and…",
+        "en": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly (with experimental iOS support), and is free and…"
+      },
+      "innovations": {
+        "zh": "…I makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Design Goals Fast: Draws directly on each platform's graphics API (Metal, DirectX 11, wgpu, WebAssemb…",
+        "en": "…I makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Design Goals Fast: Draws directly on each platform's graphics API (Metal, DirectX 11, wgpu, WebAssemb…"
+      },
+      "purpose_zh": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "purpose_en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "strengths_zh": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly (with experimental iOS support), and is free and…",
+      "strengths_en": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly (with experimental iOS support), and is free and…",
+      "innovations_zh": "…I makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Design Goals Fast: Draws directly on each platform's graphics API (Metal, DirectX 11, wgpu, WebAssemb…",
+      "innovations_en": "…I makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Design Goals Fast: Draws directly on each platform's graphics API (Metal, DirectX 11, wgpu, WebAssemb…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 9,
+      "full_name": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "ai",
+        "dashboard",
+        "gemini-cli-extension",
+        "geopolitics",
+        "mcp",
+        "mcp-server",
+        "monitoring",
+        "news",
+        "opensource",
+        "osint",
+        "palantir",
+        "situation"
+      ],
+      "stars": 92244,
+      "stars_delta": 357,
+      "forks": 14470,
+      "forks_delta": 0,
+      "html_url": "https://github.com/koala73/worldmonitor",
+      "snapshot_at": "2026-12-10T23:06:40.714Z",
+      "purpose": {
+        "zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+      },
+      "strengths": {
+        "zh": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
+        "en": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…"
+      },
+      "innovations": {
+        "zh": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
+        "en": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…"
+      },
+      "purpose_zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "purpose_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "strengths_zh": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
+      "strengths_en": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
+      "innovations_zh": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
+      "innovations_en": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 10,
+      "full_name": "MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "language": "TypeScript",
+      "topics": [
+        "coding-agents",
+        "harness",
+        "minimax"
+      ],
+      "stars": 2964,
+      "stars_delta": 200,
+      "forks": 389,
+      "forks_delta": 0,
+      "html_url": "https://github.com/MiniMax-AI/minimax-code",
+      "snapshot_at": "2026-12-10T23:06:40.714Z",
+      "purpose": {
+        "zh": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "en": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints"
+      },
+      "strengths": {
+        "zh": "MiniMax Code Open-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript &amp; Python SDKs, ACP server, and the Bunny multi-workline coordinator. Download MCode · Install CLI · Technical Report ·…",
+        "en": "MiniMax Code Open-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript &amp; Python SDKs, ACP server, and the Bunny multi-workline coordinator. Download MCode · Install CLI · Technical Report ·…"
+      },
+      "innovations": {
+        "zh": "…an in-process agentic runtime. Use it with a MiniMax account / Token Plan or bring your own API key across OpenAI, Anthropic, and Google Gemini protocols—from an interactive terminal, CI pipelines, Node.js and Python applications…",
+        "en": "…an in-process agentic runtime. Use it with a MiniMax account / Token Plan or bring your own API key across OpenAI, Anthropic, and Google Gemini protocols—from an interactive terminal, CI pipelines, Node.js and Python applications…"
+      },
+      "purpose_zh": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "purpose_en": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "strengths_zh": "MiniMax Code Open-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript &amp; Python SDKs, ACP server, and the Bunny multi-workline coordinator. Download MCode · Install CLI · Technical Report ·…",
+      "strengths_en": "MiniMax Code Open-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript &amp; Python SDKs, ACP server, and the Bunny multi-workline coordinator. Download MCode · Install CLI · Technical Report ·…",
+      "innovations_zh": "…an in-process agentic runtime. Use it with a MiniMax account / Token Plan or bring your own API key across OpenAI, Anthropic, and Google Gemini protocols—from an interactive terminal, CI pipelines, Node.js and Python applications…",
+      "innovations_en": "…an in-process agentic runtime. Use it with a MiniMax account / Token Plan or bring your own API key across OpenAI, Anthropic, and Google Gemini protocols—from an interactive terminal, CI pipelines, Node.js and Python applications…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 11,
+      "full_name": "elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "language": "Java",
+      "topics": [
+        "elasticsearch",
+        "java",
+        "search-engine"
+      ],
+      "stars": 79417,
+      "stars_delta": 167,
+      "forks": 26219,
+      "forks_delta": 31,
+      "html_url": "https://github.com/elastic/elasticsearch",
+      "snapshot_at": "2026-12-10T23:06:40.714Z",
+      "purpose": {
+        "zh": "Free and Open Source, Distributed, RESTful Search Engine",
+        "en": "Free and Open Source, Distributed, RESTful Search Engine"
+      },
+      "strengths": {
+        "zh": "= Elasticsearch Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open…",
+        "en": "= Elasticsearch Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open…"
+      },
+      "innovations": {
+        "zh": "…lasticsearch include: https://www.elastic.co/search-labs/blog/retrieval-augmented-generation-rag[Retrieval Augmented Generation (RAG)] https://www.elastic.co/search-labs/blog/category/vector-search[Vector search] Full-text search…",
+        "en": "…lasticsearch include: https://www.elastic.co/search-labs/blog/retrieval-augmented-generation-rag[Retrieval Augmented Generation (RAG)] https://www.elastic.co/search-labs/blog/category/vector-search[Vector search] Full-text search…"
+      },
+      "purpose_zh": "Free and Open Source, Distributed, RESTful Search Engine",
+      "purpose_en": "Free and Open Source, Distributed, RESTful Search Engine",
+      "strengths_zh": "= Elasticsearch Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open…",
+      "strengths_en": "= Elasticsearch Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open…",
+      "innovations_zh": "…lasticsearch include: https://www.elastic.co/search-labs/blog/retrieval-augmented-generation-rag[Retrieval Augmented Generation (RAG)] https://www.elastic.co/search-labs/blog/category/vector-search[Vector search] Full-text search…",
+      "innovations_en": "…lasticsearch include: https://www.elastic.co/search-labs/blog/retrieval-augmented-generation-rag[Retrieval Augmented Generation (RAG)] https://www.elastic.co/search-labs/blog/category/vector-search[Vector search] Full-text search…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 12,
       "full_name": "PurpleDoubleD/locally-uncensored",
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
@@ -316,12 +492,12 @@
         "video-generation",
         "windows"
       ],
-      "stars": 6459,
-      "stars_delta": 727,
-      "forks": 958,
-      "forks_delta": 55,
+      "stars": 7308,
+      "stars_delta": 849,
+      "forks": 1044,
+      "forks_delta": 86,
       "html_url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "snapshot_at": "2026-12-10T03:20:46.430Z",
+      "snapshot_at": "2026-12-10T23:06:40.714Z",
       "purpose": {
         "zh": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
         "en": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required."
@@ -340,219 +516,6 @@
       "strengths_en": "Locally Uncensored The all-in-one local AI studio for your desktop. Chat, images, video and a coding agent in one app. Install it, pick a model, go. Free and open source. In local mode everything runs on your own machine. No Docke…",
       "innovations_zh": "…r images Images and video in the same window :---::---: The coding agent shows the diff first Agent mode does the legwork --- In short - What it is: one desktop app for AI on your own machine: chat, a coding agent, images and vide…",
       "innovations_en": "…r images Images and video in the same window :---::---: The coding agent shows the diff first Agent mode does the legwork --- In short - What it is: one desktop app for AI on your own machine: chat, a coding agent, images and vide…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 8,
-      "full_name": "langbot-app/LangBot",
-      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "coze",
-        "deepseek",
-        "dify",
-        "dingtalk",
-        "discord",
-        "feishu",
-        "kook",
-        "langbot",
-        "lark",
-        "line",
-        "llm",
-        "n8n",
-        "ollama",
-        "openai",
-        "plugins",
-        "qq",
-        "rag",
-        "telegram",
-        "wechat"
-      ],
-      "stars": 20732,
-      "stars_delta": 471,
-      "forks": 1948,
-      "forks_delta": 27,
-      "html_url": "https://github.com/langbot-app/LangBot",
-      "snapshot_at": "2026-12-10T03:20:46.430Z",
-      "purpose": {
-        "zh": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-        "en": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow"
-      },
-      "strengths": {
-        "zh": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…",
-        "en": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…"
-      },
-      "innovations": {
-        "zh": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…",
-        "en": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…"
-      },
-      "purpose_zh": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-      "purpose_en": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-      "strengths_zh": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…",
-      "strengths_en": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…",
-      "innovations_zh": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…",
-      "innovations_en": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 9,
-      "full_name": "ethanplusai/sellbird",
-      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "autonomous-agent",
-        "claude",
-        "claude-code",
-        "codex",
-        "cold-email",
-        "email-verification",
-        "grok",
-        "grok-bot",
-        "harvey",
-        "lead-generation",
-        "outreach",
-        "prospecting",
-        "python",
-        "sales-agent",
-        "sales-automation",
-        "sellbird"
-      ],
-      "stars": 9885,
-      "stars_delta": 541,
-      "forks": 2016,
-      "forks_delta": 51,
-      "html_url": "https://github.com/ethanplusai/sellbird",
-      "snapshot_at": "2026-12-10T03:20:46.430Z",
-      "purpose": {
-        "zh": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-        "en": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies."
-      },
-      "strengths": {
-        "zh": "The open-source outreach platform that lives inside your agent, on your Claude or ChatGPT plan. Sellbird finds companies that need what you sell, finds the person who decides, checks their email address, writes each one a personal…",
-        "en": "The open-source outreach platform that lives inside your agent, on your Claude or ChatGPT plan. Sellbird finds companies that need what you sell, finds the person who decides, checks their email address, writes each one a personal…"
-      },
-      "innovations": {
-        "zh": "…me history, new name. Already running Harvey? Your setup carries over: see Upgrading from Harvey. New releases, features and the roadmap go out first on X: follow @sellbirdagent. Coming soon: a hosted version of Sellbird, at sellb…",
-        "en": "…me history, new name. Already running Harvey? Your setup carries over: see Upgrading from Harvey. New releases, features and the roadmap go out first on X: follow @sellbirdagent. Coming soon: a hosted version of Sellbird, at sellb…"
-      },
-      "purpose_zh": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "purpose_en": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "strengths_zh": "The open-source outreach platform that lives inside your agent, on your Claude or ChatGPT plan. Sellbird finds companies that need what you sell, finds the person who decides, checks their email address, writes each one a personal…",
-      "strengths_en": "The open-source outreach platform that lives inside your agent, on your Claude or ChatGPT plan. Sellbird finds companies that need what you sell, finds the person who decides, checks their email address, writes each one a personal…",
-      "innovations_zh": "…me history, new name. Already running Harvey? Your setup carries over: see Upgrading from Harvey. New releases, features and the roadmap go out first on X: follow @sellbirdagent. Coming soon: a hosted version of Sellbird, at sellb…",
-      "innovations_en": "…me history, new name. Already running Harvey? Your setup carries over: see Upgrading from Harvey. New releases, features and the roadmap go out first on X: follow @sellbirdagent. Coming soon: a hosted version of Sellbird, at sellb…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 10,
-      "full_name": "rancher/rancher",
-      "description": "Complete container management platform",
-      "language": "Go",
-      "topics": [
-        "cattle",
-        "containers",
-        "docker",
-        "kubernetes",
-        "orchestration",
-        "rancher"
-      ],
-      "stars": 26390,
-      "stars_delta": 94,
-      "forks": 3279,
-      "forks_delta": 0,
-      "html_url": "https://github.com/rancher/rancher",
-      "snapshot_at": "2026-12-10T03:20:46.430Z",
-      "purpose": {
-        "zh": "Complete container management platform",
-        "en": "Complete container management platform"
-      },
-      "strengths": {
-        "zh": "Rancher Rancher is an open source container management platform built for organizations that deploy containers in production. Rancher makes it easy to run Kubernetes everywhere, meet IT requirements, and empower DevOps teams. Stab…",
-        "en": "Rancher Rancher is an open source container management platform built for organizations that deploy containers in production. Rancher makes it easy to run Kubernetes everywhere, meet IT requirements, and empower DevOps teams. Stab…"
-      },
-      "innovations": {
-        "zh": "…he announcements category in our forums, or subscribe to the RSS feed https://forums.suse.com/c/announcements/12.rss. Quick Start sudo docker run -d --restart=unless-stopped -p 80:80 -p 443:443 --privileged rancher/rancher Open yo…",
-        "en": "…he announcements category in our forums, or subscribe to the RSS feed https://forums.suse.com/c/announcements/12.rss. Quick Start sudo docker run -d --restart=unless-stopped -p 80:80 -p 443:443 --privileged rancher/rancher Open yo…"
-      },
-      "purpose_zh": "Complete container management platform",
-      "purpose_en": "Complete container management platform",
-      "strengths_zh": "Rancher Rancher is an open source container management platform built for organizations that deploy containers in production. Rancher makes it easy to run Kubernetes everywhere, meet IT requirements, and empower DevOps teams. Stab…",
-      "strengths_en": "Rancher Rancher is an open source container management platform built for organizations that deploy containers in production. Rancher makes it easy to run Kubernetes everywhere, meet IT requirements, and empower DevOps teams. Stab…",
-      "innovations_zh": "…he announcements category in our forums, or subscribe to the RSS feed https://forums.suse.com/c/announcements/12.rss. Quick Start sudo docker run -d --restart=unless-stopped -p 80:80 -p 443:443 --privileged rancher/rancher Open yo…",
-      "innovations_en": "…he announcements category in our forums, or subscribe to the RSS feed https://forums.suse.com/c/announcements/12.rss. Quick Start sudo docker run -d --restart=unless-stopped -p 80:80 -p 443:443 --privileged rancher/rancher Open yo…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 11,
-      "full_name": "XiaomingX/ai-money-maker-handbook",
-      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "language": "CSS",
-      "topics": [
-        "awesome",
-        "jobleap"
-      ],
-      "stars": 9920,
-      "stars_delta": 618,
-      "forks": 924,
-      "forks_delta": 61,
-      "html_url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "snapshot_at": "2026-12-10T03:20:46.430Z",
-      "purpose": {
-        "zh": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-        "en": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights."
-      },
-      "strengths": {
-        "zh": "兼职赚钱方案博物馆 贡献方式 欢迎大家贡献关于使用AI赚钱的案例，包括文章、网站、博客、推文等。 贡献方法 - 欢迎投稿，推荐或自荐文章/软件/资源，请提交 issue 。 AI副业赚钱资讯合集 这是一个关于AI副业赚钱方法、工具和平台的合集，希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入。 如何开始副业最稳妥 四条建议 - 做内容搞流量：通过搞流量找到需要产品的用户，与别人合作促成交易。 - 卖铲子而非挖金子：挖金子风险大，卖工具更容易。 -…",
-        "en": "兼职赚钱方案博物馆 贡献方式 欢迎大家贡献关于使用AI赚钱的案例，包括文章、网站、博客、推文等。 贡献方法 - 欢迎投稿，推荐或自荐文章/软件/资源，请提交 issue 。 AI副业赚钱资讯合集 这是一个关于AI副业赚钱方法、工具和平台的合集，希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入。 如何开始副业最稳妥 四条建议 - 做内容搞流量：通过搞流量找到需要产品的用户，与别人合作促成交易。 - 卖铲子而非挖金子：挖金子风险大，卖工具更容易。 -…"
-      },
-      "innovations": {
-        "zh": "…航站点数据集 🧠 世界上覆盖最全的优秀Qwen提示语大全 写给 0-1 岁的初创公司合伙人 系列文章汇总 1. 什么是 MAU 指标，什么是 ARR、PMF 2. 可转债和可转换优先股区别 3. 新型融资工具 SAFE 的定义和方案 4. 出海产品运营的推广渠道 5. 应用发布上线启动前的自查清单 6. 出海常用技术栈组合 7. 一文看懂：天使轮、A 轮、B 轮… 创业公司的融资轮次到底是啥？ 8. LTV/CAC ＞ 3？详解单位经济模型的健康度 9.…",
-        "en": "…航站点数据集 🧠 世界上覆盖最全的优秀Qwen提示语大全 写给 0-1 岁的初创公司合伙人 系列文章汇总 1. 什么是 MAU 指标，什么是 ARR、PMF 2. 可转债和可转换优先股区别 3. 新型融资工具 SAFE 的定义和方案 4. 出海产品运营的推广渠道 5. 应用发布上线启动前的自查清单 6. 出海常用技术栈组合 7. 一文看懂：天使轮、A 轮、B 轮… 创业公司的融资轮次到底是啥？ 8. LTV/CAC ＞ 3？详解单位经济模型的健康度 9.…"
-      },
-      "purpose_zh": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "purpose_en": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "strengths_zh": "兼职赚钱方案博物馆 贡献方式 欢迎大家贡献关于使用AI赚钱的案例，包括文章、网站、博客、推文等。 贡献方法 - 欢迎投稿，推荐或自荐文章/软件/资源，请提交 issue 。 AI副业赚钱资讯合集 这是一个关于AI副业赚钱方法、工具和平台的合集，希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入。 如何开始副业最稳妥 四条建议 - 做内容搞流量：通过搞流量找到需要产品的用户，与别人合作促成交易。 - 卖铲子而非挖金子：挖金子风险大，卖工具更容易。 -…",
-      "strengths_en": "兼职赚钱方案博物馆 贡献方式 欢迎大家贡献关于使用AI赚钱的案例，包括文章、网站、博客、推文等。 贡献方法 - 欢迎投稿，推荐或自荐文章/软件/资源，请提交 issue 。 AI副业赚钱资讯合集 这是一个关于AI副业赚钱方法、工具和平台的合集，希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入。 如何开始副业最稳妥 四条建议 - 做内容搞流量：通过搞流量找到需要产品的用户，与别人合作促成交易。 - 卖铲子而非挖金子：挖金子风险大，卖工具更容易。 -…",
-      "innovations_zh": "…航站点数据集 🧠 世界上覆盖最全的优秀Qwen提示语大全 写给 0-1 岁的初创公司合伙人 系列文章汇总 1. 什么是 MAU 指标，什么是 ARR、PMF 2. 可转债和可转换优先股区别 3. 新型融资工具 SAFE 的定义和方案 4. 出海产品运营的推广渠道 5. 应用发布上线启动前的自查清单 6. 出海常用技术栈组合 7. 一文看懂：天使轮、A 轮、B 轮… 创业公司的融资轮次到底是啥？ 8. LTV/CAC ＞ 3？详解单位经济模型的健康度 9.…",
-      "innovations_en": "…航站点数据集 🧠 世界上覆盖最全的优秀Qwen提示语大全 写给 0-1 岁的初创公司合伙人 系列文章汇总 1. 什么是 MAU 指标，什么是 ARR、PMF 2. 可转债和可转换优先股区别 3. 新型融资工具 SAFE 的定义和方案 4. 出海产品运营的推广渠道 5. 应用发布上线启动前的自查清单 6. 出海常用技术栈组合 7. 一文看懂：天使轮、A 轮、B 轮… 创业公司的融资轮次到底是啥？ 8. LTV/CAC ＞ 3？详解单位经济模型的健康度 9.…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 12,
-      "full_name": "elastic/elasticsearch",
-      "description": "Free and Open Source, Distributed, RESTful Search Engine",
-      "language": "Java",
-      "topics": [
-        "elasticsearch",
-        "java",
-        "search-engine"
-      ],
-      "stars": 79250,
-      "stars_delta": 54,
-      "forks": 26188,
-      "forks_delta": 6,
-      "html_url": "https://github.com/elastic/elasticsearch",
-      "snapshot_at": "2026-12-10T03:20:46.430Z",
-      "purpose": {
-        "zh": "Free and Open Source, Distributed, RESTful Search Engine",
-        "en": "Free and Open Source, Distributed, RESTful Search Engine"
-      },
-      "strengths": {
-        "zh": "= Elasticsearch Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open…",
-        "en": "= Elasticsearch Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open…"
-      },
-      "innovations": {
-        "zh": "…lasticsearch include: https://www.elastic.co/search-labs/blog/retrieval-augmented-generation-rag[Retrieval Augmented Generation (RAG)] https://www.elastic.co/search-labs/blog/category/vector-search[Vector search] Full-text search…",
-        "en": "…lasticsearch include: https://www.elastic.co/search-labs/blog/retrieval-augmented-generation-rag[Retrieval Augmented Generation (RAG)] https://www.elastic.co/search-labs/blog/category/vector-search[Vector search] Full-text search…"
-      },
-      "purpose_zh": "Free and Open Source, Distributed, RESTful Search Engine",
-      "purpose_en": "Free and Open Source, Distributed, RESTful Search Engine",
-      "strengths_zh": "= Elasticsearch Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open…",
-      "strengths_en": "= Elasticsearch Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open…",
-      "innovations_zh": "…lasticsearch include: https://www.elastic.co/search-labs/blog/retrieval-augmented-generation-rag[Retrieval Augmented Generation (RAG)] https://www.elastic.co/search-labs/blog/category/vector-search[Vector search] Full-text search…",
-      "innovations_en": "…lasticsearch include: https://www.elastic.co/search-labs/blog/retrieval-augmented-generation-rag[Retrieval Augmented Generation (RAG)] https://www.elastic.co/search-labs/blog/category/vector-search[Vector search] Full-text search…",
       "insights_source": "readme-excerpt"
     }
   ]

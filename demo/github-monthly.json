@@ -18,6 +18,59 @@
   "items": [
     {
       "rank": 1,
+      "full_name": "BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "stars": 36467,
+      "stars_delta": 33995,
+      "forks": 13230,
+      "forks_delta": 0,
+      "html_url": "https://github.com/BaaRai/ARTEX",
+      "snapshot_at": "2026-12-10T23:06:47.766Z",
+      "purpose": {
+        "zh": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+      },
+      "strengths": {
+        "zh": "ARTEX Autonomous penetration testing that keeps its receipts. Self-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it. Quic…",
+        "en": "ARTEX Autonomous penetration testing that keeps its receipts. Self-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it. Quic…"
+      },
+      "innovations": {
+        "zh": "…not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into two linked graphs: one for what you know about the target, one for how the test…",
+        "en": "…not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into two linked graphs: one for what you know about the target, one for how the test…"
+      },
+      "purpose_zh": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "purpose_en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "strengths_zh": "ARTEX Autonomous penetration testing that keeps its receipts. Self-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it. Quic…",
+      "strengths_en": "ARTEX Autonomous penetration testing that keeps its receipts. Self-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it. Quic…",
+      "innovations_zh": "…not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into two linked graphs: one for what you know about the target, one for how the test…",
+      "innovations_en": "…not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into two linked graphs: one for what you know about the target, one for how the test…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 2,
       "full_name": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
@@ -39,12 +92,12 @@
         "security-tools",
         "web-security"
       ],
-      "stars": 37078,
-      "stars_delta": 198,
-      "forks": 3468,
-      "forks_delta": 15,
+      "stars": 37353,
+      "stars_delta": 275,
+      "forks": 3489,
+      "forks_delta": 21,
       "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "snapshot_at": "2026-12-10T03:20:50.814Z",
+      "snapshot_at": "2026-12-10T23:06:47.766Z",
       "purpose": {
         "zh": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
@@ -66,17 +119,17 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "full_name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 17589,
-      "stars_delta": 93,
-      "forks": 1815,
-      "forks_delta": 7,
+      "stars": 17723,
+      "stars_delta": 134,
+      "forks": 1824,
+      "forks_delta": 9,
       "html_url": "https://github.com/google-labs-code/stitch-skills",
-      "snapshot_at": "2026-12-10T03:20:50.814Z",
+      "snapshot_at": "2026-12-10T23:06:47.766Z",
       "purpose": {
         "zh": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
@@ -98,7 +151,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "full_name": "backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
       "language": "TypeScript",
@@ -113,12 +166,12 @@
         "plan-mode",
         "skills"
       ],
-      "stars": 17068,
-      "stars_delta": 56,
-      "forks": 1393,
-      "forks_delta": 3,
+      "stars": 17151,
+      "stars_delta": 83,
+      "forks": 1399,
+      "forks_delta": 6,
       "html_url": "https://github.com/backnotprop/plannotator",
-      "snapshot_at": "2026-12-10T03:20:50.814Z",
+      "snapshot_at": "2026-12-10T23:06:47.766Z",
       "purpose": {
         "zh": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
         "en": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. "
@@ -140,7 +193,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "full_name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
@@ -166,12 +219,12 @@
         "twitter",
         "youtube"
       ],
-      "stars": 82881,
-      "stars_delta": 266,
-      "forks": 7525,
-      "forks_delta": 25,
+      "stars": 83219,
+      "stars_delta": 338,
+      "forks": 7553,
+      "forks_delta": 28,
       "html_url": "https://github.com/mvanhorn/last30days-skill",
-      "snapshot_at": "2026-12-10T03:20:50.814Z",
+      "snapshot_at": "2026-12-10T23:06:47.766Z",
       "purpose": {
         "zh": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
         "en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
@@ -193,38 +246,6 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 5,
-      "full_name": "HKUDS/CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "language": "Python",
-      "topics": [],
-      "stars": 72255,
-      "stars_delta": 132,
-      "forks": 6670,
-      "forks_delta": 18,
-      "html_url": "https://github.com/HKUDS/CLI-Anything",
-      "snapshot_at": "2026-12-10T03:20:50.814Z",
-      "purpose": {
-        "zh": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-        "en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
-      },
-      "strengths": {
-        "zh": "&nbsp; CLI-Anything: Making ALL Software Agent-Native &#32; &#32; Today's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖. CLI-Anything: Bridging the Gap Between AI Agents and the World's Software 🌐 CLI-Hub: pip in…",
-        "en": "&nbsp; CLI-Anything: Making ALL Software Agent-Native &#32; &#32; Today's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖. CLI-Anything: Bridging the Gap Between AI Agents and the World's Software 🌐 CLI-Hub: pip in…"
-      },
-      "innovations": {
-        "zh": "…mos: Watch AI agents use generated CLIs plus preview, live preview, and trajectory loops to produce real artifacts — CAD builds, 3D scenes, diagrams, gameplay, subtitles, and more. 🙋 [Become a Contributor, or Request a CLI]: Join…",
-        "en": "…mos: Watch AI agents use generated CLIs plus preview, live preview, and trajectory loops to produce real artifacts — CAD builds, 3D scenes, diagrams, gameplay, subtitles, and more. 🙋 [Become a Contributor, or Request a CLI]: Join…"
-      },
-      "purpose_zh": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "purpose_en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "strengths_zh": "&nbsp; CLI-Anything: Making ALL Software Agent-Native &#32; &#32; Today's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖. CLI-Anything: Bridging the Gap Between AI Agents and the World's Software 🌐 CLI-Hub: pip in…",
-      "strengths_en": "&nbsp; CLI-Anything: Making ALL Software Agent-Native &#32; &#32; Today's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖. CLI-Anything: Bridging the Gap Between AI Agents and the World's Software 🌐 CLI-Hub: pip in…",
-      "innovations_zh": "…mos: Watch AI agents use generated CLIs plus preview, live preview, and trajectory loops to produce real artifacts — CAD builds, 3D scenes, diagrams, gameplay, subtitles, and more. 🙋 [Become a Contributor, or Request a CLI]: Join…",
-      "innovations_en": "…mos: Watch AI agents use generated CLIs plus preview, live preview, and trajectory loops to produce real artifacts — CAD builds, 3D scenes, diagrams, gameplay, subtitles, and more. 🙋 [Become a Contributor, or Request a CLI]: Join…",
-      "insights_source": "readme-excerpt"
-    },
-    {
       "rank": 6,
       "full_name": "p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
@@ -238,12 +259,12 @@
         "llm",
         "transformer"
       ],
-      "stars": 46579,
-      "stars_delta": 71,
-      "forks": 9365,
-      "forks_delta": 62,
+      "stars": 46680,
+      "stars_delta": 101,
+      "forks": 9457,
+      "forks_delta": 92,
       "html_url": "https://github.com/p-e-w/heretic",
-      "snapshot_at": "2026-12-10T03:20:50.814Z",
+      "snapshot_at": "2026-12-10T23:06:47.766Z",
       "purpose": {
         "zh": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
@@ -266,6 +287,91 @@
     },
     {
       "rank": 7,
+      "full_name": "lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-short-film",
+        "ai-video",
+        "animation",
+        "canvas",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skill",
+        "creative-coding",
+        "ffmpeg",
+        "filmmaking",
+        "motion-graphics",
+        "opus-5-5",
+        "prompt-library",
+        "text-to-speech",
+        "threejs",
+        "video-production",
+        "webgl"
+      ],
+      "stars": 27908,
+      "stars_delta": 13551,
+      "forks": 3722,
+      "forks_delta": 0,
+      "html_url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "snapshot_at": "2026-12-10T23:06:47.766Z",
+      "purpose": {
+        "zh": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+        "en": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的"
+      },
+      "strengths": {
+        "zh": "Lemo-Opuscar 99 film styles for your coding agent. Pick one, bring your story, and the agent makes the film, entirely in code. 99 种影片风格，每种都配一支完全用代码做出来的短片 · 🇨🇳 中文用户请看 简体中文说明 ▶ Open the gallery · 中文画廊 Official repo: github.com/lem…",
+        "en": "Lemo-Opuscar 99 film styles for your coding agent. Pick one, bring your story, and the agent makes the film, entirely in code. 99 种影片风格，每种都配一支完全用代码做出来的短片 · 🇨🇳 中文用户请看 简体中文说明 ▶ Open the gallery · 中文画廊 Official repo: github.com/lem…"
+      },
+      "innovations": {
+        "zh": "…work; set effort to high (in Claude Code, type /effort high). Other models may not reproduce the styles well, so use them with care. 🆕 New - 2026-11-26 · 20,000 stars, thank you! A new thank-you film, Twenty Thousand Dominoes: on…",
+        "en": "…work; set effort to high (in Claude Code, type /effort high). Other models may not reproduce the styles well, so use them with care. 🆕 New - 2026-11-26 · 20,000 stars, thank you! A new thank-you film, Twenty Thousand Dominoes: on…"
+      },
+      "purpose_zh": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "purpose_en": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "strengths_zh": "Lemo-Opuscar 99 film styles for your coding agent. Pick one, bring your story, and the agent makes the film, entirely in code. 99 种影片风格，每种都配一支完全用代码做出来的短片 · 🇨🇳 中文用户请看 简体中文说明 ▶ Open the gallery · 中文画廊 Official repo: github.com/lem…",
+      "strengths_en": "Lemo-Opuscar 99 film styles for your coding agent. Pick one, bring your story, and the agent makes the film, entirely in code. 99 种影片风格，每种都配一支完全用代码做出来的短片 · 🇨🇳 中文用户请看 简体中文说明 ▶ Open the gallery · 中文画廊 Official repo: github.com/lem…",
+      "innovations_zh": "…work; set effort to high (in Claude Code, type /effort high). Other models may not reproduce the styles well, so use them with care. 🆕 New - 2026-11-26 · 20,000 stars, thank you! A new thank-you film, Twenty Thousand Dominoes: on…",
+      "innovations_en": "…work; set effort to high (in Claude Code, type /effort high). Other models may not reproduce the styles well, so use them with care. 🆕 New - 2026-11-26 · 20,000 stars, thank you! A new thank-you film, Twenty Thousand Dominoes: on…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 8,
+      "full_name": "HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "topics": [],
+      "stars": 72501,
+      "stars_delta": 246,
+      "forks": 6689,
+      "forks_delta": 19,
+      "html_url": "https://github.com/HKUDS/CLI-Anything",
+      "snapshot_at": "2026-12-10T23:06:47.766Z",
+      "purpose": {
+        "zh": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
+      },
+      "strengths": {
+        "zh": "&nbsp; CLI-Anything: Making ALL Software Agent-Native &#32; &#32; Today's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖. CLI-Anything: Bridging the Gap Between AI Agents and the World's Software 🌐 CLI-Hub: pip in…",
+        "en": "&nbsp; CLI-Anything: Making ALL Software Agent-Native &#32; &#32; Today's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖. CLI-Anything: Bridging the Gap Between AI Agents and the World's Software 🌐 CLI-Hub: pip in…"
+      },
+      "innovations": {
+        "zh": "…mos: Watch AI agents use generated CLIs plus preview, live preview, and trajectory loops to produce real artifacts — CAD builds, 3D scenes, diagrams, gameplay, subtitles, and more. 🙋 [Become a Contributor, or Request a CLI]: Join…",
+        "en": "…mos: Watch AI agents use generated CLIs plus preview, live preview, and trajectory loops to produce real artifacts — CAD builds, 3D scenes, diagrams, gameplay, subtitles, and more. 🙋 [Become a Contributor, or Request a CLI]: Join…"
+      },
+      "purpose_zh": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "purpose_en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "strengths_zh": "&nbsp; CLI-Anything: Making ALL Software Agent-Native &#32; &#32; Today's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖. CLI-Anything: Bridging the Gap Between AI Agents and the World's Software 🌐 CLI-Hub: pip in…",
+      "strengths_en": "&nbsp; CLI-Anything: Making ALL Software Agent-Native &#32; &#32; Today's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖. CLI-Anything: Bridging the Gap Between AI Agents and the World's Software 🌐 CLI-Hub: pip in…",
+      "innovations_zh": "…mos: Watch AI agents use generated CLIs plus preview, live preview, and trajectory loops to produce real artifacts — CAD builds, 3D scenes, diagrams, gameplay, subtitles, and more. 🙋 [Become a Contributor, or Request a CLI]: Join…",
+      "innovations_en": "…mos: Watch AI agents use generated CLIs plus preview, live preview, and trajectory loops to produce real artifacts — CAD builds, 3D scenes, diagrams, gameplay, subtitles, and more. 🙋 [Become a Contributor, or Request a CLI]: Join…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 9,
       "full_name": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
@@ -291,12 +397,12 @@
         "video-editing",
         "whisper"
       ],
-      "stars": 15533,
-      "stars_delta": 190,
-      "forks": 1179,
-      "forks_delta": 13,
+      "stars": 15752,
+      "stars_delta": 219,
+      "forks": 1203,
+      "forks_delta": 24,
       "html_url": "https://github.com/kajisho5/ffmpeg-skill",
-      "snapshot_at": "2026-12-10T03:20:50.814Z",
+      "snapshot_at": "2026-12-10T23:06:47.766Z",
       "purpose": {
         "zh": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
         "en": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys."
@@ -318,41 +424,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 8,
-      "full_name": "anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "language": "Python",
-      "topics": [
-        "agent-skills"
-      ],
-      "stars": 206433,
-      "stars_delta": 279,
-      "forks": 24163,
-      "forks_delta": 19,
-      "html_url": "https://github.com/anthropics/skills",
-      "snapshot_at": "2026-12-10T03:20:50.814Z",
-      "purpose": {
-        "zh": "Public repository for Agent Skills",
-        "en": "Public repository for Agent Skills"
-      },
-      "strengths": {
-        "zh": "Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io. Skills Skills are folders of instructions, scripts, and resources that Claude loa…",
-        "en": "Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io. Skills Skills are folders of instructions, scripts, and resources that Claude loa…"
-      },
-      "innovations": {
-        "zh": "…your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks. For more information, check out: - What are skills? - Using skills in Claude - How to create custom skill…",
-        "en": "…your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks. For more information, check out: - What are skills? - Using skills in Claude - How to create custom skill…"
-      },
-      "purpose_zh": "Public repository for Agent Skills",
-      "purpose_en": "Public repository for Agent Skills",
-      "strengths_zh": "Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io. Skills Skills are folders of instructions, scripts, and resources that Claude loa…",
-      "strengths_en": "Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io. Skills Skills are folders of instructions, scripts, and resources that Claude loa…",
-      "innovations_zh": "…your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks. For more information, check out: - What are skills? - Using skills in Claude - How to create custom skill…",
-      "innovations_en": "…your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks. For more information, check out: - What are skills? - Using skills in Claude - How to create custom skill…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 9,
+      "rank": 10,
       "full_name": "pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
@@ -366,12 +438,12 @@
         "code",
         "vibe-coding"
       ],
-      "stars": 94831,
-      "stars_delta": 733,
-      "forks": 16190,
-      "forks_delta": 117,
+      "stars": 95822,
+      "stars_delta": 991,
+      "forks": 16322,
+      "forks_delta": 132,
       "html_url": "https://github.com/pingdotgg/t3code",
-      "snapshot_at": "2026-12-10T03:20:50.814Z",
+      "snapshot_at": "2026-12-10T23:06:47.766Z",
       "purpose": {
         "zh": "",
         "en": ""
@@ -393,17 +465,51 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 10,
+      "rank": 11,
+      "full_name": "anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "topics": [
+        "agent-skills"
+      ],
+      "stars": 206743,
+      "stars_delta": 310,
+      "forks": 24203,
+      "forks_delta": 40,
+      "html_url": "https://github.com/anthropics/skills",
+      "snapshot_at": "2026-12-10T23:06:47.766Z",
+      "purpose": {
+        "zh": "Public repository for Agent Skills",
+        "en": "Public repository for Agent Skills"
+      },
+      "strengths": {
+        "zh": "Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io. Skills Skills are folders of instructions, scripts, and resources that Claude loa…",
+        "en": "Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io. Skills Skills are folders of instructions, scripts, and resources that Claude loa…"
+      },
+      "innovations": {
+        "zh": "…your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks. For more information, check out: - What are skills? - Using skills in Claude - How to create custom skill…",
+        "en": "…your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks. For more information, check out: - What are skills? - Using skills in Claude - How to create custom skill…"
+      },
+      "purpose_zh": "Public repository for Agent Skills",
+      "purpose_en": "Public repository for Agent Skills",
+      "strengths_zh": "Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io. Skills Skills are folders of instructions, scripts, and resources that Claude loa…",
+      "strengths_en": "Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io. Skills Skills are folders of instructions, scripts, and resources that Claude loa…",
+      "innovations_zh": "…your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks. For more information, check out: - What are skills? - Using skills in Claude - How to create custom skill…",
+      "innovations_en": "…your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks. For more information, check out: - What are skills? - Using skills in Claude - How to create custom skill…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 12,
       "full_name": "tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
       "topics": [],
-      "stars": 10430,
-      "stars_delta": 78,
-      "forks": 1548,
-      "forks_delta": 7,
+      "stars": 10533,
+      "stars_delta": 103,
+      "forks": 1556,
+      "forks_delta": 8,
       "html_url": "https://github.com/tradermonty/claude-trading-skills",
-      "snapshot_at": "2026-12-10T03:20:50.814Z",
+      "snapshot_at": "2026-12-10T23:06:47.766Z",
       "purpose": {
         "zh": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
         "en": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development."
@@ -422,79 +528,6 @@
       "strengths_en": "Claude Trading Skills Claude Trading Skills started as a personal project to use AI to improve my own trading process. Claude Trading Skills is a Claude Skills-based trading workflow toolkit for time-constrained individual investo…",
       "innovations_zh": "…market conditions are favorable. The goal is not to outsource buy/sell decisions to AI. The goal is to structure market review, risk management, trade planning, journaling, and continuous improvement. It is open source because the…",
       "innovations_en": "…market conditions are favorable. The goal is not to outsource buy/sell decisions to AI. The goal is to structure market review, risk management, trade planning, journaling, and continuous improvement. It is open source because the…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 11,
-      "full_name": "meta/astryx",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 35777,
-      "stars_delta": 108,
-      "forks": 2794,
-      "forks_delta": 8,
-      "html_url": "https://github.com/meta/astryx",
-      "snapshot_at": "2026-12-10T03:20:50.814Z",
-      "purpose": {
-        "zh": "An open source design system that's fully customizable and agent ready",
-        "en": "An open source design system that's fully customizable and agent ready"
-      },
-      "strengths": {
-        "zh": "Astryx An open source design system that's fully customizable and built for how we build now: by people and the agents working alongside them. Currently in Beta · Built on React 19+ and StyleX Docs · Storybook · Sandbox · Contribu…",
-        "en": "Astryx An open source design system that's fully customizable and built for how we build now: by people and the agents working alongside them. Currently in Beta · Built on React 19+ and StyleX Docs · Storybook · Sandbox · Contribu…"
-      },
-      "innovations": {
-        "zh": "…the company — powering 13,000+ apps and shaped by the engineers, designers, and product teams who depend on it every day. It ships 150+ accessible components, brand-level theming, dark mode, ready-to-ship templates, and a CLI as…",
-        "en": "…the company — powering 13,000+ apps and shaped by the engineers, designers, and product teams who depend on it every day. It ships 150+ accessible components, brand-level theming, dark mode, ready-to-ship templates, and a CLI as…"
-      },
-      "purpose_zh": "An open source design system that's fully customizable and agent ready",
-      "purpose_en": "An open source design system that's fully customizable and agent ready",
-      "strengths_zh": "Astryx An open source design system that's fully customizable and built for how we build now: by people and the agents working alongside them. Currently in Beta · Built on React 19+ and StyleX Docs · Storybook · Sandbox · Contribu…",
-      "strengths_en": "Astryx An open source design system that's fully customizable and built for how we build now: by people and the agents working alongside them. Currently in Beta · Built on React 19+ and StyleX Docs · Storybook · Sandbox · Contribu…",
-      "innovations_zh": "…the company — powering 13,000+ apps and shaped by the engineers, designers, and product teams who depend on it every day. It ships 150+ accessible components, brand-level theming, dark mode, ready-to-ship templates, and a CLI as…",
-      "innovations_en": "…the company — powering 13,000+ apps and shaped by the engineers, designers, and product teams who depend on it every day. It ships 150+ accessible components, brand-level theming, dark mode, ready-to-ship templates, and a CLI as…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 12,
-      "full_name": "obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "topics": [
-        "ai",
-        "brainstorming",
-        "coding",
-        "obra",
-        "sdlc",
-        "skills",
-        "subagent-driven-development",
-        "superpowers"
-      ],
-      "stars": 335558,
-      "stars_delta": 316,
-      "forks": 29956,
-      "forks_delta": 20,
-      "html_url": "https://github.com/obra/superpowers",
-      "snapshot_at": "2026-12-10T03:20:50.814Z",
-      "purpose": {
-        "zh": "An agentic skills framework & software development methodology that works.",
-        "en": "An agentic skills framework & software development methodology that works."
-      },
-      "strengths": {
-        "zh": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
-        "en": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…"
-      },
-      "innovations": {
-        "zh": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
-        "en": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…"
-      },
-      "purpose_zh": "An agentic skills framework & software development methodology that works.",
-      "purpose_en": "An agentic skills framework & software development methodology that works.",
-      "strengths_zh": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
-      "strengths_en": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
-      "innovations_zh": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
-      "innovations_en": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
       "insights_source": "readme-excerpt"
     },
     {
@@ -524,12 +557,12 @@
         "opencode",
         "skills"
       ],
-      "stars": 57699,
-      "stars_delta": 169,
-      "forks": 4035,
-      "forks_delta": 3,
+      "stars": 57915,
+      "stars_delta": 216,
+      "forks": 4046,
+      "forks_delta": 11,
       "html_url": "https://github.com/obsidianmd/obsidian-skills",
-      "snapshot_at": "2026-12-10T03:20:50.814Z",
+      "snapshot_at": "2026-12-10T23:06:47.766Z",
       "purpose": {
         "zh": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
         "en": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
@@ -552,6 +585,91 @@
     },
     {
       "rank": 14,
+      "full_name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ],
+      "stars": 335982,
+      "stars_delta": 424,
+      "forks": 30005,
+      "forks_delta": 49,
+      "html_url": "https://github.com/obra/superpowers",
+      "snapshot_at": "2026-12-10T23:06:47.766Z",
+      "purpose": {
+        "zh": "An agentic skills framework & software development methodology that works.",
+        "en": "An agentic skills framework & software development methodology that works."
+      },
+      "strengths": {
+        "zh": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
+        "en": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…"
+      },
+      "innovations": {
+        "zh": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
+        "en": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…"
+      },
+      "purpose_zh": "An agentic skills framework & software development methodology that works.",
+      "purpose_en": "An agentic skills framework & software development methodology that works.",
+      "strengths_zh": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
+      "strengths_en": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
+      "innovations_zh": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
+      "innovations_en": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 15,
+      "full_name": "arjun988/blender-skills",
+      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+      "language": "TypeScript",
+      "topics": [
+        "3d-models",
+        "agent",
+        "agent-skills",
+        "blender",
+        "blender-addon",
+        "blender-mcp",
+        "claude-code",
+        "claude-skills",
+        "cursor-ai",
+        "game-development",
+        "mcp"
+      ],
+      "stars": 6660,
+      "stars_delta": 4221,
+      "forks": 603,
+      "forks_delta": 0,
+      "html_url": "https://github.com/arjun988/blender-skills",
+      "snapshot_at": "2026-12-10T23:06:47.766Z",
+      "purpose": {
+        "zh": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+        "en": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export."
+      },
+      "strengths": {
+        "zh": "Blender Skills 95 Specialized Skills for Blender Artists. Transform Cursor, Claude Code, Kiro, and Codex into your Senior Technical Art team — not a tutorial bot. --- Quick Start Marketplace listing is currently under review by An…",
+        "en": "Blender Skills 95 Specialized Skills for Blender Artists. Transform Cursor, Claude Code, Kiro, and Codex into your Senior Technical Art team — not a tutorial bot. --- Quick Start Marketplace listing is currently under review by An…"
+      },
+      "innovations": {
+        "zh": "…ws) Kiro Codex For all installation methods and first steps, see the Quick Start Guide. Full documentation: blender-skills.vercel.app --- Skills (95) 95 specialized skills across modeling, production, technical, pipeline, art styl…",
+        "en": "…ws) Kiro Codex For all installation methods and first steps, see the Quick Start Guide. Full documentation: blender-skills.vercel.app --- Skills (95) 95 specialized skills across modeling, production, technical, pipeline, art styl…"
+      },
+      "purpose_zh": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+      "purpose_en": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+      "strengths_zh": "Blender Skills 95 Specialized Skills for Blender Artists. Transform Cursor, Claude Code, Kiro, and Codex into your Senior Technical Art team — not a tutorial bot. --- Quick Start Marketplace listing is currently under review by An…",
+      "strengths_en": "Blender Skills 95 Specialized Skills for Blender Artists. Transform Cursor, Claude Code, Kiro, and Codex into your Senior Technical Art team — not a tutorial bot. --- Quick Start Marketplace listing is currently under review by An…",
+      "innovations_zh": "…ws) Kiro Codex For all installation methods and first steps, see the Quick Start Guide. Full documentation: blender-skills.vercel.app --- Skills (95) 95 specialized skills across modeling, production, technical, pipeline, art styl…",
+      "innovations_en": "…ws) Kiro Codex For all installation methods and first steps, see the Quick Start Guide. Full documentation: blender-skills.vercel.app --- Skills (95) 95 specialized skills across modeling, production, technical, pipeline, art styl…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 16,
       "full_name": "jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
@@ -559,12 +677,12 @@
         "artificial-intelligence",
         "large-language-model"
       ],
-      "stars": 76317,
-      "stars_delta": 103,
-      "forks": 9968,
-      "forks_delta": 10,
+      "stars": 76443,
+      "stars_delta": 126,
+      "forks": 9989,
+      "forks_delta": 21,
       "html_url": "https://github.com/jingyaogong/minimind",
-      "snapshot_at": "2026-12-10T03:20:50.814Z",
+      "snapshot_at": "2026-12-10T23:06:47.766Z",
       "purpose": {
         "zh": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "en": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
@@ -586,7 +704,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 15,
+      "rank": 17,
       "full_name": "LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
@@ -594,12 +712,12 @@
         "browser",
         "browser-engine"
       ],
-      "stars": 71223,
+      "stars": 71301,
       "stars_delta": 78,
-      "forks": 3446,
-      "forks_delta": 0,
+      "forks": 3451,
+      "forks_delta": 5,
       "html_url": "https://github.com/LadybirdBrowser/ladybird",
-      "snapshot_at": "2026-12-10T03:20:50.814Z",
+      "snapshot_at": "2026-12-10T23:06:47.766Z",
       "purpose": {
         "zh": "Truly independent web browser",
         "en": "Truly independent web browser"
@@ -621,19 +739,19 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 16,
+      "rank": 18,
       "full_name": "ggml-org/llama.cpp",
       "description": "LLM inference in C/C++",
       "language": "C++",
       "topics": [
         "ggml"
       ],
-      "stars": 138455,
-      "stars_delta": 38,
-      "forks": 26928,
-      "forks_delta": 29,
+      "stars": 138631,
+      "stars_delta": 176,
+      "forks": 26974,
+      "forks_delta": 46,
       "html_url": "https://github.com/ggml-org/llama.cpp",
-      "snapshot_at": "2026-12-10T03:20:50.814Z",
+      "snapshot_at": "2026-12-10T23:06:47.766Z",
       "purpose": {
         "zh": "LLM inference in C/C++",
         "en": "LLM inference in C/C++"
@@ -652,47 +770,6 @@
       "strengths_en": "llama.cpp LLM inference in C/C++ v1.0.0 / ggml / ops / maintainer PRs%20sort%3Aupdated-desc) / dev stats / lib llama API / llama-server REST API Description The main goal of llama.cpp is to enable LLM (and MLLM) inference with min…",
       "innovations_zh": "…A few options to get llama.cpp installed on your machine: - Visit https://llama.app and follow the instructions - Run with Docker - see our Docker documentation - Download pre-built binaries from the releases page - Build from so…",
       "innovations_en": "…A few options to get llama.cpp installed on your machine: - Visit https://llama.app and follow the instructions - Run with Docker - see our Docker documentation - Download pre-built binaries from the releases page - Build from so…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 17,
-      "full_name": "nightly-labs/openbot",
-      "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
-      "language": "TypeScript",
-      "topics": [
-        "ai-agents",
-        "bun",
-        "codex",
-        "electron",
-        "local-first",
-        "macos",
-        "solidjs",
-        "typescript"
-      ],
-      "stars": 15797,
-      "stars_delta": 263,
-      "forks": 1542,
-      "forks_delta": 23,
-      "html_url": "https://github.com/nightly-labs/openbot",
-      "snapshot_at": "2026-12-10T03:20:50.814Z",
-      "purpose": {
-        "zh": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
-        "en": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration."
-      },
-      "strengths": {
-        "zh": "OpenBot OpenBot is a local-first desktop workspace for persistent AI teammates. It supports the local Codex App Server and Claude Code, plus Grok CLI, OpenCode, Gemini, Cursor CLI, Cline CLI, Kimi Code CLI, Devin CLI, GitHub Copil…",
-        "en": "OpenBot OpenBot is a local-first desktop workspace for persistent AI teammates. It supports the local Codex App Server and Claude Code, plus Grok CLI, OpenCode, Gemini, Cursor CLI, Cline CLI, Kimi Code CLI, Devin CLI, GitHub Copil…"
-      },
-      "innovations": {
-        "zh": "…r, and agent-to-agent messaging in one desktop app. OpenBot is ready for production use. A new release ships almost every day. [!WARNING] Agents run with danger-full-access and approvalPolicy: never. They can read and modify files…",
-        "en": "…r, and agent-to-agent messaging in one desktop app. OpenBot is ready for production use. A new release ships almost every day. [!WARNING] Agents run with danger-full-access and approvalPolicy: never. They can read and modify files…"
-      },
-      "purpose_zh": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
-      "purpose_en": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
-      "strengths_zh": "OpenBot OpenBot is a local-first desktop workspace for persistent AI teammates. It supports the local Codex App Server and Claude Code, plus Grok CLI, OpenCode, Gemini, Cursor CLI, Cline CLI, Kimi Code CLI, Devin CLI, GitHub Copil…",
-      "strengths_en": "OpenBot OpenBot is a local-first desktop workspace for persistent AI teammates. It supports the local Codex App Server and Claude Code, plus Grok CLI, OpenCode, Gemini, Cursor CLI, Cline CLI, Kimi Code CLI, Devin CLI, GitHub Copil…",
-      "innovations_zh": "…r, and agent-to-agent messaging in one desktop app. OpenBot is ready for production use. A new release ships almost every day. [!WARNING] Agents run with danger-full-access and approvalPolicy: never. They can read and modify files…",
-      "innovations_en": "…r, and agent-to-agent messaging in one desktop app. OpenBot is ready for production use. A new release ships almost every day. [!WARNING] Agents run with danger-full-access and approvalPolicy: never. They can read and modify files…",
       "insights_source": "readme-excerpt"
     }
   ]
