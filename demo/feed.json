@@ -26,25 +26,265 @@
       "saved": false
     },
     {
-      "id": "2053",
+      "id": "2093",
       "title": {
-        "zh": "rust-v0.177.0",
-        "en": "rust-v0.177.0"
+        "zh": "Unpatched critical vulnerabilities in orjson",
+        "en": "Unpatched critical vulnerabilities in orjson"
       },
       "summary": {
-        "zh": "Release 0.177.0",
-        "en": "Release 0.177.0"
+        "zh": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Re…",
+        "en": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Re…"
       },
-      "title_zh": "rust-v0.177.0",
-      "title_en": "rust-v0.177.0",
-      "summary_zh": "Release 0.177.0",
-      "summary_en": "Release 0.177.0",
-      "title_text": "rust-v0.177.0",
-      "summary_text": "Release 0.177.0",
+      "title_zh": "Unpatched critical vulnerabilities in orjson",
+      "title_en": "Unpatched critical vulnerabilities in orjson",
+      "summary_zh": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Re…",
+      "summary_en": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Re…",
+      "title_text": "Unpatched critical vulnerabilities in orjson",
+      "summary_text": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Re…",
+      "source_id": "2",
+      "source_name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "published_at": "2026-12-11T08:30:19.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2094",
+      "title": {
+        "zh": "0.177.1",
+        "en": "0.177.1"
+      },
+      "summary": {
+        "zh": "Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1",
+        "en": "Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1"
+      },
+      "title_zh": "0.177.1",
+      "title_en": "0.177.1",
+      "summary_zh": "Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1",
+      "summary_en": "Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1",
+      "title_text": "0.177.1",
+      "summary_text": "Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1",
+      "source_id": "10",
+      "source_name": "openai/codex releases",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+      "published_at": "2026-12-11T05:55:21.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2095",
+      "title": {
+        "zh": "0.176.1",
+        "en": "0.176.1"
+      },
+      "summary": {
+        "zh": "Changelog Full Changelog: rust-v0.176.0...rust-v0.176.1",
+        "en": "Changelog Full Changelog: rust-v0.176.0...rust-v0.176.1"
+      },
+      "title_zh": "0.176.1",
+      "title_en": "0.176.1",
+      "summary_zh": "Changelog Full Changelog: rust-v0.176.0...rust-v0.176.1",
+      "summary_en": "Changelog Full Changelog: rust-v0.176.0...rust-v0.176.1",
+      "title_text": "0.176.1",
+      "summary_text": "Changelog Full Changelog: rust-v0.176.0...rust-v0.176.1",
+      "source_id": "10",
+      "source_name": "openai/codex releases",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
+      "published_at": "2026-12-11T04:48:01.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2096",
+      "title": {
+        "zh": "0.178.0-alpha.3",
+        "en": "0.178.0-alpha.3"
+      },
+      "summary": {
+        "zh": "Release 0.178.0-alpha.3",
+        "en": "Release 0.178.0-alpha.3"
+      },
+      "title_zh": "0.178.0-alpha.3",
+      "title_en": "0.178.0-alpha.3",
+      "summary_zh": "Release 0.178.0-alpha.3",
+      "summary_en": "Release 0.178.0-alpha.3",
+      "title_text": "0.178.0-alpha.3",
+      "summary_text": "Release 0.178.0-alpha.3",
+      "source_id": "10",
+      "source_name": "openai/codex releases",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.3",
+      "published_at": "2026-12-11T03:26:11.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2053",
+      "title": {
+        "zh": "0.177.0",
+        "en": "0.177.0"
+      },
+      "summary": {
+        "zh": "New Features Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. ( #66558 , #66567 , #66589 ) Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. ( #66555 , #66565 , #66586 , #66599 ) Use numeric counts such as 3w an…",
+        "en": "New Features Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. ( #66558 , #66567 , #66589 ) Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. ( #66555 , #66565 , #66586 , #66599 ) Use numeric counts such as 3w an…"
+      },
+      "title_zh": "0.177.0",
+      "title_en": "0.177.0",
+      "summary_zh": "New Features Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. ( #66558 , #66567 , #66589 ) Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. ( #66555 , #66565 , #66586 , #66599 ) Use numeric counts such as 3w an…",
+      "summary_en": "New Features Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. ( #66558 , #66567 , #66589 ) Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. ( #66555 , #66565 , #66586 , #66599 ) Use numeric counts such as 3w an…",
+      "title_text": "0.177.0",
+      "summary_text": "New Features Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. ( #66558 , #66567 , #66589 ) Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. ( #66555 , #66565 , #66586 , #66599 ) Use numeric counts such as 3w an…",
       "source_id": "10",
       "source_name": "openai/codex releases",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
-      "published_at": "2026-12-10T22:03:52.000Z",
+      "published_at": "2026-12-11T00:33:58.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2056",
+      "title": {
+        "zh": "0.178.0-alpha.2",
+        "en": "0.178.0-alpha.2"
+      },
+      "summary": {
+        "zh": "Release 0.178.0-alpha.2",
+        "en": "Release 0.178.0-alpha.2"
+      },
+      "title_zh": "0.178.0-alpha.2",
+      "title_en": "0.178.0-alpha.2",
+      "summary_zh": "Release 0.178.0-alpha.2",
+      "summary_en": "Release 0.178.0-alpha.2",
+      "title_text": "0.178.0-alpha.2",
+      "summary_text": "Release 0.178.0-alpha.2",
+      "source_id": "10",
+      "source_name": "openai/codex releases",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.2",
+      "published_at": "2026-12-11T00:03:17.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2088",
+      "title": {
+        "zh": "Vercel Passport Python SDK is now available",
+        "en": "Vercel Passport Python SDK is now available"
+      },
+      "summary": {
+        "zh": "The Python SDK for Vercel Passport is now available. Reading and verifying visitor identities no longer means decoding and checking the token yourself. The SDK mirrors the helpers in @vercel/passport , with async and sync versions of each function. Read the visitor’s identity in a route: get_identity() verifies the Pa…",
+        "en": "The Python SDK for Vercel Passport is now available. Reading and verifying visitor identities no longer means decoding and checking the token yourself. The SDK mirrors the helpers in @vercel/passport , with async and sync versions of each function. Read the visitor’s identity in a route: get_identity() verifies the Pa…"
+      },
+      "title_zh": "Vercel Passport Python SDK is now available",
+      "title_en": "Vercel Passport Python SDK is now available",
+      "summary_zh": "The Python SDK for Vercel Passport is now available. Reading and verifying visitor identities no longer means decoding and checking the token yourself. The SDK mirrors the helpers in @vercel/passport , with async and sync versions of each function. Read the visitor’s identity in a route: get_identity() verifies the Pa…",
+      "summary_en": "The Python SDK for Vercel Passport is now available. Reading and verifying visitor identities no longer means decoding and checking the token yourself. The SDK mirrors the helpers in @vercel/passport , with async and sync versions of each function. Read the visitor’s identity in a route: get_identity() verifies the Pa…",
+      "title_text": "Vercel Passport Python SDK is now available",
+      "summary_text": "The Python SDK for Vercel Passport is now available. Reading and verifying visitor identities no longer means decoding and checking the token yourself. The SDK mirrors the helpers in @vercel/passport , with async and sync versions of each function. Read the visitor’s identity in a route: get_identity() verifies the Pa…",
+      "source_id": "7",
+      "source_name": "Vercel Blog",
+      "url": "https://vercel.com/changelog/vercel-passport-python",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2097",
+      "title": {
+        "zh": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+        "en": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?"
+      },
+      "summary": {
+        "zh": "",
+        "en": ""
+      },
+      "title_zh": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "title_en": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "summary_zh": "",
+      "summary_en": "",
+      "title_text": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "summary_text": "",
+      "source_id": "8",
+      "source_name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2098",
+      "title": {
+        "zh": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
+      },
+      "summary": {
+        "zh": "",
+        "en": ""
+      },
+      "title_zh": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "title_en": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "summary_zh": "",
+      "summary_en": "",
+      "title_text": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "summary_text": "",
+      "source_id": "8",
+      "source_name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2099",
+      "title": {
+        "zh": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+        "en": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)"
+      },
+      "summary": {
+        "zh": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create a…",
+        "en": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create a…"
+      },
+      "title_zh": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "title_en": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "summary_zh": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create a…",
+      "summary_en": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create a…",
+      "title_text": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "summary_text": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create a…",
+      "source_id": "2",
+      "source_name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "published_at": "2026-12-10T23:29:13.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2100",
+      "title": {
+        "zh": "sqlite-utils 4.3",
+        "en": "sqlite-utils 4.3"
+      },
+      "summary": {
+        "zh": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name tex…",
+        "en": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name tex…"
+      },
+      "title_zh": "sqlite-utils 4.3",
+      "title_en": "sqlite-utils 4.3",
+      "summary_zh": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name tex…",
+      "summary_en": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name tex…",
+      "title_text": "sqlite-utils 4.3",
+      "summary_text": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name tex…",
+      "source_id": "2",
+      "source_name": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "published_at": "2026-12-10T23:17:18.000Z",
       "tags": [],
       "read_at": null,
       "saved": false
@@ -100,54 +340,6 @@
       "saved": false
     },
     {
-      "id": "2056",
-      "title": {
-        "zh": "rust-v0.178.0-alpha.2",
-        "en": "rust-v0.178.0-alpha.2"
-      },
-      "summary": {
-        "zh": "Release 0.178.0-alpha.2",
-        "en": "Release 0.178.0-alpha.2"
-      },
-      "title_zh": "rust-v0.178.0-alpha.2",
-      "title_en": "rust-v0.178.0-alpha.2",
-      "summary_zh": "Release 0.178.0-alpha.2",
-      "summary_en": "Release 0.178.0-alpha.2",
-      "title_text": "rust-v0.178.0-alpha.2",
-      "summary_text": "Release 0.178.0-alpha.2",
-      "source_id": "10",
-      "source_name": "openai/codex releases",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.2",
-      "published_at": "2026-12-10T21:23:32.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "2057",
-      "title": {
-        "zh": "0.176.0",
-        "en": "0.176.0"
-      },
-      "summary": {
-        "zh": "New Features Approval requests now go directly to you by default. Automatic review remains available through approvals_reviewer . ( #66480 ) Search archived chats from the Agents overview, browse their history, and press R to restore them. ( #65659 , #66184 , #66360 ) Paste multiple image files at once and view images…",
-        "en": "New Features Approval requests now go directly to you by default. Automatic review remains available through approvals_reviewer . ( #66480 ) Search archived chats from the Agents overview, browse their history, and press R to restore them. ( #65659 , #66184 , #66360 ) Paste multiple image files at once and view images…"
-      },
-      "title_zh": "0.176.0",
-      "title_en": "0.176.0",
-      "summary_zh": "New Features Approval requests now go directly to you by default. Automatic review remains available through approvals_reviewer . ( #66480 ) Search archived chats from the Agents overview, browse their history, and press R to restore them. ( #65659 , #66184 , #66360 ) Paste multiple image files at once and view images…",
-      "summary_en": "New Features Approval requests now go directly to you by default. Automatic review remains available through approvals_reviewer . ( #66480 ) Search archived chats from the Agents overview, browse their history, and press R to restore them. ( #65659 , #66184 , #66360 ) Paste multiple image files at once and view images…",
-      "title_text": "0.176.0",
-      "summary_text": "New Features Approval requests now go directly to you by default. Automatic review remains available through approvals_reviewer . ( #66480 ) Search archived chats from the Agents overview, browse their history, and press R to restore them. ( #65659 , #66184 , #66360 ) Paste multiple image files at once and view images…",
-      "source_id": "10",
-      "source_name": "openai/codex releases",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0",
-      "published_at": "2026-12-10T19:55:03.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
       "id": "2058",
       "title": {
         "zh": "Issue statuses and repository boards preview improvements",
@@ -181,15 +373,15 @@
         "en": "Programmatic tool calling in GitHub Copilot"
       },
       "summary": {
-        "zh": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
-        "en": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog ."
+        "zh": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
+        "en": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog ."
       },
       "title_zh": "Programmatic tool calling in GitHub Copilot",
       "title_en": "Programmatic tool calling in GitHub Copilot",
-      "summary_zh": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
-      "summary_en": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
+      "summary_zh": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
+      "summary_en": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
       "title_text": "Programmatic tool calling in GitHub Copilot",
-      "summary_text": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
+      "summary_text": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
       "source_id": "4",
       "source_name": "GitHub Changelog",
       "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
@@ -765,30 +957,6 @@
       "saved": false
     },
     {
-      "id": "2082",
-      "title": {
-        "zh": "0.177.0-alpha.2.1",
-        "en": "0.177.0-alpha.2.1"
-      },
-      "summary": {
-        "zh": "Release 0.177.0-alpha.2.1",
-        "en": "Release 0.177.0-alpha.2.1"
-      },
-      "title_zh": "0.177.0-alpha.2.1",
-      "title_en": "0.177.0-alpha.2.1",
-      "summary_zh": "Release 0.177.0-alpha.2.1",
-      "summary_en": "Release 0.177.0-alpha.2.1",
-      "title_text": "0.177.0-alpha.2.1",
-      "summary_text": "Release 0.177.0-alpha.2.1",
-      "source_id": "10",
-      "source_name": "openai/codex releases",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2.1",
-      "published_at": "2026-12-10T05:34:54.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
       "id": "2083",
       "title": {
         "zh": "0.177.0-alpha.5",
@@ -808,6 +976,30 @@
       "source_name": "openai/codex releases",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.5",
       "published_at": "2026-12-10T05:22:29.000Z",
+      "tags": [],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2101",
+      "title": {
+        "zh": "GitHub SHA-256 repositories are now supported on Vercel",
+        "en": "GitHub SHA-256 repositories are now supported on Vercel"
+      },
+      "summary": {
+        "zh": "Vercel now supports deploying GitHub repositories that use the SHA-256 object format, with no additional configuration. SHA-256 is a more secure alternative to SHA-1 for identifying Git objects such as commits and files. You can choose SHA-256 when creating a new repository on GitHub, and the format is fixed once the …",
+        "en": "Vercel now supports deploying GitHub repositories that use the SHA-256 object format, with no additional configuration. SHA-256 is a more secure alternative to SHA-1 for identifying Git objects such as commits and files. You can choose SHA-256 when creating a new repository on GitHub, and the format is fixed once the …"
+      },
+      "title_zh": "GitHub SHA-256 repositories are now supported on Vercel",
+      "title_en": "GitHub SHA-256 repositories are now supported on Vercel",
+      "summary_zh": "Vercel now supports deploying GitHub repositories that use the SHA-256 object format, with no additional configuration. SHA-256 is a more secure alternative to SHA-1 for identifying Git objects such as commits and files. You can choose SHA-256 when creating a new repository on GitHub, and the format is fixed once the …",
+      "summary_en": "Vercel now supports deploying GitHub repositories that use the SHA-256 object format, with no additional configuration. SHA-256 is a more secure alternative to SHA-1 for identifying Git objects such as commits and files. You can choose SHA-256 when creating a new repository on GitHub, and the format is fixed once the …",
+      "title_text": "GitHub SHA-256 repositories are now supported on Vercel",
+      "summary_text": "Vercel now supports deploying GitHub repositories that use the SHA-256 object format, with no additional configuration. SHA-256 is a more secure alternative to SHA-1 for identifying Git objects such as commits and files. You can choose SHA-256 when creating a new repository on GitHub, and the format is fixed once the …",
+      "source_id": "7",
+      "source_name": "Vercel Blog",
+      "url": "https://vercel.com/changelog/github-sha-256-repositories-are-now-supported-on-vercel",
+      "published_at": "2026-12-10T04:48:00.000Z",
       "tags": [],
       "read_at": null,
       "saved": false
@@ -835,30 +1027,6 @@
       "tags": [
         "ainews: weekday roundups"
       ],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "2028",
-      "title": {
-        "zh": "0.177.0-alpha.4",
-        "en": "0.177.0-alpha.4"
-      },
-      "summary": {
-        "zh": "Release 0.177.0-alpha.4",
-        "en": "Release 0.177.0-alpha.4"
-      },
-      "title_zh": "0.177.0-alpha.4",
-      "title_en": "0.177.0-alpha.4",
-      "summary_zh": "Release 0.177.0-alpha.4",
-      "summary_en": "Release 0.177.0-alpha.4",
-      "title_text": "0.177.0-alpha.4",
-      "summary_text": "Release 0.177.0-alpha.4",
-      "source_id": "10",
-      "source_name": "openai/codex releases",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4",
-      "published_at": "2026-12-10T02:44:29.000Z",
-      "tags": [],
       "read_at": null,
       "saved": false
     },
@@ -956,30 +1124,6 @@
       "source_id": "7",
       "source_name": "Vercel Blog",
       "url": "https://vercel.com/changelog/happywan-and-happywan-prime-now-available-on-ai-gateway",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "2088",
-      "title": {
-        "zh": "Vercel Passport Python SDK is now available",
-        "en": "Vercel Passport Python SDK is now available"
-      },
-      "summary": {
-        "zh": "The Python SDK for Vercel Passport is now available. With Passport support, Python backends can read and verify the identity of visitors who sign in through Passport. It brings the helpers from @vercel/passport to Python, with async and sync versions of each function. Read the visitor’s identity in a route: get_identi…",
-        "en": "The Python SDK for Vercel Passport is now available. With Passport support, Python backends can read and verify the identity of visitors who sign in through Passport. It brings the helpers from @vercel/passport to Python, with async and sync versions of each function. Read the visitor’s identity in a route: get_identi…"
-      },
-      "title_zh": "Vercel Passport Python SDK is now available",
-      "title_en": "Vercel Passport Python SDK is now available",
-      "summary_zh": "The Python SDK for Vercel Passport is now available. With Passport support, Python backends can read and verify the identity of visitors who sign in through Passport. It brings the helpers from @vercel/passport to Python, with async and sync versions of each function. Read the visitor’s identity in a route: get_identi…",
-      "summary_en": "The Python SDK for Vercel Passport is now available. With Passport support, Python backends can read and verify the identity of visitors who sign in through Passport. It brings the helpers from @vercel/passport to Python, with async and sync versions of each function. Read the visitor’s identity in a route: get_identi…",
-      "title_text": "Vercel Passport Python SDK is now available",
-      "summary_text": "The Python SDK for Vercel Passport is now available. With Passport support, Python backends can read and verify the identity of visitors who sign in through Passport. It brings the helpers from @vercel/passport to Python, with async and sync versions of each function. Read the visitor’s identity in a route: get_identi…",
-      "source_id": "7",
-      "source_name": "Vercel Blog",
-      "url": "https://vercel.com/changelog/vercel-passport-python",
       "published_at": "2026-12-10T00:00:00.000Z",
       "tags": [],
       "read_at": null,
@@ -1861,159 +2005,6 @@
       "published_at": "2026-12-08T18:00:00.000Z",
       "tags": [
         "Security"
-      ],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1991",
-      "title": {
-        "zh": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-        "en": "Create and edit images in Search with Nano Banana 3, our best image model yet."
-      },
-      "summary": {
-        "zh": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-        "en": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
-      },
-      "title_zh": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "title_en": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "summary_zh": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "summary_en": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "title_text": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "summary_text": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "source_id": "9",
-      "source_name": "Google AI Blog",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "published_at": "2026-12-08T17:00:00.000Z",
-      "tags": [
-        "Search",
-        "AI"
-      ],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1992",
-      "title": {
-        "zh": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-        "en": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics."
-      },
-      "summary": {
-        "zh": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-        "en": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
-      },
-      "title_zh": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "title_en": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "summary_zh": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "summary_en": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "title_text": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "summary_text": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "source_id": "9",
-      "source_name": "Google AI Blog",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "published_at": "2026-12-08T17:00:00.000Z",
-      "tags": [
-        "Analytics",
-        "AI",
-        "Google Ads"
-      ],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "2025",
-      "title": {
-        "zh": "Vercel Toolbar now supports custom commands",
-        "en": "Vercel Toolbar now supports custom commands"
-      },
-      "summary": {
-        "zh": "You can now add custom commands to the Vercel Toolbar . Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to its CMS entry or autofilling a form. Commands are visible only to your team's members. Site visitors…",
-        "en": "You can now add custom commands to the Vercel Toolbar . Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to its CMS entry or autofilling a form. Commands are visible only to your team's members. Site visitors…"
-      },
-      "title_zh": "Vercel Toolbar now supports custom commands",
-      "title_en": "Vercel Toolbar now supports custom commands",
-      "summary_zh": "You can now add custom commands to the Vercel Toolbar . Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to its CMS entry or autofilling a form. Commands are visible only to your team's members. Site visitors…",
-      "summary_en": "You can now add custom commands to the Vercel Toolbar . Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to its CMS entry or autofilling a form. Commands are visible only to your team's members. Site visitors…",
-      "title_text": "Vercel Toolbar now supports custom commands",
-      "summary_text": "You can now add custom commands to the Vercel Toolbar . Custom commands are links and actions that you define in code and run from the Toolbar Menu. They are for tasks specific to your team, like jumping from a page to its CMS entry or autofilling a form. Commands are visible only to your team's members. Site visitors…",
-      "source_id": "7",
-      "source_name": "Vercel Blog",
-      "url": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
-      "published_at": "2026-12-08T16:25:00.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1994",
-      "title": {
-        "zh": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-        "en": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify"
-      },
-      "summary": {
-        "zh": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
-        "en": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ..."
-      },
-      "title_zh": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-      "title_en": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-      "summary_zh": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
-      "summary_en": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
-      "title_text": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-      "summary_text": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
-      "source_id": "6",
-      "source_name": "Latent Space",
-      "url": "https://latent.space/p/apify/",
-      "published_at": "2026-12-08T16:00:00.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1995",
-      "title": {
-        "zh": "How Web Time Travel Helps Post-Train Models in Forecasting",
-        "en": "How Web Time Travel Helps Post-Train Models in Forecasting"
-      },
-      "summary": {
-        "zh": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
-        "en": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast."
-      },
-      "title_zh": "How Web Time Travel Helps Post-Train Models in Forecasting",
-      "title_en": "How Web Time Travel Helps Post-Train Models in Forecasting",
-      "summary_zh": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
-      "summary_en": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
-      "title_text": "How Web Time Travel Helps Post-Train Models in Forecasting",
-      "summary_text": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
-      "source_id": "6",
-      "source_name": "Latent Space",
-      "url": "https://latent.space/p/time-travel/",
-      "published_at": "2026-12-08T15:00:00.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "1999",
-      "title": {
-        "zh": "Perplexity builds and secures AI search with Codex and Daybreak",
-        "en": "Perplexity builds and secures AI search with Codex and Daybreak"
-      },
-      "summary": {
-        "zh": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-        "en": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
-      },
-      "title_zh": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "title_en": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "summary_zh": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "summary_en": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "title_text": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "summary_text": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "source_id": "3",
-      "source_name": "OpenAI Blog",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "published_at": "2026-12-08T08:00:00.000Z",
-      "tags": [
-        "Startup"
       ],
       "read_at": null,
       "saved": false
