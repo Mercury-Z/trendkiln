@@ -43,12 +43,12 @@
         "skills",
         "zed-extension"
       ],
-      "stars": 38041,
-      "stars_delta": 802,
-      "forks": 2766,
-      "forks_delta": 257,
+      "stars": 38944,
+      "stars_delta": 903,
+      "forks": 2775,
+      "forks_delta": 9,
       "html_url": "https://github.com/mksglu/context-mode",
-      "snapshot_at": "2026-12-13T04:40:47.729Z",
+      "snapshot_at": "2026-12-13T21:56:16.445Z",
       "purpose": {
         "zh": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
@@ -71,351 +71,6 @@
     },
     {
       "rank": 2,
-      "full_name": "zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "language": "Rust",
-      "topics": [
-        "cross-platform",
-        "desktop",
-        "framework",
-        "gpu",
-        "gpu-acceleration",
-        "gpui",
-        "gui",
-        "mobile",
-        "rust",
-        "web"
-      ],
-      "stars": 6098,
-      "stars_delta": 477,
-      "forks": 593,
-      "forks_delta": 298,
-      "html_url": "https://github.com/zed-industries/gpui",
-      "snapshot_at": "2026-12-13T04:40:47.729Z",
-      "purpose": {
-        "zh": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-        "en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
-      },
-      "strengths": {
-        "zh": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly (with experimental iOS support), and is free and…",
-        "en": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly (with experimental iOS support), and is free and…"
-      },
-      "innovations": {
-        "zh": "…I makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Design Goals Fast: Draws directly on each platform's graphics API (Metal, DirectX 11, wgpu, WebAssemb…",
-        "en": "…I makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Design Goals Fast: Draws directly on each platform's graphics API (Metal, DirectX 11, wgpu, WebAssemb…"
-      },
-      "purpose_zh": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "purpose_en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "strengths_zh": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly (with experimental iOS support), and is free and…",
-      "strengths_en": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly (with experimental iOS support), and is free and…",
-      "innovations_zh": "…I makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Design Goals Fast: Draws directly on each platform's graphics API (Metal, DirectX 11, wgpu, WebAssemb…",
-      "innovations_en": "…I makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Design Goals Fast: Draws directly on each platform's graphics API (Metal, DirectX 11, wgpu, WebAssemb…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 3,
-      "full_name": "langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "coze",
-        "deepseek",
-        "dify",
-        "dingtalk",
-        "discord",
-        "feishu",
-        "kook",
-        "langbot",
-        "lark",
-        "line",
-        "llm",
-        "n8n",
-        "ollama",
-        "openai",
-        "plugins",
-        "qq",
-        "rag",
-        "telegram",
-        "wechat"
-      ],
-      "stars": 24030,
-      "stars_delta": 603,
-      "forks": 2563,
-      "forks_delta": 297,
-      "html_url": "https://github.com/langbot-app/LangBot",
-      "snapshot_at": "2026-12-13T04:40:47.729Z",
-      "purpose": {
-        "zh": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-        "en": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow"
-      },
-      "strengths": {
-        "zh": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…",
-        "en": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…"
-      },
-      "innovations": {
-        "zh": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…",
-        "en": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…"
-      },
-      "purpose_zh": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-      "purpose_en": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-      "strengths_zh": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…",
-      "strengths_en": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…",
-      "innovations_zh": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…",
-      "innovations_en": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 4,
-      "full_name": "BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "language": "Go",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "artex",
-        "autonomous-agents",
-        "bug-bounty",
-        "docker",
-        "golang",
-        "linux",
-        "llm",
-        "mcp",
-        "nextjs",
-        "penetration-testing",
-        "pentest",
-        "postgresql",
-        "rea",
-        "red-team",
-        "security",
-        "security-automation",
-        "sqlite",
-        "typescript"
-      ],
-      "stars": 39418,
-      "stars_delta": 1090,
-      "forks": 14405,
-      "forks_delta": 0,
-      "html_url": "https://github.com/BaaRai/ARTEX",
-      "snapshot_at": "2026-12-13T04:40:47.729Z",
-      "purpose": {
-        "zh": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-        "en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
-      },
-      "strengths": {
-        "zh": "ARTEX Autonomous penetration testing that keeps its receipts. Self-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it. Quic…",
-        "en": "ARTEX Autonomous penetration testing that keeps its receipts. Self-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it. Quic…"
-      },
-      "innovations": {
-        "zh": "…not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into two linked graphs: one for what you know about the target, one for how the test…",
-        "en": "…not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into two linked graphs: one for what you know about the target, one for how the test…"
-      },
-      "purpose_zh": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "purpose_en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "strengths_zh": "ARTEX Autonomous penetration testing that keeps its receipts. Self-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it. Quic…",
-      "strengths_en": "ARTEX Autonomous penetration testing that keeps its receipts. Self-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it. Quic…",
-      "innovations_zh": "…not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into two linked graphs: one for what you know about the target, one for how the test…",
-      "innovations_en": "…not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into two linked graphs: one for what you know about the target, one for how the test…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 5,
-      "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "description": "",
-      "language": "Lua",
-      "topics": [],
-      "stars": 2209,
-      "stars_delta": 80,
-      "forks": 914,
-      "forks_delta": 277,
-      "html_url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "snapshot_at": "2026-12-13T04:40:47.729Z",
-      "purpose": {
-        "zh": "",
-        "en": ""
-      },
-      "strengths": {
-        "zh": "Path of Building 2 Community Welcome to Path of Building 2, an offline build planner for Path of Exile 2! Download Head over to the Releases page to download the install wizard or portable zip. Features Comprehensive offence + def…",
-        "en": "Path of Building 2 Community Welcome to Path of Building 2, an offline build planner for Path of Exile 2! Download Head over to the Releases page to download the install wizard or portable zip. Features Comprehensive offence + def…"
-      },
-      "innovations": {
-        "zh": "…e, to estimate your effective DPS Also calculates life/mana reservations Shows a summary of character stats in the side bar, as well as a detailed calculations breakdown tab which can show you how the stats were derived Supports a…",
-        "en": "…e, to estimate your effective DPS Also calculates life/mana reservations Shows a summary of character stats in the side bar, as well as a detailed calculations breakdown tab which can show you how the stats were derived Supports a…"
-      },
-      "purpose_zh": "",
-      "purpose_en": "",
-      "strengths_zh": "Path of Building 2 Community Welcome to Path of Building 2, an offline build planner for Path of Exile 2! Download Head over to the Releases page to download the install wizard or portable zip. Features Comprehensive offence + def…",
-      "strengths_en": "Path of Building 2 Community Welcome to Path of Building 2, an offline build planner for Path of Exile 2! Download Head over to the Releases page to download the install wizard or portable zip. Features Comprehensive offence + def…",
-      "innovations_zh": "…e, to estimate your effective DPS Also calculates life/mana reservations Shows a summary of character stats in the side bar, as well as a detailed calculations breakdown tab which can show you how the stats were derived Supports a…",
-      "innovations_en": "…e, to estimate your effective DPS Also calculates life/mana reservations Shows a summary of character stats in the side bar, as well as a detailed calculations breakdown tab which can show you how the stats were derived Supports a…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 6,
-      "full_name": "cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 86401,
-      "stars_delta": 706,
-      "forks": 6270,
-      "forks_delta": 338,
-      "html_url": "https://github.com/cloudflare/security-audit-skill",
-      "snapshot_at": "2026-12-13T04:40:47.729Z",
-      "purpose": {
-        "zh": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-        "en": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
-      },
-      "strengths": {
-        "zh": "security-audit A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated age…",
-        "en": "security-audit A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated age…"
-      },
-      "innovations": {
-        "zh": "…The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from. The first part is for the people who use the skill. The second part is for the agent that installs and runs it,…",
-        "en": "…The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from. The first part is for the people who use the skill. The second part is for the agent that installs and runs it,…"
-      },
-      "purpose_zh": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "purpose_en": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "strengths_zh": "security-audit A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated age…",
-      "strengths_en": "security-audit A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated age…",
-      "innovations_zh": "…The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from. The first part is for the people who use the skill. The second part is for the agent that installs and runs it,…",
-      "innovations_en": "…The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from. The first part is for the people who use the skill. The second part is for the agent that installs and runs it,…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 7,
-      "full_name": "koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "topics": [
-        "agent",
-        "ai",
-        "dashboard",
-        "gemini-cli-extension",
-        "geopolitics",
-        "mcp",
-        "mcp-server",
-        "monitoring",
-        "news",
-        "opensource",
-        "osint",
-        "palantir",
-        "situation"
-      ],
-      "stars": 93630,
-      "stars_delta": 466,
-      "forks": 14899,
-      "forks_delta": 266,
-      "html_url": "https://github.com/koala73/worldmonitor",
-      "snapshot_at": "2026-12-13T04:40:47.729Z",
-      "purpose": {
-        "zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-        "en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
-      },
-      "strengths": {
-        "zh": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
-        "en": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…"
-      },
-      "innovations": {
-        "zh": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
-        "en": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…"
-      },
-      "purpose_zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "purpose_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "strengths_zh": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
-      "strengths_en": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
-      "innovations_zh": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
-      "innovations_en": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 8,
-      "full_name": "CopilotKit/OpenBot",
-      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "language": "TypeScript",
-      "topics": [
-        "ag-ui",
-        "agent-governance",
-        "ai-agents",
-        "browser-automation",
-        "copilotkit",
-        "generative-ui",
-        "mcp"
-      ],
-      "stars": 15571,
-      "stars_delta": 229,
-      "forks": 2241,
-      "forks_delta": 0,
-      "html_url": "https://github.com/CopilotKit/OpenBot",
-      "snapshot_at": "2026-12-13T04:40:47.729Z",
-      "purpose": {
-        "zh": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-        "en": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool."
-      },
-      "strengths": {
-        "zh": "OpenBot AI coworkers. Ready for the enterprise. A modular, self-hostable workspace for AI coworkers. Choose your models. Bring your agents. Own your infrastructure. open.bot · Docs · Deploy on Kubernetes · Run from source Notarize…",
-        "en": "OpenBot AI coworkers. Ready for the enterprise. A modular, self-hostable workspace for AI coworkers. Choose your models. Bring your agents. Own your infrastructure. open.bot · Docs · Deploy on Kubernetes · Run from source Notarize…"
-      },
-      "innovations": {
-        "zh": "…From CopilotKit, creators of AG-UI. https://github.com/user-attachments/assets/c60f07da-8b6d-46eb-a573-17fc1e65a644 Watch a Bot use its browser and tools, answer with interactive results, and wait for your approval before it send…",
-        "en": "…From CopilotKit, creators of AG-UI. https://github.com/user-attachments/assets/c60f07da-8b6d-46eb-a573-17fc1e65a644 Watch a Bot use its browser and tools, answer with interactive results, and wait for your approval before it send…"
-      },
-      "purpose_zh": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "purpose_en": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "strengths_zh": "OpenBot AI coworkers. Ready for the enterprise. A modular, self-hostable workspace for AI coworkers. Choose your models. Bring your agents. Own your infrastructure. open.bot · Docs · Deploy on Kubernetes · Run from source Notarize…",
-      "strengths_en": "OpenBot AI coworkers. Ready for the enterprise. A modular, self-hostable workspace for AI coworkers. Choose your models. Bring your agents. Own your infrastructure. open.bot · Docs · Deploy on Kubernetes · Run from source Notarize…",
-      "innovations_zh": "…From CopilotKit, creators of AG-UI. https://github.com/user-attachments/assets/c60f07da-8b6d-46eb-a573-17fc1e65a644 Watch a Bot use its browser and tools, answer with interactive results, and wait for your approval before it send…",
-      "innovations_en": "…From CopilotKit, creators of AG-UI. https://github.com/user-attachments/assets/c60f07da-8b6d-46eb-a573-17fc1e65a644 Watch a Bot use its browser and tools, answer with interactive results, and wait for your approval before it send…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 9,
-      "full_name": "NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "ai-agent",
-        "ai-agents",
-        "anthropic",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "codex",
-        "hermes",
-        "hermes-agent",
-        "llm",
-        "nous-research",
-        "openai"
-      ],
-      "stars": 271201,
-      "stars_delta": 342,
-      "forks": 62206,
-      "forks_delta": 0,
-      "html_url": "https://github.com/NousResearch/hermes-agent",
-      "snapshot_at": "2026-12-13T04:40:47.729Z",
-      "purpose": {
-        "zh": "The agent that grows with you",
-        "en": "The agent that grows with you"
-      },
-      "strengths": {
-        "zh": "Hermes Agent ☤ Hermes Agent Hermes Desktop The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persi…",
-        "en": "Hermes Agent ☤ Hermes Agent Hermes Desktop The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persi…"
-      },
-      "innovations": {
-        "zh": "…cture that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch…",
-        "en": "…cture that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch…"
-      },
-      "purpose_zh": "The agent that grows with you",
-      "purpose_en": "The agent that grows with you",
-      "strengths_zh": "Hermes Agent ☤ Hermes Agent Hermes Desktop The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persi…",
-      "strengths_en": "Hermes Agent ☤ Hermes Agent Hermes Desktop The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persi…",
-      "innovations_zh": "…cture that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch…",
-      "innovations_en": "…cture that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 10,
       "full_name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
@@ -431,12 +86,12 @@
         "prompt-engineering",
         "yagni"
       ],
-      "stars": 210791,
-      "stars_delta": 1000,
-      "forks": 12626,
-      "forks_delta": 356,
+      "stars": 211819,
+      "stars_delta": 1028,
+      "forks": 12737,
+      "forks_delta": 111,
       "html_url": "https://github.com/DietrichGebert/ponytail",
-      "snapshot_at": "2026-12-13T04:40:47.729Z",
+      "snapshot_at": "2026-12-13T21:56:16.445Z",
       "purpose": {
         "zh": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
         "en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
@@ -458,57 +113,49 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 11,
-      "full_name": "weave-os/router",
-      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-      "language": "Go",
-      "topics": [
-        "agentic-coding",
-        "ai-gateway",
-        "anthropic",
-        "claude-code",
-        "codex",
-        "model-router",
-        "openai-compatible"
-      ],
-      "stars": 6343,
-      "stars_delta": 228,
-      "forks": 509,
-      "forks_delta": 198,
-      "html_url": "https://github.com/weave-os/router",
-      "snapshot_at": "2026-12-13T04:40:47.729Z",
+      "rank": 3,
+      "full_name": "cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 86954,
+      "stars_delta": 553,
+      "forks": 6342,
+      "forks_delta": 72,
+      "html_url": "https://github.com/cloudflare/security-audit-skill",
+      "snapshot_at": "2026-12-13T21:56:16.445Z",
       "purpose": {
-        "zh": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-        "en": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change."
+        "zh": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "en": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
       },
       "strengths": {
-        "zh": "Weave Router Weave Router is a proxy that selects a model for each API request. It works with Anthropic, OpenAI, and Gemini APIs, so you can use it with coding tools or your own application. You can use the hosted router or run it…",
-        "en": "Weave Router Weave Router is a proxy that selects a model for each API request. It works with Anthropic, OpenAI, and Gemini APIs, so you can use it with coding tools or your own application. You can use the hosted router or run it…"
+        "zh": "security-audit A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated age…",
+        "en": "security-audit A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated age…"
       },
       "innovations": {
-        "zh": "…odels for $10/month? Try Weave Max, first month free! The router uses an HMM classifier policy to choose from enabled models. It supports streaming, tool calls, and vision. Get started For the hosted router, run the installer and…",
-        "en": "…odels for $10/month? Try Weave Max, first month free! The router uses an HMM classifier policy to choose from enabled models. It supports streaming, tool calls, and vision. Get started For the hosted router, run the installer and…"
+        "zh": "…The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from. The first part is for the people who use the skill. The second part is for the agent that installs and runs it,…",
+        "en": "…The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from. The first part is for the people who use the skill. The second part is for the agent that installs and runs it,…"
       },
-      "purpose_zh": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-      "purpose_en": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-      "strengths_zh": "Weave Router Weave Router is a proxy that selects a model for each API request. It works with Anthropic, OpenAI, and Gemini APIs, so you can use it with coding tools or your own application. You can use the hosted router or run it…",
-      "strengths_en": "Weave Router Weave Router is a proxy that selects a model for each API request. It works with Anthropic, OpenAI, and Gemini APIs, so you can use it with coding tools or your own application. You can use the hosted router or run it…",
-      "innovations_zh": "…odels for $10/month? Try Weave Max, first month free! The router uses an HMM classifier policy to choose from enabled models. It supports streaming, tool calls, and vision. Get started For the hosted router, run the installer and…",
-      "innovations_en": "…odels for $10/month? Try Weave Max, first month free! The router uses an HMM classifier policy to choose from enabled models. It supports streaming, tool calls, and vision. Get started For the hosted router, run the installer and…",
+      "purpose_zh": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "purpose_en": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "strengths_zh": "security-audit A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated age…",
+      "strengths_en": "security-audit A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated age…",
+      "innovations_zh": "…The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from. The first part is for the people who use the skill. The second part is for the agent that installs and runs it,…",
+      "innovations_en": "…The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from. The first part is for the people who use the skill. The second part is for the agent that installs and runs it,…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 12,
+      "rank": 4,
       "full_name": "twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "topics": [],
-      "stars": 10067,
-      "stars_delta": 1618,
-      "forks": 1273,
-      "forks_delta": 0,
+      "stars": 11521,
+      "stars_delta": 1454,
+      "forks": 1467,
+      "forks_delta": 194,
       "html_url": "https://github.com/twobirdsfly/Hentai-Park",
-      "snapshot_at": "2026-12-13T04:40:47.729Z",
+      "snapshot_at": "2026-12-13T21:56:16.445Z",
       "purpose": {
         "zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "en": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
@@ -527,6 +174,362 @@
       "strengths_en": "简体中文 · 繁體中文 · 日本語 · 한국어 · English · Español · Русский · العربية 成人内容聚合客户端。发现、阅读、观看与收藏，一站完成。 汇聚本子、里番、JAV、写真、视频、小说与游戏，跨站检索与内容管理贯穿阅读、观看和收藏。 下载 · 产品演示 · 功能 · 常见问题 · 反馈 18+ 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。 下载与平台 下载 Hent…",
       "innovations_zh": "…大屏布局与交互仍在验证中。 - iPhone、iPad：iOS 或 iPadOS 15 及以上可试用，IPA 需签名后安装。 - Windows：按设备选择 x64 或 ARM64 安装程序或便携 ZIP。 - macOS：原生客户端仍在开发，当前发布页暂无 macOS 安装包。 - Web：可自行部署供一人使用，远程访问需要 HTTPS 和实例凭据。各端之间没有自动同步。 平台说明与安装方法 产品演示 https://github.com/user-at…",
       "innovations_en": "…大屏布局与交互仍在验证中。 - iPhone、iPad：iOS 或 iPadOS 15 及以上可试用，IPA 需签名后安装。 - Windows：按设备选择 x64 或 ARM64 安装程序或便携 ZIP。 - macOS：原生客户端仍在开发，当前发布页暂无 macOS 安装包。 - Web：可自行部署供一人使用，远程访问需要 HTTPS 和实例凭据。各端之间没有自动同步。 平台说明与安装方法 产品演示 https://github.com/user-at…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 5,
+      "full_name": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "ai",
+        "dashboard",
+        "gemini-cli-extension",
+        "geopolitics",
+        "mcp",
+        "mcp-server",
+        "monitoring",
+        "news",
+        "opensource",
+        "osint",
+        "palantir",
+        "situation"
+      ],
+      "stars": 94095,
+      "stars_delta": 465,
+      "forks": 14911,
+      "forks_delta": 12,
+      "html_url": "https://github.com/koala73/worldmonitor",
+      "snapshot_at": "2026-12-13T21:56:16.445Z",
+      "purpose": {
+        "zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+      },
+      "strengths": {
+        "zh": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
+        "en": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…"
+      },
+      "innovations": {
+        "zh": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
+        "en": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…"
+      },
+      "purpose_zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "purpose_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "strengths_zh": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
+      "strengths_en": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
+      "innovations_zh": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
+      "innovations_en": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 6,
+      "full_name": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "topics": [
+        "ai-penetration-testing",
+        "ai-security",
+        "api-security",
+        "appsec",
+        "ci-cd",
+        "cybersecurity",
+        "devsecops",
+        "ethical-hacking",
+        "offensive-security",
+        "owasp",
+        "penetration-testing",
+        "pentesting",
+        "pentesting-tools",
+        "red-teaming",
+        "sarif",
+        "security",
+        "security-audit",
+        "security-automation",
+        "security-testing",
+        "security-tools"
+      ],
+      "stars": 53338,
+      "stars_delta": 78,
+      "forks": 6396,
+      "forks_delta": 0,
+      "html_url": "https://github.com/KeygraphHQ/shannon",
+      "snapshot_at": "2026-12-13T21:56:16.445Z",
+      "purpose": {
+        "zh": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "en": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+      },
+      "strengths": {
+        "zh": "[!NOTE] Git worktrees, run limits and OpenAI cyber access checks: scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. Shannon is an autonomous, AI pentester for web…",
+        "en": "[!NOTE] Git worktrees, run limits and OpenAI cyber access checks: scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. Shannon is an autonomous, AI pentester for web…"
+      },
+      "innovations": {
+        "zh": "…, no report. This repository is Shannon: the full open-source agent, run locally from your command line. Launch Shannon The interactive launcher will guide you through setup and your first pentest. --- &nbsp;&nbsp;&nbsp;&nbsp;&nbs…",
+        "en": "…, no report. This repository is Shannon: the full open-source agent, run locally from your command line. Launch Shannon The interactive launcher will guide you through setup and your first pentest. --- &nbsp;&nbsp;&nbsp;&nbsp;&nbs…"
+      },
+      "purpose_zh": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "purpose_en": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "strengths_zh": "[!NOTE] Git worktrees, run limits and OpenAI cyber access checks: scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. Shannon is an autonomous, AI pentester for web…",
+      "strengths_en": "[!NOTE] Git worktrees, run limits and OpenAI cyber access checks: scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. Shannon is an autonomous, AI pentester for web…",
+      "innovations_zh": "…, no report. This repository is Shannon: the full open-source agent, run locally from your command line. Launch Shannon The interactive launcher will guide you through setup and your first pentest. --- &nbsp;&nbsp;&nbsp;&nbsp;&nbs…",
+      "innovations_en": "…, no report. This repository is Shannon: the full open-source agent, run locally from your command line. Launch Shannon The interactive launcher will guide you through setup and your first pentest. --- &nbsp;&nbsp;&nbsp;&nbsp;&nbs…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 7,
+      "full_name": "AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "topics": [
+        "gguf",
+        "llm",
+        "localai",
+        "mlx",
+        "skill",
+        "unsloth"
+      ],
+      "stars": 40143,
+      "stars_delta": 193,
+      "forks": 2724,
+      "forks_delta": 0,
+      "html_url": "https://github.com/AlexsJones/llmfit",
+      "snapshot_at": "2026-12-13T21:56:16.445Z",
+      "purpose": {
+        "zh": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "en": "Hundreds of models & providers. One command to find what runs on your hardware."
+      },
+      "strengths": {
+        "zh": "llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models a…",
+        "en": "llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models a…"
+      },
+      "innovations": {
+        "zh": "…a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, shows which GPUs a tensor/pipeline-parallel layout would occupy, and estimates concurrent…",
+        "en": "…a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, shows which GPUs a tensor/pipeline-parallel layout would occupy, and estimates concurrent…"
+      },
+      "purpose_zh": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "purpose_en": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "strengths_zh": "llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models a…",
+      "strengths_en": "llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models a…",
+      "innovations_zh": "…a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, shows which GPUs a tensor/pipeline-parallel layout would occupy, and estimates concurrent…",
+      "innovations_en": "…a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, shows which GPUs a tensor/pipeline-parallel layout would occupy, and estimates concurrent…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 8,
+      "full_name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "hermes",
+        "hermes-agent",
+        "llm",
+        "nous-research",
+        "openai"
+      ],
+      "stars": 271606,
+      "stars_delta": 405,
+      "forks": 62382,
+      "forks_delta": 176,
+      "html_url": "https://github.com/NousResearch/hermes-agent",
+      "snapshot_at": "2026-12-13T21:56:16.445Z",
+      "purpose": {
+        "zh": "The agent that grows with you",
+        "en": "The agent that grows with you"
+      },
+      "strengths": {
+        "zh": "Hermes Agent ☤ Hermes Agent Hermes Desktop The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persi…",
+        "en": "Hermes Agent ☤ Hermes Agent Hermes Desktop The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persi…"
+      },
+      "innovations": {
+        "zh": "…cture that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch…",
+        "en": "…cture that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch…"
+      },
+      "purpose_zh": "The agent that grows with you",
+      "purpose_en": "The agent that grows with you",
+      "strengths_zh": "Hermes Agent ☤ Hermes Agent Hermes Desktop The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persi…",
+      "strengths_en": "Hermes Agent ☤ Hermes Agent Hermes Desktop The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persi…",
+      "innovations_zh": "…cture that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch…",
+      "innovations_en": "…cture that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 9,
+      "full_name": "shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "topics": [],
+      "stars": 49038,
+      "stars_delta": 65,
+      "forks": 8161,
+      "forks_delta": 0,
+      "html_url": "https://github.com/shiyu-coder/Kronos",
+      "snapshot_at": "2026-12-13T21:56:16.445Z",
+      "purpose": {
+        "zh": "Kronos: A Foundation Model for the Language of Financial Markets",
+        "en": "Kronos: A Foundation Model for the Language of Financial Markets"
+      },
+      "strengths": {
+        "zh": "Kronos: A Foundation Model for the Language of Financial Markets Deutsch Español Français 日本語 한국어 Português Русский 中文 Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from ove…",
+        "en": "Kronos: A Foundation Model for the Language of Financial Markets Deutsch Español Français 日本語 한국어 Português Русский 中文 Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from ove…"
+      },
+      "innovations": {
+        "zh": "…t Kronos to your own tasks. 🚩 [2025.08.02] Our paper is now available on arXiv! 📜 Introduction Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequenc…",
+        "en": "…t Kronos to your own tasks. 🚩 [2025.08.02] Our paper is now available on arXiv! 📜 Introduction Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequenc…"
+      },
+      "purpose_zh": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "purpose_en": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "strengths_zh": "Kronos: A Foundation Model for the Language of Financial Markets Deutsch Español Français 日本語 한국어 Português Русский 中文 Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from ove…",
+      "strengths_en": "Kronos: A Foundation Model for the Language of Financial Markets Deutsch Español Français 日本語 한국어 Português Русский 中文 Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from ove…",
+      "innovations_zh": "…t Kronos to your own tasks. 🚩 [2025.08.02] Our paper is now available on arXiv! 📜 Introduction Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequenc…",
+      "innovations_en": "…t Kronos to your own tasks. 🚩 [2025.08.02] Our paper is now available on arXiv! 📜 Introduction Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequenc…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 10,
+      "full_name": "MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agent-framework",
+        "ai-agent-sdk",
+        "ai-agents",
+        "ai-agents-sdk",
+        "aiagents",
+        "air-gapped",
+        "framework",
+        "llm",
+        "multi-agent",
+        "multi-agent-system",
+        "multi-agents",
+        "on-premise",
+        "openclaw",
+        "private-ai",
+        "python",
+        "regulated-industries",
+        "self-hosted"
+      ],
+      "stars": 10259,
+      "stars_delta": 27,
+      "forks": 1863,
+      "forks_delta": 0,
+      "html_url": "https://github.com/MervinPraison/PraisonAI",
+      "snapshot_at": "2026-12-13T21:56:16.445Z",
+      "purpose": {
+        "zh": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+        "en": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
+      },
+      "strengths": {
+        "zh": "PraisonAI AI agents that run on your own computers, even fully offline. 2M+ downloads · 9.3K stars · 600+ releases in the last year · 80+ contributors · MIT Private AI (early access) Private AI that earns trust one task at a time.…",
+        "en": "PraisonAI AI agents that run on your own computers, even fully offline. 2M+ downloads · 9.3K stars · 600+ releases in the last year · 80+ contributors · MIT Private AI (early access) Private AI that earns trust one task at a time.…"
+      },
+      "innovations": {
+        "zh": "…and hospitals. How the handover works · What's new Agents Python agent framework: teams, workflows, memory, tools. pip install praisonaiagents Your first agent Bot Your agent on Telegram, Discord, Slack and WhatsApp, 24/7. pip in…",
+        "en": "…and hospitals. How the handover works · What's new Agents Python agent framework: teams, workflows, memory, tools. pip install praisonaiagents Your first agent Bot Your agent on Telegram, Discord, Slack and WhatsApp, 24/7. pip in…"
+      },
+      "purpose_zh": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "purpose_en": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "strengths_zh": "PraisonAI AI agents that run on your own computers, even fully offline. 2M+ downloads · 9.3K stars · 600+ releases in the last year · 80+ contributors · MIT Private AI (early access) Private AI that earns trust one task at a time.…",
+      "strengths_en": "PraisonAI AI agents that run on your own computers, even fully offline. 2M+ downloads · 9.3K stars · 600+ releases in the last year · 80+ contributors · MIT Private AI (early access) Private AI that earns trust one task at a time.…",
+      "innovations_zh": "…and hospitals. How the handover works · What's new Agents Python agent framework: teams, workflows, memory, tools. pip install praisonaiagents Your first agent Bot Your agent on Telegram, Discord, Slack and WhatsApp, 24/7. pip in…",
+      "innovations_en": "…and hospitals. How the handover works · What's new Agents Python agent framework: teams, workflows, memory, tools. pip install praisonaiagents Your first agent Bot Your agent on Telegram, Discord, Slack and WhatsApp, 24/7. pip in…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 11,
+      "full_name": "antoniaci/blackbird",
+      "description": "An OSINT tool to search for accounts by username and email in social networks.",
+      "language": "Python",
+      "topics": [
+        "cybersecurity",
+        "osint",
+        "pentesting",
+        "python"
+      ],
+      "stars": 10799,
+      "stars_delta": 61,
+      "forks": 1644,
+      "forks_delta": 0,
+      "html_url": "https://github.com/antoniaci/blackbird",
+      "snapshot_at": "2026-12-13T21:56:16.445Z",
+      "purpose": {
+        "zh": "An OSINT tool to search for accounts by username and email in social networks.",
+        "en": "An OSINT tool to search for accounts by username and email in social networks."
+      },
+      "strengths": {
+        "zh": "Blackbird Blackbird is a powerful OSINT tool that combines fast username and email searches across more than 600 platforms with free AI-powered profiling. By leveraging community-driven projects like WhatsMyName, it ensures low fa…",
+        "en": "Blackbird Blackbird is a powerful OSINT tool that combines fast username and email searches across more than 600 platforms with free AI-powered profiling. By leveraging community-driven projects like WhatsMyName, it ensures low fa…"
+      },
+      "innovations": {
+        "zh": "…he repository Install requirements OTinstaller (Linux) You can also install Blackbird with OTinstaller, a third-party installer. Report install problems on its issue tracker. With OTinstaller, use otinstaller run blackbird -- in p…",
+        "en": "…he repository Install requirements OTinstaller (Linux) You can also install Blackbird with OTinstaller, a third-party installer. Report install problems on its issue tracker. With OTinstaller, use otinstaller run blackbird -- in p…"
+      },
+      "purpose_zh": "An OSINT tool to search for accounts by username and email in social networks.",
+      "purpose_en": "An OSINT tool to search for accounts by username and email in social networks.",
+      "strengths_zh": "Blackbird Blackbird is a powerful OSINT tool that combines fast username and email searches across more than 600 platforms with free AI-powered profiling. By leveraging community-driven projects like WhatsMyName, it ensures low fa…",
+      "strengths_en": "Blackbird Blackbird is a powerful OSINT tool that combines fast username and email searches across more than 600 platforms with free AI-powered profiling. By leveraging community-driven projects like WhatsMyName, it ensures low fa…",
+      "innovations_zh": "…he repository Install requirements OTinstaller (Linux) You can also install Blackbird with OTinstaller, a third-party installer. Report install problems on its issue tracker. With OTinstaller, use otinstaller run blackbird -- in p…",
+      "innovations_en": "…he repository Install requirements OTinstaller (Linux) You can also install Blackbird with OTinstaller, a third-party installer. Report install problems on its issue tracker. With OTinstaller, use otinstaller run blackbird -- in p…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 12,
+      "full_name": "abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "topics": [
+        "ai-agent",
+        "chat-widget",
+        "customer-service",
+        "customer-success",
+        "customer-support",
+        "customer-support-automation",
+        "golang",
+        "helpcenter",
+        "helpdesk",
+        "intercom",
+        "knowledge-base",
+        "livechat",
+        "omnichannel",
+        "self-hosted",
+        "support",
+        "ticketing-system",
+        "vue",
+        "zendesk"
+      ],
+      "stars": 4125,
+      "stars_delta": 247,
+      "forks": 507,
+      "forks_delta": 0,
+      "html_url": "https://github.com/abhinavxd/libredesk",
+      "snapshot_at": "2026-12-13T21:56:16.445Z",
+      "purpose": {
+        "zh": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "en": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
+      },
+      "strengths": {
+        "zh": "Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary. Visit libredesk.io for more info. Check out the live demo. Features Inbox and channels - Shared inbox: Handle e…",
+        "en": "Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary. Visit libredesk.io for more info. Check out the live demo. Features Inbox and channels - Shared inbox: Handle e…"
+      },
+      "innovations": {
+        "zh": "…I. - Inbox organization: Use teams, tags, custom statuses, custom attributes, snoozing, and search. Help center and AI - Help center: Publish a searchable, multilingual knowledge base. - AI assistant: Answer live chat questions us…",
+        "en": "…I. - Inbox organization: Use teams, tags, custom statuses, custom attributes, snoozing, and search. Help center and AI - Help center: Publish a searchable, multilingual knowledge base. - AI assistant: Answer live chat questions us…"
+      },
+      "purpose_zh": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "purpose_en": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "strengths_zh": "Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary. Visit libredesk.io for more info. Check out the live demo. Features Inbox and channels - Shared inbox: Handle e…",
+      "strengths_en": "Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary. Visit libredesk.io for more info. Check out the live demo. Features Inbox and channels - Shared inbox: Handle e…",
+      "innovations_zh": "…I. - Inbox organization: Use teams, tags, custom statuses, custom attributes, snoozing, and search. Help center and AI - Help center: Publish a searchable, multilingual knowledge base. - AI assistant: Answer live chat questions us…",
+      "innovations_en": "…I. - Inbox organization: Use teams, tags, custom statuses, custom attributes, snoozing, and search. Help center and AI - Help center: Publish a searchable, multilingual knowledge base. - AI assistant: Answer live chat questions us…",
       "insights_source": "readme-excerpt"
     }
   ]

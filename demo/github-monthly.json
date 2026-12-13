@@ -43,12 +43,12 @@
         "sqlite",
         "typescript"
       ],
-      "stars": 39418,
-      "stars_delta": 981,
-      "forks": 14405,
-      "forks_delta": 529,
+      "stars": 40166,
+      "stars_delta": 748,
+      "forks": 14655,
+      "forks_delta": 250,
       "html_url": "https://github.com/BaaRai/ARTEX",
-      "snapshot_at": "2026-12-13T04:40:53.625Z",
+      "snapshot_at": "2026-12-13T21:56:23.472Z",
       "purpose": {
         "zh": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
@@ -92,12 +92,12 @@
         "security-tools",
         "web-security"
       ],
-      "stars": 37923,
-      "stars_delta": 227,
-      "forks": 3544,
-      "forks_delta": 18,
+      "stars": 38116,
+      "stars_delta": 193,
+      "forks": 3564,
+      "forks_delta": 20,
       "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "snapshot_at": "2026-12-13T04:40:53.625Z",
+      "snapshot_at": "2026-12-13T21:56:23.472Z",
       "purpose": {
         "zh": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
@@ -124,12 +124,12 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 17930,
-      "stars_delta": 64,
+      "stars": 17984,
+      "stars_delta": 54,
       "forks": 1818,
-      "forks_delta": 7,
+      "forks_delta": 0,
       "html_url": "https://github.com/google-labs-code/stitch-skills",
-      "snapshot_at": "2026-12-13T04:40:53.625Z",
+      "snapshot_at": "2026-12-13T21:56:23.472Z",
       "purpose": {
         "zh": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
@@ -152,6 +152,46 @@
     },
     {
       "rank": 4,
+      "full_name": "p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "topics": [
+        "abliteration",
+        "anti-censorship",
+        "anticensorship",
+        "censorship",
+        "censorship-resistance",
+        "llm",
+        "transformer"
+      ],
+      "stars": 47016,
+      "stars_delta": 86,
+      "forks": 9731,
+      "forks_delta": 64,
+      "html_url": "https://github.com/p-e-w/heretic",
+      "snapshot_at": "2026-12-13T21:56:23.472Z",
+      "purpose": {
+        "zh": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+        "en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
+      },
+      "strengths": {
+        "zh": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…",
+        "en": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…"
+      },
+      "innovations": {
+        "zh": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…",
+        "en": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…"
+      },
+      "purpose_zh": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "purpose_en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "strengths_zh": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…",
+      "strengths_en": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…",
+      "innovations_zh": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…",
+      "innovations_en": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 5,
       "full_name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
@@ -177,12 +217,12 @@
         "twitter",
         "youtube"
       ],
-      "stars": 83912,
-      "stars_delta": 251,
-      "forks": 7595,
-      "forks_delta": 28,
+      "stars": 84100,
+      "stars_delta": 188,
+      "forks": 7608,
+      "forks_delta": 13,
       "html_url": "https://github.com/mvanhorn/last30days-skill",
-      "snapshot_at": "2026-12-13T04:40:53.625Z",
+      "snapshot_at": "2026-12-13T21:56:23.472Z",
       "purpose": {
         "zh": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
         "en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
@@ -204,99 +244,17 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 5,
-      "full_name": "backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
-      "language": "TypeScript",
-      "topics": [
-        "agents",
-        "claude-code",
-        "code-review",
-        "codex",
-        "obsidian",
-        "opencode",
-        "pi-mono",
-        "plan-mode",
-        "skills"
-      ],
-      "stars": 17283,
-      "stars_delta": 57,
-      "forks": 1403,
-      "forks_delta": 0,
-      "html_url": "https://github.com/backnotprop/plannotator",
-      "snapshot_at": "2026-12-13T04:40:53.625Z",
-      "purpose": {
-        "zh": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
-        "en": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. "
-      },
-      "strengths": {
-        "zh": "Everything you need to annotate and stay in the loop with your agents Inbox Surface • Artifacts • Code Review Annotate plans, specs, markdown, HTML, and other interactive artifacts. Review diffs and PRs. Send feedback to your agen…",
-        "en": "Everything you need to annotate and stay in the loop with your agents Inbox Surface • Artifacts • Code Review Annotate plans, specs, markdown, HTML, and other interactive artifacts. Review diffs and PRs. Send feedback to your agen…"
-      },
-      "innovations": {
-        "zh": "…kills · Herdr Annotate · (Legacy) Plan Mode Plannotator ⭐️ NEW: Plannotator Inbox is the missing review layer between you and multi-agent work. It surfaces decisions, prototypes, variations, plans, and everything you need to stay…",
-        "en": "…kills · Herdr Annotate · (Legacy) Plan Mode Plannotator ⭐️ NEW: Plannotator Inbox is the missing review layer between you and multi-agent work. It surfaces decisions, prototypes, variations, plans, and everything you need to stay…"
-      },
-      "purpose_zh": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
-      "purpose_en": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
-      "strengths_zh": "Everything you need to annotate and stay in the loop with your agents Inbox Surface • Artifacts • Code Review Annotate plans, specs, markdown, HTML, and other interactive artifacts. Review diffs and PRs. Send feedback to your agen…",
-      "strengths_en": "Everything you need to annotate and stay in the loop with your agents Inbox Surface • Artifacts • Code Review Annotate plans, specs, markdown, HTML, and other interactive artifacts. Review diffs and PRs. Send feedback to your agen…",
-      "innovations_zh": "…kills · Herdr Annotate · (Legacy) Plan Mode Plannotator ⭐️ NEW: Plannotator Inbox is the missing review layer between you and multi-agent work. It surfaces decisions, prototypes, variations, plans, and everything you need to stay…",
-      "innovations_en": "…kills · Herdr Annotate · (Legacy) Plan Mode Plannotator ⭐️ NEW: Plannotator Inbox is the missing review layer between you and multi-agent work. It surfaces decisions, prototypes, variations, plans, and everything you need to stay…",
-      "insights_source": "readme-excerpt"
-    },
-    {
       "rank": 6,
-      "full_name": "p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "topics": [
-        "abliteration",
-        "anti-censorship",
-        "anticensorship",
-        "censorship",
-        "censorship-resistance",
-        "llm",
-        "transformer"
-      ],
-      "stars": 46930,
-      "stars_delta": 78,
-      "forks": 9667,
-      "forks_delta": 63,
-      "html_url": "https://github.com/p-e-w/heretic",
-      "snapshot_at": "2026-12-13T04:40:53.625Z",
-      "purpose": {
-        "zh": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-        "en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
-      },
-      "strengths": {
-        "zh": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…",
-        "en": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…"
-      },
-      "innovations": {
-        "zh": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…",
-        "en": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…"
-      },
-      "purpose_zh": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "purpose_en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "strengths_zh": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…",
-      "strengths_en": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…",
-      "innovations_zh": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…",
-      "innovations_en": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 7,
       "full_name": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "topics": [],
-      "stars": 73004,
-      "stars_delta": 172,
-      "forks": 6743,
-      "forks_delta": 21,
+      "stars": 73212,
+      "stars_delta": 208,
+      "forks": 6758,
+      "forks_delta": 15,
       "html_url": "https://github.com/HKUDS/CLI-Anything",
-      "snapshot_at": "2026-12-13T04:40:53.625Z",
+      "snapshot_at": "2026-12-13T21:56:23.472Z",
       "purpose": {
         "zh": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
         "en": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
@@ -318,7 +276,143 @@
       "insights_source": "readme-excerpt"
     },
     {
+      "rank": 7,
+      "full_name": "lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-short-film",
+        "ai-video",
+        "animation",
+        "canvas",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skill",
+        "creative-coding",
+        "ffmpeg",
+        "filmmaking",
+        "motion-graphics",
+        "opus-5-5",
+        "prompt-library",
+        "text-to-speech",
+        "threejs",
+        "video-production",
+        "webgl"
+      ],
+      "stars": 29347,
+      "stars_delta": 13775,
+      "forks": 3898,
+      "forks_delta": 0,
+      "html_url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "snapshot_at": "2026-12-13T21:56:23.472Z",
+      "purpose": {
+        "zh": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+        "en": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的"
+      },
+      "strengths": {
+        "zh": "Lemo-Opuscar 99 film styles for your coding agent. Pick one, bring your story, and the agent makes the film, entirely in code. 99 种影片风格，每种都配一支完全用代码做出来的短片 · 🇨🇳 中文用户请看 简体中文说明 ▶ Open the gallery · 中文画廊 Official repo: github.com/lem…",
+        "en": "Lemo-Opuscar 99 film styles for your coding agent. Pick one, bring your story, and the agent makes the film, entirely in code. 99 种影片风格，每种都配一支完全用代码做出来的短片 · 🇨🇳 中文用户请看 简体中文说明 ▶ Open the gallery · 中文画廊 Official repo: github.com/lem…"
+      },
+      "innovations": {
+        "zh": "…work; set effort to high (in Claude Code, type /effort high). Other models may not reproduce the styles well, so use them with care. 🆕 New - 2026-11-26 · 20,000 stars, thank you! A new thank-you film, Twenty Thousand Dominoes: on…",
+        "en": "…work; set effort to high (in Claude Code, type /effort high). Other models may not reproduce the styles well, so use them with care. 🆕 New - 2026-11-26 · 20,000 stars, thank you! A new thank-you film, Twenty Thousand Dominoes: on…"
+      },
+      "purpose_zh": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "purpose_en": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "strengths_zh": "Lemo-Opuscar 99 film styles for your coding agent. Pick one, bring your story, and the agent makes the film, entirely in code. 99 种影片风格，每种都配一支完全用代码做出来的短片 · 🇨🇳 中文用户请看 简体中文说明 ▶ Open the gallery · 中文画廊 Official repo: github.com/lem…",
+      "strengths_en": "Lemo-Opuscar 99 film styles for your coding agent. Pick one, bring your story, and the agent makes the film, entirely in code. 99 种影片风格，每种都配一支完全用代码做出来的短片 · 🇨🇳 中文用户请看 简体中文说明 ▶ Open the gallery · 中文画廊 Official repo: github.com/lem…",
+      "innovations_zh": "…work; set effort to high (in Claude Code, type /effort high). Other models may not reproduce the styles well, so use them with care. 🆕 New - 2026-11-26 · 20,000 stars, thank you! A new thank-you film, Twenty Thousand Dominoes: on…",
+      "innovations_en": "…work; set effort to high (in Claude Code, type /effort high). Other models may not reproduce the styles well, so use them with care. 🆕 New - 2026-11-26 · 20,000 stars, thank you! A new thank-you film, Twenty Thousand Dominoes: on…",
+      "insights_source": "readme-excerpt"
+    },
+    {
       "rank": 8,
+      "full_name": "backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
+      "language": "TypeScript",
+      "topics": [
+        "agents",
+        "claude-code",
+        "code-review",
+        "codex",
+        "obsidian",
+        "opencode",
+        "pi-mono",
+        "plan-mode",
+        "skills"
+      ],
+      "stars": 17330,
+      "stars_delta": 47,
+      "forks": 1405,
+      "forks_delta": 2,
+      "html_url": "https://github.com/backnotprop/plannotator",
+      "snapshot_at": "2026-12-13T21:56:23.472Z",
+      "purpose": {
+        "zh": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
+        "en": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. "
+      },
+      "strengths": {
+        "zh": "Everything you need to annotate and stay in the loop with your agents Inbox Surface • Artifacts • Code Review Annotate plans, specs, markdown, HTML, and other interactive artifacts. Review diffs and PRs. Send feedback to your agen…",
+        "en": "Everything you need to annotate and stay in the loop with your agents Inbox Surface • Artifacts • Code Review Annotate plans, specs, markdown, HTML, and other interactive artifacts. Review diffs and PRs. Send feedback to your agen…"
+      },
+      "innovations": {
+        "zh": "…kills · Herdr Annotate · (Legacy) Plan Mode Plannotator ⭐️ NEW: Plannotator Inbox is the missing review layer between you and multi-agent work. It surfaces decisions, prototypes, variations, plans, and everything you need to stay…",
+        "en": "…kills · Herdr Annotate · (Legacy) Plan Mode Plannotator ⭐️ NEW: Plannotator Inbox is the missing review layer between you and multi-agent work. It surfaces decisions, prototypes, variations, plans, and everything you need to stay…"
+      },
+      "purpose_zh": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
+      "purpose_en": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
+      "strengths_zh": "Everything you need to annotate and stay in the loop with your agents Inbox Surface • Artifacts • Code Review Annotate plans, specs, markdown, HTML, and other interactive artifacts. Review diffs and PRs. Send feedback to your agen…",
+      "strengths_en": "Everything you need to annotate and stay in the loop with your agents Inbox Surface • Artifacts • Code Review Annotate plans, specs, markdown, HTML, and other interactive artifacts. Review diffs and PRs. Send feedback to your agen…",
+      "innovations_zh": "…kills · Herdr Annotate · (Legacy) Plan Mode Plannotator ⭐️ NEW: Plannotator Inbox is the missing review layer between you and multi-agent work. It surfaces decisions, prototypes, variations, plans, and everything you need to stay…",
+      "innovations_en": "…kills · Herdr Annotate · (Legacy) Plan Mode Plannotator ⭐️ NEW: Plannotator Inbox is the missing review layer between you and multi-agent work. It surfaces decisions, prototypes, variations, plans, and everything you need to stay…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 9,
+      "full_name": "pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "topics": [
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "code",
+        "vibe-coding"
+      ],
+      "stars": 99198,
+      "stars_delta": 872,
+      "forks": 16781,
+      "forks_delta": 98,
+      "html_url": "https://github.com/pingdotgg/t3code",
+      "snapshot_at": "2026-12-13T21:56:23.472Z",
+      "purpose": {
+        "zh": "",
+        "en": ""
+      },
+      "strengths": {
+        "zh": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…",
+        "en": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…"
+      },
+      "innovations": {
+        "zh": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…",
+        "en": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…"
+      },
+      "purpose_zh": "",
+      "purpose_en": "",
+      "strengths_zh": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…",
+      "strengths_en": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…",
+      "innovations_zh": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…",
+      "innovations_en": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 10,
       "full_name": "kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
@@ -344,12 +438,12 @@
         "video-editing",
         "whisper"
       ],
-      "stars": 16258,
-      "stars_delta": 178,
-      "forks": 1243,
+      "stars": 16433,
+      "stars_delta": 175,
+      "forks": 1256,
       "forks_delta": 13,
       "html_url": "https://github.com/kajisho5/ffmpeg-skill",
-      "snapshot_at": "2026-12-13T04:40:53.625Z",
+      "snapshot_at": "2026-12-13T21:56:23.472Z",
       "purpose": {
         "zh": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
         "en": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys."
@@ -371,19 +465,19 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 9,
+      "rank": 11,
       "full_name": "anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "topics": [
         "agent-skills"
       ],
-      "stars": 207494,
-      "stars_delta": 283,
-      "forks": 24303,
-      "forks_delta": 30,
+      "stars": 207726,
+      "stars_delta": 232,
+      "forks": 24334,
+      "forks_delta": 31,
       "html_url": "https://github.com/anthropics/skills",
-      "snapshot_at": "2026-12-13T04:40:53.625Z",
+      "snapshot_at": "2026-12-13T21:56:23.472Z",
       "purpose": {
         "zh": "Public repository for Agent Skills",
         "en": "Public repository for Agent Skills"
@@ -405,80 +499,39 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 10,
-      "full_name": "pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "language": "TypeScript",
-      "topics": [
-        "agent-orchestration",
-        "agents",
-        "ai",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "code",
-        "vibe-coding"
-      ],
-      "stars": 98326,
-      "stars_delta": 855,
-      "forks": 16683,
-      "forks_delta": 125,
-      "html_url": "https://github.com/pingdotgg/t3code",
-      "snapshot_at": "2026-12-13T04:40:53.625Z",
-      "purpose": {
-        "zh": "",
-        "en": ""
-      },
-      "strengths": {
-        "zh": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…",
-        "en": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…"
-      },
-      "innovations": {
-        "zh": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…",
-        "en": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…"
-      },
-      "purpose_zh": "",
-      "purpose_en": "",
-      "strengths_zh": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…",
-      "strengths_en": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…",
-      "innovations_zh": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…",
-      "innovations_en": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 11,
-      "full_name": "tradermonty/claude-trading-skills",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "language": "Python",
-      "topics": [],
-      "stars": 10777,
-      "stars_delta": 86,
-      "forks": 1579,
-      "forks_delta": 6,
-      "html_url": "https://github.com/tradermonty/claude-trading-skills",
-      "snapshot_at": "2026-12-13T04:40:53.625Z",
-      "purpose": {
-        "zh": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-        "en": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development."
-      },
-      "strengths": {
-        "zh": "Claude Trading Skills Claude Trading Skills started as a personal project to use AI to improve my own trading process. Claude Trading Skills is a Claude Skills-based trading workflow toolkit for time-constrained individual investo…",
-        "en": "Claude Trading Skills Claude Trading Skills started as a personal project to use AI to improve my own trading process. Claude Trading Skills is a Claude Skills-based trading workflow toolkit for time-constrained individual investo…"
-      },
-      "innovations": {
-        "zh": "…market conditions are favorable. The goal is not to outsource buy/sell decisions to AI. The goal is to structure market review, risk management, trade planning, journaling, and continuous improvement. It is open source because the…",
-        "en": "…market conditions are favorable. The goal is not to outsource buy/sell decisions to AI. The goal is to structure market review, risk management, trade planning, journaling, and continuous improvement. It is open source because the…"
-      },
-      "purpose_zh": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "purpose_en": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "strengths_zh": "Claude Trading Skills Claude Trading Skills started as a personal project to use AI to improve my own trading process. Claude Trading Skills is a Claude Skills-based trading workflow toolkit for time-constrained individual investo…",
-      "strengths_en": "Claude Trading Skills Claude Trading Skills started as a personal project to use AI to improve my own trading process. Claude Trading Skills is a Claude Skills-based trading workflow toolkit for time-constrained individual investo…",
-      "innovations_zh": "…market conditions are favorable. The goal is not to outsource buy/sell decisions to AI. The goal is to structure market review, risk management, trade planning, journaling, and continuous improvement. It is open source because the…",
-      "innovations_en": "…market conditions are favorable. The goal is not to outsource buy/sell decisions to AI. The goal is to structure market review, risk management, trade planning, journaling, and continuous improvement. It is open source because the…",
-      "insights_source": "readme-excerpt"
-    },
-    {
       "rank": 12,
+      "full_name": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 23985,
+      "stars_delta": 278,
+      "forks": 2797,
+      "forks_delta": 5,
+      "html_url": "https://github.com/cursor/plugins",
+      "snapshot_at": "2026-12-13T21:56:23.472Z",
+      "purpose": {
+        "zh": "Cursor plugin specification and official plugins",
+        "en": "Cursor plugin specification and official plugins"
+      },
+      "strengths": {
+        "zh": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…",
+        "en": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…"
+      },
+      "innovations": {
+        "zh": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…",
+        "en": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…"
+      },
+      "purpose_zh": "Cursor plugin specification and official plugins",
+      "purpose_en": "Cursor plugin specification and official plugins",
+      "strengths_zh": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…",
+      "strengths_en": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…",
+      "innovations_zh": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…",
+      "innovations_en": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 13,
       "full_name": "jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
@@ -486,12 +539,12 @@
         "artificial-intelligence",
         "large-language-model"
       ],
-      "stars": 76737,
-      "stars_delta": 83,
-      "forks": 10018,
-      "forks_delta": 14,
+      "stars": 76806,
+      "stars_delta": 69,
+      "forks": 10025,
+      "forks_delta": 7,
       "html_url": "https://github.com/jingyaogong/minimind",
-      "snapshot_at": "2026-12-13T04:40:53.625Z",
+      "snapshot_at": "2026-12-13T21:56:23.472Z",
       "purpose": {
         "zh": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "en": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
@@ -513,7 +566,80 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 13,
+      "rank": 14,
+      "full_name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ],
+      "stars": 337284,
+      "stars_delta": 343,
+      "forks": 30110,
+      "forks_delta": 34,
+      "html_url": "https://github.com/obra/superpowers",
+      "snapshot_at": "2026-12-13T21:56:23.472Z",
+      "purpose": {
+        "zh": "An agentic skills framework & software development methodology that works.",
+        "en": "An agentic skills framework & software development methodology that works."
+      },
+      "strengths": {
+        "zh": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
+        "en": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…"
+      },
+      "innovations": {
+        "zh": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
+        "en": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…"
+      },
+      "purpose_zh": "An agentic skills framework & software development methodology that works.",
+      "purpose_en": "An agentic skills framework & software development methodology that works.",
+      "strengths_zh": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
+      "strengths_en": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
+      "innovations_zh": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
+      "innovations_en": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 15,
+      "full_name": "tradermonty/claude-trading-skills",
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "language": "Python",
+      "topics": [],
+      "stars": 10862,
+      "stars_delta": 85,
+      "forks": 1587,
+      "forks_delta": 8,
+      "html_url": "https://github.com/tradermonty/claude-trading-skills",
+      "snapshot_at": "2026-12-13T21:56:23.472Z",
+      "purpose": {
+        "zh": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+        "en": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development."
+      },
+      "strengths": {
+        "zh": "Claude Trading Skills Claude Trading Skills started as a personal project to use AI to improve my own trading process. Claude Trading Skills is a Claude Skills-based trading workflow toolkit for time-constrained individual investo…",
+        "en": "Claude Trading Skills Claude Trading Skills started as a personal project to use AI to improve my own trading process. Claude Trading Skills is a Claude Skills-based trading workflow toolkit for time-constrained individual investo…"
+      },
+      "innovations": {
+        "zh": "…market conditions are favorable. The goal is not to outsource buy/sell decisions to AI. The goal is to structure market review, risk management, trade planning, journaling, and continuous improvement. It is open source because the…",
+        "en": "…market conditions are favorable. The goal is not to outsource buy/sell decisions to AI. The goal is to structure market review, risk management, trade planning, journaling, and continuous improvement. It is open source because the…"
+      },
+      "purpose_zh": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "purpose_en": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "strengths_zh": "Claude Trading Skills Claude Trading Skills started as a personal project to use AI to improve my own trading process. Claude Trading Skills is a Claude Skills-based trading workflow toolkit for time-constrained individual investo…",
+      "strengths_en": "Claude Trading Skills Claude Trading Skills started as a personal project to use AI to improve my own trading process. Claude Trading Skills is a Claude Skills-based trading workflow toolkit for time-constrained individual investo…",
+      "innovations_zh": "…market conditions are favorable. The goal is not to outsource buy/sell decisions to AI. The goal is to structure market review, risk management, trade planning, journaling, and continuous improvement. It is open source because the…",
+      "innovations_en": "…market conditions are favorable. The goal is not to outsource buy/sell decisions to AI. The goal is to structure market review, risk management, trade planning, journaling, and continuous improvement. It is open source because the…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 16,
       "full_name": "arjun988/blender-skills",
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
@@ -530,12 +656,12 @@
         "game-development",
         "mcp"
       ],
-      "stars": 7218,
-      "stars_delta": 234,
-      "forks": 629,
-      "forks_delta": 10,
+      "stars": 7425,
+      "stars_delta": 207,
+      "forks": 642,
+      "forks_delta": 13,
       "html_url": "https://github.com/arjun988/blender-skills",
-      "snapshot_at": "2026-12-13T04:40:53.625Z",
+      "snapshot_at": "2026-12-13T21:56:23.472Z",
       "purpose": {
         "zh": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
         "en": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export."
@@ -557,7 +683,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 14,
+      "rank": 17,
       "full_name": "obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
@@ -583,12 +709,12 @@
         "opencode",
         "skills"
       ],
-      "stars": 58407,
-      "stars_delta": 155,
-      "forks": 4067,
-      "forks_delta": 5,
+      "stars": 58568,
+      "stars_delta": 161,
+      "forks": 4079,
+      "forks_delta": 12,
       "html_url": "https://github.com/obsidianmd/obsidian-skills",
-      "snapshot_at": "2026-12-13T04:40:53.625Z",
+      "snapshot_at": "2026-12-13T21:56:23.472Z",
       "purpose": {
         "zh": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
         "en": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
@@ -610,80 +736,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 15,
-      "full_name": "obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "topics": [
-        "ai",
-        "brainstorming",
-        "coding",
-        "obra",
-        "sdlc",
-        "skills",
-        "subagent-driven-development",
-        "superpowers"
-      ],
-      "stars": 336941,
-      "stars_delta": 331,
-      "forks": 30076,
-      "forks_delta": 34,
-      "html_url": "https://github.com/obra/superpowers",
-      "snapshot_at": "2026-12-13T04:40:53.625Z",
-      "purpose": {
-        "zh": "An agentic skills framework & software development methodology that works.",
-        "en": "An agentic skills framework & software development methodology that works."
-      },
-      "strengths": {
-        "zh": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
-        "en": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…"
-      },
-      "innovations": {
-        "zh": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
-        "en": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…"
-      },
-      "purpose_zh": "An agentic skills framework & software development methodology that works.",
-      "purpose_en": "An agentic skills framework & software development methodology that works.",
-      "strengths_zh": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
-      "strengths_en": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
-      "innovations_zh": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
-      "innovations_en": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 16,
-      "full_name": "cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 23707,
-      "stars_delta": 265,
-      "forks": 2792,
-      "forks_delta": 20,
-      "html_url": "https://github.com/cursor/plugins",
-      "snapshot_at": "2026-12-13T04:40:53.625Z",
-      "purpose": {
-        "zh": "Cursor plugin specification and official plugins",
-        "en": "Cursor plugin specification and official plugins"
-      },
-      "strengths": {
-        "zh": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…",
-        "en": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…"
-      },
-      "innovations": {
-        "zh": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…",
-        "en": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…"
-      },
-      "purpose_zh": "Cursor plugin specification and official plugins",
-      "purpose_en": "Cursor plugin specification and official plugins",
-      "strengths_zh": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…",
-      "strengths_en": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…",
-      "innovations_zh": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…",
-      "innovations_en": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 17,
+      "rank": 18,
       "full_name": "LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
@@ -691,12 +744,12 @@
         "browser",
         "browser-engine"
       ],
-      "stars": 71515,
-      "stars_delta": 75,
-      "forks": 3467,
-      "forks_delta": 9,
+      "stars": 71599,
+      "stars_delta": 84,
+      "forks": 3466,
+      "forks_delta": 0,
       "html_url": "https://github.com/LadybirdBrowser/ladybird",
-      "snapshot_at": "2026-12-13T04:40:53.625Z",
+      "snapshot_at": "2026-12-13T21:56:23.472Z",
       "purpose": {
         "zh": "Truly independent web browser",
         "en": "Truly independent web browser"
