@@ -18,6 +18,59 @@
   "items": [
     {
       "rank": 1,
+      "full_name": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation",
+        "claude-code",
+        "ffmpeg",
+        "gsap",
+        "html",
+        "html-to-video",
+        "mcp",
+        "motion-graphics",
+        "puppeteer",
+        "remotion-alternative",
+        "rendering",
+        "typescript",
+        "video-editing",
+        "video-editor",
+        "video-generation"
+      ],
+      "stars": 102997,
+      "stars_delta": 2731,
+      "forks": 9771,
+      "forks_delta": 0,
+      "html_url": "https://github.com/heygen-com/hyperframes",
+      "snapshot_at": "2026-12-14T14:30:52.961Z",
+      "purpose": {
+        "zh": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+      },
+      "strengths": {
+        "zh": "The open-source AI video editor: create, edit, remake. Write HTML. Render video. Built for agents. &nbsp;&nbsp; Quickstart · Showcase · Catalog · Docs · Discord · X · YouTube HyperFrames is HeyGen's AI video editor for people and…",
+        "en": "The open-source AI video editor: create, edit, remake. Write HTML. Render video. Built for agents. &nbsp;&nbsp; Quickstart · Showcase · Catalog · Docs · Discord · X · YouTube HyperFrames is HeyGen's AI video editor for people and…"
+      },
+      "innovations": {
+        "zh": "…t or new captions, and it changes just that. Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with…",
+        "en": "…t or new captions, and it changes just that. Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with…"
+      },
+      "purpose_zh": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "purpose_en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "strengths_zh": "The open-source AI video editor: create, edit, remake. Write HTML. Render video. Built for agents. &nbsp;&nbsp; Quickstart · Showcase · Catalog · Docs · Discord · X · YouTube HyperFrames is HeyGen's AI video editor for people and…",
+      "strengths_en": "The open-source AI video editor: create, edit, remake. Write HTML. Render video. Built for agents. &nbsp;&nbsp; Quickstart · Showcase · Catalog · Docs · Discord · X · YouTube HyperFrames is HeyGen's AI video editor for people and…",
+      "innovations_zh": "…t or new captions, and it changes just that. Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with…",
+      "innovations_en": "…t or new captions, and it changes just that. Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 2,
       "full_name": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
@@ -43,12 +96,12 @@
         "skills",
         "zed-extension"
       ],
-      "stars": 38944,
-      "stars_delta": 903,
-      "forks": 2775,
-      "forks_delta": 9,
+      "stars": 39976,
+      "stars_delta": 1032,
+      "forks": 2831,
+      "forks_delta": 56,
       "html_url": "https://github.com/mksglu/context-mode",
-      "snapshot_at": "2026-12-13T21:56:16.445Z",
+      "snapshot_at": "2026-12-14T14:30:52.961Z",
       "purpose": {
         "zh": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
@@ -70,92 +123,175 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 2,
-      "full_name": "DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "language": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude",
-        "claude-code",
-        "claude-code-plugin",
-        "cursor-rules",
-        "developer-tools",
-        "llm",
-        "prompt-engineering",
-        "yagni"
-      ],
-      "stars": 211819,
-      "stars_delta": 1028,
-      "forks": 12737,
-      "forks_delta": 111,
-      "html_url": "https://github.com/DietrichGebert/ponytail",
-      "snapshot_at": "2026-12-13T21:56:16.445Z",
-      "purpose": {
-        "zh": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
-      },
-      "strengths": {
-        "zh": "Ponytail He says nothing. He writes one line. It works. Ponytail 5: rebuilt from the ground up. -53% code &middot; -41% time &middot; -26% cost &middot; -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail:…",
-        "en": "Ponytail He says nothing. He writes one line. It works. Ponytail 5: rebuilt from the ground up. -53% code &middot; -41% time &middot; -26% cost &middot; -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail:…"
-      },
-      "innovations": {
-        "zh": "…ot; 한국어 &middot; 简体中文 &middot; 日本語 --- Already built with Ponytail --- You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, a…",
-        "en": "…ot; 한국어 &middot; 简体中文 &middot; 日本語 --- Already built with Ponytail --- You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, a…"
-      },
-      "purpose_zh": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "purpose_en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "strengths_zh": "Ponytail He says nothing. He writes one line. It works. Ponytail 5: rebuilt from the ground up. -53% code &middot; -41% time &middot; -26% cost &middot; -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail:…",
-      "strengths_en": "Ponytail He says nothing. He writes one line. It works. Ponytail 5: rebuilt from the ground up. -53% code &middot; -41% time &middot; -26% cost &middot; -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail:…",
-      "innovations_zh": "…ot; 한국어 &middot; 简体中文 &middot; 日本語 --- Already built with Ponytail --- You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, a…",
-      "innovations_en": "…ot; 한국어 &middot; 简体中文 &middot; 日本語 --- Already built with Ponytail --- You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, a…",
-      "insights_source": "readme-excerpt"
-    },
-    {
       "rank": 3,
-      "full_name": "cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 86954,
-      "stars_delta": 553,
-      "forks": 6342,
-      "forks_delta": 72,
-      "html_url": "https://github.com/cloudflare/security-audit-skill",
-      "snapshot_at": "2026-12-13T21:56:16.445Z",
+      "full_name": "abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "topics": [
+        "ai-agent",
+        "chat-widget",
+        "customer-service",
+        "customer-success",
+        "customer-support",
+        "customer-support-automation",
+        "golang",
+        "helpcenter",
+        "helpdesk",
+        "intercom",
+        "knowledge-base",
+        "livechat",
+        "omnichannel",
+        "self-hosted",
+        "support",
+        "ticketing-system",
+        "vue",
+        "zendesk"
+      ],
+      "stars": 4693,
+      "stars_delta": 568,
+      "forks": 623,
+      "forks_delta": 116,
+      "html_url": "https://github.com/abhinavxd/libredesk",
+      "snapshot_at": "2026-12-14T14:30:52.961Z",
       "purpose": {
-        "zh": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-        "en": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+        "zh": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "en": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
       },
       "strengths": {
-        "zh": "security-audit A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated age…",
-        "en": "security-audit A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated age…"
+        "zh": "Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary. Visit libredesk.io for more info. Check out the live demo. Features Inbox and channels - Shared inbox: Handle e…",
+        "en": "Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary. Visit libredesk.io for more info. Check out the live demo. Features Inbox and channels - Shared inbox: Handle e…"
       },
       "innovations": {
-        "zh": "…The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from. The first part is for the people who use the skill. The second part is for the agent that installs and runs it,…",
-        "en": "…The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from. The first part is for the people who use the skill. The second part is for the agent that installs and runs it,…"
+        "zh": "…I. - Inbox organization: Use teams, tags, custom statuses, custom attributes, snoozing, and search. Help center and AI - Help center: Publish a searchable, multilingual knowledge base. - AI assistant: Answer live chat questions us…",
+        "en": "…I. - Inbox organization: Use teams, tags, custom statuses, custom attributes, snoozing, and search. Help center and AI - Help center: Publish a searchable, multilingual knowledge base. - AI assistant: Answer live chat questions us…"
       },
-      "purpose_zh": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "purpose_en": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "strengths_zh": "security-audit A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated age…",
-      "strengths_en": "security-audit A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated age…",
-      "innovations_zh": "…The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from. The first part is for the people who use the skill. The second part is for the agent that installs and runs it,…",
-      "innovations_en": "…The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from. The first part is for the people who use the skill. The second part is for the agent that installs and runs it,…",
+      "purpose_zh": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "purpose_en": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "strengths_zh": "Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary. Visit libredesk.io for more info. Check out the live demo. Features Inbox and channels - Shared inbox: Handle e…",
+      "strengths_en": "Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary. Visit libredesk.io for more info. Check out the live demo. Features Inbox and channels - Shared inbox: Handle e…",
+      "innovations_zh": "…I. - Inbox organization: Use teams, tags, custom statuses, custom attributes, snoozing, and search. Help center and AI - Help center: Publish a searchable, multilingual knowledge base. - AI assistant: Answer live chat questions us…",
+      "innovations_en": "…I. - Inbox organization: Use teams, tags, custom statuses, custom attributes, snoozing, and search. Help center and AI - Help center: Publish a searchable, multilingual knowledge base. - AI assistant: Answer live chat questions us…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 4,
+      "full_name": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "topics": [
+        "game-engine",
+        "gamedev",
+        "linux",
+        "minecraft",
+        "minecraft-java",
+        "reimplementation",
+        "rust",
+        "voxel",
+        "vulkan",
+        "wgpu"
+      ],
+      "stars": 12390,
+      "stars_delta": 131,
+      "forks": 2436,
+      "forks_delta": 0,
+      "html_url": "https://github.com/horizon-rust/horizon",
+      "snapshot_at": "2026-12-14T14:30:52.961Z",
+      "purpose": {
+        "zh": "Minecraft 26.3 rewritten in Rust.",
+        "en": "Minecraft 26.3 rewritten in Rust."
+      },
+      "strengths": {
+        "zh": "Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are n…",
+        "en": "Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are n…"
+      },
+      "innovations": {
+        "zh": "…9800X3D with an RTX 5080. More computers on the benchmarks page . What you get - Vanilla Minecraft: survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they a…",
+        "en": "…9800X3D with an RTX 5080. More computers on the benchmarks page . What you get - Vanilla Minecraft: survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they a…"
+      },
+      "purpose_zh": "Minecraft 26.3 rewritten in Rust.",
+      "purpose_en": "Minecraft 26.3 rewritten in Rust.",
+      "strengths_zh": "Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are n…",
+      "strengths_en": "Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are n…",
+      "innovations_zh": "…9800X3D with an RTX 5080. More computers on the benchmarks page . What you get - Vanilla Minecraft: survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they a…",
+      "innovations_en": "…9800X3D with an RTX 5080. More computers on the benchmarks page . What you get - Vanilla Minecraft: survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they a…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 5,
+      "full_name": "openai/skills",
+      "description": "Skills Catalog for Codex",
+      "language": "Python",
+      "topics": [],
+      "stars": 29691,
+      "stars_delta": 99,
+      "forks": 2154,
+      "forks_delta": 0,
+      "html_url": "https://github.com/openai/skills",
+      "snapshot_at": "2026-12-14T14:30:52.961Z",
+      "purpose": {
+        "zh": "Skills Catalog for Codex",
+        "en": "Skills Catalog for Codex"
+      },
+      "strengths": {
+        "zh": "[!IMPORTANT] This repository is deprecated. For current Codex skill and plugin examples, use the OpenAI Plugins repository. If you want to add your own skills to Codex, follow the Build plugins guide, which includes instructions f…",
+        "en": "[!IMPORTANT] This repository is deprecated. For current Codex skill and plugin examples, use the OpenAI Plugins repository. If you want to add your own skills to Codex, follow the Build plugins guide, which includes instructions f…"
+      },
+      "innovations": {
+        "zh": "…tasks. Write once, use everywhere. Codex uses skills to help package capabilities that teams and individuals can use to complete specific tasks in a repeatable way. This repository catalogs skills for use and distribution with Cod…",
+        "en": "…tasks. Write once, use everywhere. Codex uses skills to help package capabilities that teams and individuals can use to complete specific tasks in a repeatable way. This repository catalogs skills for use and distribution with Cod…"
+      },
+      "purpose_zh": "Skills Catalog for Codex",
+      "purpose_en": "Skills Catalog for Codex",
+      "strengths_zh": "[!IMPORTANT] This repository is deprecated. For current Codex skill and plugin examples, use the OpenAI Plugins repository. If you want to add your own skills to Codex, follow the Build plugins guide, which includes instructions f…",
+      "strengths_en": "[!IMPORTANT] This repository is deprecated. For current Codex skill and plugin examples, use the OpenAI Plugins repository. If you want to add your own skills to Codex, follow the Build plugins guide, which includes instructions f…",
+      "innovations_zh": "…tasks. Write once, use everywhere. Codex uses skills to help package capabilities that teams and individuals can use to complete specific tasks in a repeatable way. This repository catalogs skills for use and distribution with Cod…",
+      "innovations_en": "…tasks. Write once, use everywhere. Codex uses skills to help package capabilities that teams and individuals can use to complete specific tasks in a repeatable way. This repository catalogs skills for use and distribution with Cod…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 6,
+      "full_name": "Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "topics": [],
+      "stars": 79701,
+      "stars_delta": 500,
+      "forks": 12382,
+      "forks_delta": 0,
+      "html_url": "https://github.com/Alishahryar1/free-claude-code",
+      "snapshot_at": "2026-12-14T14:30:52.961Z",
+      "purpose": {
+        "zh": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "en": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
+      },
+      "strengths": {
+        "zh": "Quick Start · Providers · Integrations · API · Phone · Manage Independent open-source project. Not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic. Features - Route any supported harnes…",
+        "en": "Quick Start · Providers · Integrations · API · Phone · Manage Independent open-source project. Not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic. Features - Route any supported harnes…"
+      },
+      "innovations": {
+        "zh": "…avity CLI, or VS Code Chat. - Preserved native streaming, tool use, and interleaved thinking for maximum performance. - For Claude Code, route Fable, Opus, Sonnet, and Haiku to supported models. - Use any model through any of four…",
+        "en": "…avity CLI, or VS Code Chat. - Preserved native streaming, tool use, and interleaved thinking for maximum performance. - For Claude Code, route Fable, Opus, Sonnet, and Haiku to supported models. - Use any model through any of four…"
+      },
+      "purpose_zh": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "purpose_en": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "strengths_zh": "Quick Start · Providers · Integrations · API · Phone · Manage Independent open-source project. Not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic. Features - Route any supported harnes…",
+      "strengths_en": "Quick Start · Providers · Integrations · API · Phone · Manage Independent open-source project. Not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic. Features - Route any supported harnes…",
+      "innovations_zh": "…avity CLI, or VS Code Chat. - Preserved native streaming, tool use, and interleaved thinking for maximum performance. - For Claude Code, route Fable, Opus, Sonnet, and Haiku to supported models. - Use any model through any of four…",
+      "innovations_en": "…avity CLI, or VS Code Chat. - Preserved native streaming, tool use, and interleaved thinking for maximum performance. - For Claude Code, route Fable, Opus, Sonnet, and Haiku to supported models. - Use any model through any of four…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 7,
       "full_name": "twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "topics": [],
-      "stars": 11521,
-      "stars_delta": 1454,
-      "forks": 1467,
-      "forks_delta": 194,
+      "stars": 14365,
+      "stars_delta": 2844,
+      "forks": 1845,
+      "forks_delta": 378,
       "html_url": "https://github.com/twobirdsfly/Hentai-Park",
-      "snapshot_at": "2026-12-13T21:56:16.445Z",
+      "snapshot_at": "2026-12-14T14:30:52.961Z",
       "purpose": {
         "zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "en": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
@@ -177,53 +313,46 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 5,
-      "full_name": "koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
+      "rank": 8,
+      "full_name": "AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
       "topics": [
-        "agent",
-        "ai",
-        "dashboard",
-        "gemini-cli-extension",
-        "geopolitics",
-        "mcp",
-        "mcp-server",
-        "monitoring",
-        "news",
-        "opensource",
-        "osint",
-        "palantir",
-        "situation"
+        "gguf",
+        "llm",
+        "localai",
+        "mlx",
+        "skill",
+        "unsloth"
       ],
-      "stars": 94095,
-      "stars_delta": 465,
-      "forks": 14911,
-      "forks_delta": 12,
-      "html_url": "https://github.com/koala73/worldmonitor",
-      "snapshot_at": "2026-12-13T21:56:16.445Z",
+      "stars": 40581,
+      "stars_delta": 438,
+      "forks": 2856,
+      "forks_delta": 132,
+      "html_url": "https://github.com/AlexsJones/llmfit",
+      "snapshot_at": "2026-12-14T14:30:52.961Z",
       "purpose": {
-        "zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-        "en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+        "zh": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "en": "Hundreds of models & providers. One command to find what runs on your hardware."
       },
       "strengths": {
-        "zh": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
-        "en": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…"
+        "zh": "llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models a…",
+        "en": "llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models a…"
       },
       "innovations": {
-        "zh": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
-        "en": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…"
+        "zh": "…a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, shows which GPUs a tensor/pipeline-parallel layout would occupy, and estimates concurrent…",
+        "en": "…a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, shows which GPUs a tensor/pipeline-parallel layout would occupy, and estimates concurrent…"
       },
-      "purpose_zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "purpose_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "strengths_zh": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
-      "strengths_en": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
-      "innovations_zh": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
-      "innovations_en": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
+      "purpose_zh": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "purpose_en": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "strengths_zh": "llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models a…",
+      "strengths_en": "llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models a…",
+      "innovations_zh": "…a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, shows which GPUs a tensor/pipeline-parallel layout would occupy, and estimates concurrent…",
+      "innovations_en": "…a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, shows which GPUs a tensor/pipeline-parallel layout would occupy, and estimates concurrent…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 6,
+      "rank": 9,
       "full_name": "KeygraphHQ/shannon",
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
@@ -249,12 +378,12 @@
         "security-testing",
         "security-tools"
       ],
-      "stars": 53338,
-      "stars_delta": 78,
-      "forks": 6396,
-      "forks_delta": 0,
+      "stars": 53831,
+      "stars_delta": 493,
+      "forks": 6556,
+      "forks_delta": 160,
       "html_url": "https://github.com/KeygraphHQ/shannon",
-      "snapshot_at": "2026-12-13T21:56:16.445Z",
+      "snapshot_at": "2026-12-14T14:30:52.961Z",
       "purpose": {
         "zh": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
         "en": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
@@ -276,46 +405,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 7,
-      "full_name": "AlexsJones/llmfit",
-      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "language": "Rust",
-      "topics": [
-        "gguf",
-        "llm",
-        "localai",
-        "mlx",
-        "skill",
-        "unsloth"
-      ],
-      "stars": 40143,
-      "stars_delta": 193,
-      "forks": 2724,
-      "forks_delta": 0,
-      "html_url": "https://github.com/AlexsJones/llmfit",
-      "snapshot_at": "2026-12-13T21:56:16.445Z",
-      "purpose": {
-        "zh": "Hundreds of models & providers. One command to find what runs on your hardware.",
-        "en": "Hundreds of models & providers. One command to find what runs on your hardware."
-      },
-      "strengths": {
-        "zh": "llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models a…",
-        "en": "llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models a…"
-      },
-      "innovations": {
-        "zh": "…a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, shows which GPUs a tensor/pipeline-parallel layout would occupy, and estimates concurrent…",
-        "en": "…a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, shows which GPUs a tensor/pipeline-parallel layout would occupy, and estimates concurrent…"
-      },
-      "purpose_zh": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "purpose_en": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "strengths_zh": "llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models a…",
-      "strengths_en": "llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models a…",
-      "innovations_zh": "…a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, shows which GPUs a tensor/pipeline-parallel layout would occupy, and estimates concurrent…",
-      "innovations_en": "…a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, shows which GPUs a tensor/pipeline-parallel layout would occupy, and estimates concurrent…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 8,
+      "rank": 10,
       "full_name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
@@ -334,12 +424,12 @@
         "nous-research",
         "openai"
       ],
-      "stars": 271606,
-      "stars_delta": 405,
-      "forks": 62382,
-      "forks_delta": 176,
+      "stars": 272052,
+      "stars_delta": 446,
+      "forks": 62554,
+      "forks_delta": 172,
       "html_url": "https://github.com/NousResearch/hermes-agent",
-      "snapshot_at": "2026-12-13T21:56:16.445Z",
+      "snapshot_at": "2026-12-14T14:30:52.961Z",
       "purpose": {
         "zh": "The agent that grows with you",
         "en": "The agent that grows with you"
@@ -361,175 +451,122 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 9,
-      "full_name": "shiyu-coder/Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "language": "Python",
-      "topics": [],
-      "stars": 49038,
-      "stars_delta": 65,
-      "forks": 8161,
-      "forks_delta": 0,
-      "html_url": "https://github.com/shiyu-coder/Kronos",
-      "snapshot_at": "2026-12-13T21:56:16.445Z",
-      "purpose": {
-        "zh": "Kronos: A Foundation Model for the Language of Financial Markets",
-        "en": "Kronos: A Foundation Model for the Language of Financial Markets"
-      },
-      "strengths": {
-        "zh": "Kronos: A Foundation Model for the Language of Financial Markets Deutsch Español Français 日本語 한국어 Português Русский 中文 Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from ove…",
-        "en": "Kronos: A Foundation Model for the Language of Financial Markets Deutsch Español Français 日本語 한국어 Português Русский 中文 Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from ove…"
-      },
-      "innovations": {
-        "zh": "…t Kronos to your own tasks. 🚩 [2025.08.02] Our paper is now available on arXiv! 📜 Introduction Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequenc…",
-        "en": "…t Kronos to your own tasks. 🚩 [2025.08.02] Our paper is now available on arXiv! 📜 Introduction Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequenc…"
-      },
-      "purpose_zh": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "purpose_en": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "strengths_zh": "Kronos: A Foundation Model for the Language of Financial Markets Deutsch Español Français 日本語 한국어 Português Русский 中文 Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from ove…",
-      "strengths_en": "Kronos: A Foundation Model for the Language of Financial Markets Deutsch Español Français 日本語 한국어 Português Русский 中文 Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from ove…",
-      "innovations_zh": "…t Kronos to your own tasks. 🚩 [2025.08.02] Our paper is now available on arXiv! 📜 Introduction Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequenc…",
-      "innovations_en": "…t Kronos to your own tasks. 🚩 [2025.08.02] Our paper is now available on arXiv! 📜 Introduction Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequenc…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 10,
-      "full_name": "MervinPraison/PraisonAI",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "language": "Python",
-      "topics": [
-        "agents",
-        "ai",
-        "ai-agent-framework",
-        "ai-agent-sdk",
-        "ai-agents",
-        "ai-agents-sdk",
-        "aiagents",
-        "air-gapped",
-        "framework",
-        "llm",
-        "multi-agent",
-        "multi-agent-system",
-        "multi-agents",
-        "on-premise",
-        "openclaw",
-        "private-ai",
-        "python",
-        "regulated-industries",
-        "self-hosted"
-      ],
-      "stars": 10259,
-      "stars_delta": 27,
-      "forks": 1863,
-      "forks_delta": 0,
-      "html_url": "https://github.com/MervinPraison/PraisonAI",
-      "snapshot_at": "2026-12-13T21:56:16.445Z",
-      "purpose": {
-        "zh": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-        "en": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
-      },
-      "strengths": {
-        "zh": "PraisonAI AI agents that run on your own computers, even fully offline. 2M+ downloads · 9.3K stars · 600+ releases in the last year · 80+ contributors · MIT Private AI (early access) Private AI that earns trust one task at a time.…",
-        "en": "PraisonAI AI agents that run on your own computers, even fully offline. 2M+ downloads · 9.3K stars · 600+ releases in the last year · 80+ contributors · MIT Private AI (early access) Private AI that earns trust one task at a time.…"
-      },
-      "innovations": {
-        "zh": "…and hospitals. How the handover works · What's new Agents Python agent framework: teams, workflows, memory, tools. pip install praisonaiagents Your first agent Bot Your agent on Telegram, Discord, Slack and WhatsApp, 24/7. pip in…",
-        "en": "…and hospitals. How the handover works · What's new Agents Python agent framework: teams, workflows, memory, tools. pip install praisonaiagents Your first agent Bot Your agent on Telegram, Discord, Slack and WhatsApp, 24/7. pip in…"
-      },
-      "purpose_zh": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "purpose_en": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "strengths_zh": "PraisonAI AI agents that run on your own computers, even fully offline. 2M+ downloads · 9.3K stars · 600+ releases in the last year · 80+ contributors · MIT Private AI (early access) Private AI that earns trust one task at a time.…",
-      "strengths_en": "PraisonAI AI agents that run on your own computers, even fully offline. 2M+ downloads · 9.3K stars · 600+ releases in the last year · 80+ contributors · MIT Private AI (early access) Private AI that earns trust one task at a time.…",
-      "innovations_zh": "…and hospitals. How the handover works · What's new Agents Python agent framework: teams, workflows, memory, tools. pip install praisonaiagents Your first agent Bot Your agent on Telegram, Discord, Slack and WhatsApp, 24/7. pip in…",
-      "innovations_en": "…and hospitals. How the handover works · What's new Agents Python agent framework: teams, workflows, memory, tools. pip install praisonaiagents Your first agent Bot Your agent on Telegram, Discord, Slack and WhatsApp, 24/7. pip in…",
-      "insights_source": "readme-excerpt"
-    },
-    {
       "rank": 11,
-      "full_name": "antoniaci/blackbird",
-      "description": "An OSINT tool to search for accounts by username and email in social networks.",
-      "language": "Python",
+      "full_name": "qbittorrent/qBittorrent",
+      "description": "qBittorrent BitTorrent client",
+      "language": "C++",
       "topics": [
-        "cybersecurity",
-        "osint",
-        "pentesting",
-        "python"
+        "bittorrent",
+        "bittorrent-client",
+        "c-plus-plus",
+        "crossplatform",
+        "torrent",
+        "torrent-client"
       ],
-      "stars": 10799,
-      "stars_delta": 61,
-      "forks": 1644,
+      "stars": 42503,
+      "stars_delta": 40,
+      "forks": 5105,
       "forks_delta": 0,
-      "html_url": "https://github.com/antoniaci/blackbird",
-      "snapshot_at": "2026-12-13T21:56:16.445Z",
+      "html_url": "https://github.com/qbittorrent/qBittorrent",
+      "snapshot_at": "2026-12-14T14:30:52.961Z",
       "purpose": {
-        "zh": "An OSINT tool to search for accounts by username and email in social networks.",
-        "en": "An OSINT tool to search for accounts by username and email in social networks."
+        "zh": "qBittorrent BitTorrent client",
+        "en": "qBittorrent BitTorrent client"
       },
       "strengths": {
-        "zh": "Blackbird Blackbird is a powerful OSINT tool that combines fast username and email searches across more than 600 platforms with free AI-powered profiling. By leveraging community-driven projects like WhatsMyName, it ensures low fa…",
-        "en": "Blackbird Blackbird is a powerful OSINT tool that combines fast username and email searches across more than 600 platforms with free AI-powered profiling. By leveraging community-driven projects like WhatsMyName, it ensures low fa…"
+        "zh": "qBittorrent - A BitTorrent client in Qt qBittorrent is a [BitTorrent] client programmed in C++ / Qt that uses [libtorrent] (sometimes called libtorrent-rasterbar) by Arvid Norberg. It aims to be a good alternative to all other Bit…",
+        "en": "qBittorrent - A BitTorrent client in Qt qBittorrent is a [BitTorrent] client programmed in C++ / Qt that uses [libtorrent] (sometimes called libtorrent-rasterbar) by Arvid Norberg. It aims to be a good alternative to all other Bit…"
       },
       "innovations": {
-        "zh": "…he repository Install requirements OTinstaller (Linux) You can also install Blackbird with OTinstaller, a third-party installer. Report install problems on its issue tracker. With OTinstaller, use otinstaller run blackbird -- in p…",
-        "en": "…he repository Install requirements OTinstaller (Linux) You can also install Blackbird with OTinstaller, a third-party installer. Report install problems on its issue tracker. With OTinstaller, use otinstaller run blackbird -- in p…"
+        "zh": "…r resolving the countries of peers. The database is licensed under the [Creative Commons Attribution 4.0 International License]. [BitTorrent]: https://en.wikipedia.org/wiki/BitTorrent [Creative Commons Attribution 4.0 Internationa…",
+        "en": "…r resolving the countries of peers. The database is licensed under the [Creative Commons Attribution 4.0 International License]. [BitTorrent]: https://en.wikipedia.org/wiki/BitTorrent [Creative Commons Attribution 4.0 Internationa…"
       },
-      "purpose_zh": "An OSINT tool to search for accounts by username and email in social networks.",
-      "purpose_en": "An OSINT tool to search for accounts by username and email in social networks.",
-      "strengths_zh": "Blackbird Blackbird is a powerful OSINT tool that combines fast username and email searches across more than 600 platforms with free AI-powered profiling. By leveraging community-driven projects like WhatsMyName, it ensures low fa…",
-      "strengths_en": "Blackbird Blackbird is a powerful OSINT tool that combines fast username and email searches across more than 600 platforms with free AI-powered profiling. By leveraging community-driven projects like WhatsMyName, it ensures low fa…",
-      "innovations_zh": "…he repository Install requirements OTinstaller (Linux) You can also install Blackbird with OTinstaller, a third-party installer. Report install problems on its issue tracker. With OTinstaller, use otinstaller run blackbird -- in p…",
-      "innovations_en": "…he repository Install requirements OTinstaller (Linux) You can also install Blackbird with OTinstaller, a third-party installer. Report install problems on its issue tracker. With OTinstaller, use otinstaller run blackbird -- in p…",
+      "purpose_zh": "qBittorrent BitTorrent client",
+      "purpose_en": "qBittorrent BitTorrent client",
+      "strengths_zh": "qBittorrent - A BitTorrent client in Qt qBittorrent is a [BitTorrent] client programmed in C++ / Qt that uses [libtorrent] (sometimes called libtorrent-rasterbar) by Arvid Norberg. It aims to be a good alternative to all other Bit…",
+      "strengths_en": "qBittorrent - A BitTorrent client in Qt qBittorrent is a [BitTorrent] client programmed in C++ / Qt that uses [libtorrent] (sometimes called libtorrent-rasterbar) by Arvid Norberg. It aims to be a good alternative to all other Bit…",
+      "innovations_zh": "…r resolving the countries of peers. The database is licensed under the [Creative Commons Attribution 4.0 International License]. [BitTorrent]: https://en.wikipedia.org/wiki/BitTorrent [Creative Commons Attribution 4.0 Internationa…",
+      "innovations_en": "…r resolving the countries of peers. The database is licensed under the [Creative Commons Attribution 4.0 International License]. [BitTorrent]: https://en.wikipedia.org/wiki/BitTorrent [Creative Commons Attribution 4.0 Internationa…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 12,
-      "full_name": "abhinavxd/libredesk",
-      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "language": "Go",
+      "full_name": "openai/openai-cookbook",
+      "description": "Examples and guides for using the OpenAI API",
+      "language": "Jupyter Notebook",
       "topics": [
-        "ai-agent",
-        "chat-widget",
-        "customer-service",
-        "customer-success",
-        "customer-support",
-        "customer-support-automation",
-        "golang",
-        "helpcenter",
-        "helpdesk",
-        "intercom",
-        "knowledge-base",
-        "livechat",
-        "omnichannel",
-        "self-hosted",
-        "support",
-        "ticketing-system",
-        "vue",
-        "zendesk"
+        "chatgpt",
+        "gpt-4",
+        "openai",
+        "openai-api"
       ],
-      "stars": 4125,
-      "stars_delta": 247,
-      "forks": 507,
+      "stars": 77968,
+      "stars_delta": 70,
+      "forks": 13175,
       "forks_delta": 0,
-      "html_url": "https://github.com/abhinavxd/libredesk",
-      "snapshot_at": "2026-12-13T21:56:16.445Z",
+      "html_url": "https://github.com/openai/openai-cookbook",
+      "snapshot_at": "2026-12-14T14:30:52.961Z",
       "purpose": {
-        "zh": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-        "en": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
+        "zh": "Examples and guides for using the OpenAI API",
+        "en": "Examples and guides for using the OpenAI API"
       },
       "strengths": {
-        "zh": "Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary. Visit libredesk.io for more info. Check out the live demo. Features Inbox and channels - Shared inbox: Handle e…",
-        "en": "Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary. Visit libredesk.io for more info. Check out the live demo. Features Inbox and channels - Shared inbox: Handle e…"
+        "zh": "✨ Navigate at cookbook.openai.com Example code and guides for accomplishing common tasks with the OpenAI API. To run these examples, you'll need an OpenAI account and associated API key (create a free account here). Set an environ…",
+        "en": "✨ Navigate at cookbook.openai.com Example code and guides for accomplishing common tasks with the OpenAI API. To run these examples, you'll need an OpenAI account and associated API key (create a free account here). Set an environ…"
       },
       "innovations": {
-        "zh": "…I. - Inbox organization: Use teams, tags, custom statuses, custom attributes, snoozing, and search. Help center and AI - Help center: Publish a searchable, multilingual knowledge base. - AI assistant: Answer live chat questions us…",
-        "en": "…I. - Inbox organization: Use teams, tags, custom statuses, custom attributes, snoozing, and search. Help center and AI - Help center: Publish a searchable, multilingual knowledge base. - AI assistant: Answer live chat questions us…"
+        "zh": "…ng OPENAIAPIKEY= , which will be picked up by the notebooks. Most code examples are written in Python, though the concepts can be applied in any language. For other useful tools, guides and courses, check out these related resourc…",
+        "en": "…ng OPENAIAPIKEY= , which will be picked up by the notebooks. Most code examples are written in Python, though the concepts can be applied in any language. For other useful tools, guides and courses, check out these related resourc…"
       },
-      "purpose_zh": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "purpose_en": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "strengths_zh": "Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary. Visit libredesk.io for more info. Check out the live demo. Features Inbox and channels - Shared inbox: Handle e…",
-      "strengths_en": "Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary. Visit libredesk.io for more info. Check out the live demo. Features Inbox and channels - Shared inbox: Handle e…",
-      "innovations_zh": "…I. - Inbox organization: Use teams, tags, custom statuses, custom attributes, snoozing, and search. Help center and AI - Help center: Publish a searchable, multilingual knowledge base. - AI assistant: Answer live chat questions us…",
-      "innovations_en": "…I. - Inbox organization: Use teams, tags, custom statuses, custom attributes, snoozing, and search. Help center and AI - Help center: Publish a searchable, multilingual knowledge base. - AI assistant: Answer live chat questions us…",
+      "purpose_zh": "Examples and guides for using the OpenAI API",
+      "purpose_en": "Examples and guides for using the OpenAI API",
+      "strengths_zh": "✨ Navigate at cookbook.openai.com Example code and guides for accomplishing common tasks with the OpenAI API. To run these examples, you'll need an OpenAI account and associated API key (create a free account here). Set an environ…",
+      "strengths_en": "✨ Navigate at cookbook.openai.com Example code and guides for accomplishing common tasks with the OpenAI API. To run these examples, you'll need an OpenAI account and associated API key (create a free account here). Set an environ…",
+      "innovations_zh": "…ng OPENAIAPIKEY= , which will be picked up by the notebooks. Most code examples are written in Python, though the concepts can be applied in any language. For other useful tools, guides and courses, check out these related resourc…",
+      "innovations_en": "…ng OPENAIAPIKEY= , which will be picked up by the notebooks. Most code examples are written in Python, though the concepts can be applied in any language. For other useful tools, guides and courses, check out these related resourc…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 13,
+      "full_name": "Genymobile/scrcpy",
+      "description": "Display and control your Android device",
+      "language": "C",
+      "topics": [
+        "android",
+        "c",
+        "camera",
+        "ffmpeg",
+        "libav",
+        "mirroring",
+        "recording",
+        "screen",
+        "sdl3",
+        "virtualdisplay"
+      ],
+      "stars": 157536,
+      "stars_delta": 165,
+      "forks": 14442,
+      "forks_delta": 0,
+      "html_url": "https://github.com/Genymobile/scrcpy",
+      "snapshot_at": "2026-12-14T14:30:52.961Z",
+      "purpose": {
+        "zh": "Display and control your Android device",
+        "en": "Display and control your Android device"
+      },
+      "strengths": {
+        "zh": "[!WARNING] This GitHub repo ( ) is the only official source for the project. Do not download releases from random websites, even if their name contains scrcpy. scrcpy (v5.1) pronounced \"screen copy\" This application mirrors Androi…",
+        "en": "[!WARNING] This GitHub repo ( ) is the only official source for the project. Do not download releases from random websites, even if their name contains scrcpy. scrcpy (v5.1) pronounced \"screen copy\" This application mirrors Androi…"
+      },
+      "innovations": {
+        "zh": "…the device. It works on Linux, Windows, and macOS. &nbsp; &nbsp; &nbsp; It focuses on: - lightness: native, displays only the device screen - performance: 30~120fps, depending on the device - quality: 1920×1080 or above - low lat…",
+        "en": "…the device. It works on Linux, Windows, and macOS. &nbsp; &nbsp; &nbsp; It focuses on: - lightness: native, displays only the device screen - performance: 30~120fps, depending on the device - quality: 1920×1080 or above - low lat…"
+      },
+      "purpose_zh": "Display and control your Android device",
+      "purpose_en": "Display and control your Android device",
+      "strengths_zh": "[!WARNING] This GitHub repo ( ) is the only official source for the project. Do not download releases from random websites, even if their name contains scrcpy. scrcpy (v5.1) pronounced \"screen copy\" This application mirrors Androi…",
+      "strengths_en": "[!WARNING] This GitHub repo ( ) is the only official source for the project. Do not download releases from random websites, even if their name contains scrcpy. scrcpy (v5.1) pronounced \"screen copy\" This application mirrors Androi…",
+      "innovations_zh": "…the device. It works on Linux, Windows, and macOS. &nbsp; &nbsp; &nbsp; It focuses on: - lightness: native, displays only the device screen - performance: 30~120fps, depending on the device - quality: 1920×1080 or above - low lat…",
+      "innovations_en": "…the device. It works on Linux, Windows, and macOS. &nbsp; &nbsp; &nbsp; It focuses on: - lightness: native, displays only the device screen - performance: 30~120fps, depending on the device - quality: 1920×1080 or above - low lat…",
       "insights_source": "readme-excerpt"
     }
   ]

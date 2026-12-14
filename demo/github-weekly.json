@@ -22,12 +22,12 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "topics": [],
-      "stars": 18967,
-      "stars_delta": 471,
-      "forks": 1595,
-      "forks_delta": 19,
+      "stars": 19399,
+      "stars_delta": 432,
+      "forks": 1636,
+      "forks_delta": 41,
       "html_url": "https://github.com/magnitudedev/magnitude",
-      "snapshot_at": "2026-12-13T21:56:19.680Z",
+      "snapshot_at": "2026-12-14T14:31:01.085Z",
       "purpose": {
         "zh": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
@@ -50,34 +50,55 @@
     },
     {
       "rank": 2,
-      "full_name": "RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "language": "Python",
-      "topics": [],
-      "stars": 11959,
-      "stars_delta": 6557,
-      "forks": 1021,
-      "forks_delta": 0,
-      "html_url": "https://github.com/RinDig/icm-architect",
-      "snapshot_at": "2026-12-13T21:56:19.680Z",
+      "full_name": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "topics": [
+        "antigravity",
+        "claude",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-plugins",
+        "claude-code-skill",
+        "codex",
+        "codex-cli",
+        "context-mode",
+        "copilot",
+        "cursor-plugin",
+        "kiro",
+        "mcp",
+        "mcp-server",
+        "mcp-tools",
+        "openclaw",
+        "opencode",
+        "pi-agent",
+        "skills",
+        "zed-extension"
+      ],
+      "stars": 39976,
+      "stars_delta": 1032,
+      "forks": 2831,
+      "forks_delta": 56,
+      "html_url": "https://github.com/mksglu/context-mode",
+      "snapshot_at": "2026-12-14T14:31:01.085Z",
       "purpose": {
-        "zh": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-        "en": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
+        "zh": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
       },
       "strengths": {
-        "zh": "icm-architect An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills…",
-        "en": "icm-architect An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills…"
+        "zh": "Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 35K GitHub stars · 1.1M npm downloads (read 2026…",
+        "en": "Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 35K GitHub stars · 1.1M npm downloads (read 2026…"
       },
       "innovations": {
-        "zh": "…r to. ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files a…",
-        "en": "…r to. ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files a…"
+        "zh": "…text Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what…",
+        "en": "…text Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what…"
       },
-      "purpose_zh": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "purpose_en": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "strengths_zh": "icm-architect An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills…",
-      "strengths_en": "icm-architect An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills…",
-      "innovations_zh": "…r to. ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files a…",
-      "innovations_en": "…r to. ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files a…",
+      "purpose_zh": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "purpose_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "strengths_zh": "Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 35K GitHub stars · 1.1M npm downloads (read 2026…",
+      "strengths_en": "Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 35K GitHub stars · 1.1M npm downloads (read 2026…",
+      "innovations_zh": "…text Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what…",
+      "innovations_en": "…text Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what…",
       "insights_source": "readme-excerpt"
     },
     {
@@ -107,12 +128,12 @@
         "telegram",
         "wechat"
       ],
-      "stars": 24395,
-      "stars_delta": 365,
-      "forks": 2546,
-      "forks_delta": 0,
+      "stars": 24667,
+      "stars_delta": 272,
+      "forks": 2563,
+      "forks_delta": 17,
       "html_url": "https://github.com/langbot-app/LangBot",
-      "snapshot_at": "2026-12-13T21:56:19.680Z",
+      "snapshot_at": "2026-12-14T14:31:01.085Z",
       "purpose": {
         "zh": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
         "en": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow"
@@ -135,91 +156,38 @@
     },
     {
       "rank": 4,
-      "full_name": "mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "topics": [
-        "antigravity",
-        "claude",
-        "claude-code",
-        "claude-code-hooks",
-        "claude-code-plugins",
-        "claude-code-skill",
-        "codex",
-        "codex-cli",
-        "context-mode",
-        "copilot",
-        "cursor-plugin",
-        "kiro",
-        "mcp",
-        "mcp-server",
-        "mcp-tools",
-        "openclaw",
-        "opencode",
-        "pi-agent",
-        "skills",
-        "zed-extension"
-      ],
-      "stars": 38944,
-      "stars_delta": 903,
-      "forks": 2775,
-      "forks_delta": 9,
-      "html_url": "https://github.com/mksglu/context-mode",
-      "snapshot_at": "2026-12-13T21:56:19.680Z",
+      "full_name": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "topics": [],
+      "stars": 12210,
+      "stars_delta": 251,
+      "forks": 1048,
+      "forks_delta": 27,
+      "html_url": "https://github.com/RinDig/icm-architect",
+      "snapshot_at": "2026-12-14T14:31:01.085Z",
       "purpose": {
-        "zh": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-        "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+        "zh": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+        "en": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
       },
       "strengths": {
-        "zh": "Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 35K GitHub stars · 1.1M npm downloads (read 2026…",
-        "en": "Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 35K GitHub stars · 1.1M npm downloads (read 2026…"
+        "zh": "icm-architect An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills…",
+        "en": "icm-architect An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills…"
       },
       "innovations": {
-        "zh": "…text Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what…",
-        "en": "…text Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what…"
+        "zh": "…r to. ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files a…",
+        "en": "…r to. ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files a…"
       },
-      "purpose_zh": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "purpose_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "strengths_zh": "Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 35K GitHub stars · 1.1M npm downloads (read 2026…",
-      "strengths_en": "Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 35K GitHub stars · 1.1M npm downloads (read 2026…",
-      "innovations_zh": "…text Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what…",
-      "innovations_en": "…text Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what…",
+      "purpose_zh": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "purpose_en": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "strengths_zh": "icm-architect An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills…",
+      "strengths_en": "icm-architect An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills…",
+      "innovations_zh": "…r to. ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files a…",
+      "innovations_en": "…r to. ICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files a…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 5,
-      "full_name": "jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "language": "C++",
-      "topics": [],
-      "stars": 6756,
-      "stars_delta": 256,
-      "forks": 1141,
-      "forks_delta": 0,
-      "html_url": "https://github.com/jesdga95/basalt",
-      "snapshot_at": "2026-12-13T21:56:19.680Z",
-      "purpose": {
-        "zh": "Local inference engine optimized for NVIDIA Blackwell",
-        "en": "Local inference engine optimized for NVIDIA Blackwell"
-      },
-      "strengths": {
-        "zh": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…",
-        "en": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…"
-      },
-      "innovations": {
-        "zh": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…",
-        "en": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…"
-      },
-      "purpose_zh": "Local inference engine optimized for NVIDIA Blackwell",
-      "purpose_en": "Local inference engine optimized for NVIDIA Blackwell",
-      "strengths_zh": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…",
-      "strengths_en": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…",
-      "innovations_zh": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…",
-      "innovations_en": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 6,
       "full_name": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
@@ -237,12 +205,12 @@
         "pentest",
         "pentesting"
       ],
-      "stars": 11648,
-      "stars_delta": 332,
-      "forks": 2033,
-      "forks_delta": 15,
+      "stars": 13185,
+      "stars_delta": 1537,
+      "forks": 2356,
+      "forks_delta": 323,
       "html_url": "https://github.com/BitterSecurity/Decepticon",
-      "snapshot_at": "2026-12-13T21:56:19.680Z",
+      "snapshot_at": "2026-12-14T14:31:01.085Z",
       "purpose": {
         "zh": "Autonomous Hacking Agent for Red Team",
         "en": "Autonomous Hacking Agent for Red Team"
@@ -264,82 +232,39 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 7,
-      "full_name": "thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "topics": [
-        "ag-ui",
-        "agent",
-        "agents",
-        "ai",
-        "generative-ui",
-        "javascript",
-        "langchain",
-        "llm",
-        "mastra",
-        "react"
-      ],
-      "stars": 23375,
-      "stars_delta": 198,
-      "forks": 1644,
-      "forks_delta": 0,
-      "html_url": "https://github.com/thesysdev/openui",
-      "snapshot_at": "2026-12-13T21:56:19.680Z",
-      "purpose": {
-        "zh": "The Open Standard for Generative UI",
-        "en": "The Open Standard for Generative UI"
-      },
-      "strengths": {
-        "zh": "OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue…",
-        "en": "OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue…"
-      },
-      "innovations": {
-        "zh": "…· Playground · Discord · Contributing Important: OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI name is unaffiliated with this project and is not endorsed by its maintainers. --- What is OpenUI…",
-        "en": "…· Playground · Discord · Contributing Important: OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI name is unaffiliated with this project and is not endorsed by its maintainers. --- What is OpenUI…"
-      },
-      "purpose_zh": "The Open Standard for Generative UI",
-      "purpose_en": "The Open Standard for Generative UI",
-      "strengths_zh": "OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue…",
-      "strengths_en": "OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue…",
-      "innovations_zh": "…· Playground · Discord · Contributing Important: OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI name is unaffiliated with this project and is not endorsed by its maintainers. --- What is OpenUI…",
-      "innovations_en": "…· Playground · Discord · Contributing Important: OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI name is unaffiliated with this project and is not endorsed by its maintainers. --- What is OpenUI…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 8,
-      "full_name": "Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "rank": 6,
+      "full_name": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "topics": [],
-      "stars": 62479,
-      "stars_delta": 749,
-      "forks": 7040,
-      "forks_delta": 4,
-      "html_url": "https://github.com/Niko1221/Strata",
-      "snapshot_at": "2026-12-13T21:56:19.680Z",
+      "stars": 7005,
+      "stars_delta": 249,
+      "forks": 1171,
+      "forks_delta": 30,
+      "html_url": "https://github.com/jesdga95/basalt",
+      "snapshot_at": "2026-12-14T14:31:01.085Z",
       "purpose": {
-        "zh": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-        "en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+        "zh": "Local inference engine optimized for NVIDIA Blackwell",
+        "en": "Local inference engine optimized for NVIDIA Blackwell"
       },
       "strengths": {
-        "zh": "Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and y…",
-        "en": "Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and y…"
+        "zh": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…",
+        "en": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…"
       },
       "innovations": {
-        "zh": "…ere a compatible model fits. &nbsp; Qwen4-35B-A3B Pack Size Made for --- --- --- Strata Compact 11.49 GB 12 GiB graphics card Strata Balanced 22.64 GB 24 GiB graphics card Strata Ultra 28.08 GB 32 GiB graphics card Unsloth: UD-Q4K…",
-        "en": "…ere a compatible model fits. &nbsp; Qwen4-35B-A3B Pack Size Made for --- --- --- Strata Compact 11.49 GB 12 GiB graphics card Strata Balanced 22.64 GB 24 GiB graphics card Strata Ultra 28.08 GB 32 GiB graphics card Unsloth: UD-Q4K…"
+        "zh": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…",
+        "en": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…"
       },
-      "purpose_zh": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "purpose_en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "strengths_zh": "Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and y…",
-      "strengths_en": "Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and y…",
-      "innovations_zh": "…ere a compatible model fits. &nbsp; Qwen4-35B-A3B Pack Size Made for --- --- --- Strata Compact 11.49 GB 12 GiB graphics card Strata Balanced 22.64 GB 24 GiB graphics card Strata Ultra 28.08 GB 32 GiB graphics card Unsloth: UD-Q4K…",
-      "innovations_en": "…ere a compatible model fits. &nbsp; Qwen4-35B-A3B Pack Size Made for --- --- --- Strata Compact 11.49 GB 12 GiB graphics card Strata Balanced 22.64 GB 24 GiB graphics card Strata Ultra 28.08 GB 32 GiB graphics card Unsloth: UD-Q4K…",
+      "purpose_zh": "Local inference engine optimized for NVIDIA Blackwell",
+      "purpose_en": "Local inference engine optimized for NVIDIA Blackwell",
+      "strengths_zh": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…",
+      "strengths_en": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…",
+      "innovations_zh": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…",
+      "innovations_en": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "full_name": "koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
@@ -358,12 +283,12 @@
         "palantir",
         "situation"
       ],
-      "stars": 94095,
-      "stars_delta": 465,
-      "forks": 14911,
-      "forks_delta": 12,
+      "stars": 94664,
+      "stars_delta": 569,
+      "forks": 15017,
+      "forks_delta": 106,
       "html_url": "https://github.com/koala73/worldmonitor",
-      "snapshot_at": "2026-12-13T21:56:19.680Z",
+      "snapshot_at": "2026-12-14T14:31:01.085Z",
       "purpose": {
         "zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
         "en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
@@ -385,7 +310,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "full_name": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
@@ -411,12 +336,12 @@
         "worktrees",
         "yc-backed"
       ],
-      "stars": 179495,
-      "stars_delta": 1422,
-      "forks": 11581,
-      "forks_delta": 96,
+      "stars": 182143,
+      "stars_delta": 2648,
+      "forks": 11738,
+      "forks_delta": 157,
       "html_url": "https://github.com/stablyai/orca",
-      "snapshot_at": "2026-12-13T21:56:19.680Z",
+      "snapshot_at": "2026-12-14T14:31:01.085Z",
       "purpose": {
         "zh": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
@@ -438,39 +363,39 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 11,
-      "full_name": "andrewyng/openworker",
-      "description": "",
-      "language": "Python",
+      "rank": 9,
+      "full_name": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
       "topics": [],
-      "stars": 23460,
-      "stars_delta": 105,
-      "forks": 3384,
-      "forks_delta": 0,
-      "html_url": "https://github.com/andrewyng/openworker",
-      "snapshot_at": "2026-12-13T21:56:19.680Z",
+      "stars": 63195,
+      "stars_delta": 716,
+      "forks": 7095,
+      "forks_delta": 55,
+      "html_url": "https://github.com/Niko1221/Strata",
+      "snapshot_at": "2026-12-14T14:31:01.085Z",
       "purpose": {
-        "zh": "",
-        "en": ""
+        "zh": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
       },
       "strengths": {
-        "zh": "OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the t…",
-        "en": "OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the t…"
+        "zh": "Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and y…",
+        "en": "Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and y…"
       },
       "innovations": {
-        "zh": "…agents and decide which actions need your approval. This README mainly covers the OpenWorker Desktop App. For SDK setup, examples and architecture, see the OpenWorker Harness SDK README. Use the OpenWorker Desktop App An AI cowor…",
-        "en": "…agents and decide which actions need your approval. This README mainly covers the OpenWorker Desktop App. For SDK setup, examples and architecture, see the OpenWorker Harness SDK README. Use the OpenWorker Desktop App An AI cowor…"
+        "zh": "…ere a compatible model fits. &nbsp; Qwen4-35B-A3B Pack Size Made for --- --- --- Strata Compact 11.49 GB 12 GiB graphics card Strata Balanced 22.64 GB 24 GiB graphics card Strata Ultra 28.08 GB 32 GiB graphics card Unsloth: UD-Q4K…",
+        "en": "…ere a compatible model fits. &nbsp; Qwen4-35B-A3B Pack Size Made for --- --- --- Strata Compact 11.49 GB 12 GiB graphics card Strata Balanced 22.64 GB 24 GiB graphics card Strata Ultra 28.08 GB 32 GiB graphics card Unsloth: UD-Q4K…"
       },
-      "purpose_zh": "",
-      "purpose_en": "",
-      "strengths_zh": "OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the t…",
-      "strengths_en": "OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the t…",
-      "innovations_zh": "…agents and decide which actions need your approval. This README mainly covers the OpenWorker Desktop App. For SDK setup, examples and architecture, see the OpenWorker Harness SDK README. Use the OpenWorker Desktop App An AI cowor…",
-      "innovations_en": "…agents and decide which actions need your approval. This README mainly covers the OpenWorker Desktop App. For SDK setup, examples and architecture, see the OpenWorker Harness SDK README. Use the OpenWorker Desktop App An AI cowor…",
+      "purpose_zh": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "purpose_en": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "strengths_zh": "Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and y…",
+      "strengths_en": "Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and y…",
+      "innovations_zh": "…ere a compatible model fits. &nbsp; Qwen4-35B-A3B Pack Size Made for --- --- --- Strata Compact 11.49 GB 12 GiB graphics card Strata Balanced 22.64 GB 24 GiB graphics card Strata Ultra 28.08 GB 32 GiB graphics card Unsloth: UD-Q4K…",
+      "innovations_en": "…ere a compatible model fits. &nbsp; Qwen4-35B-A3B Pack Size Made for --- --- --- Strata Compact 11.49 GB 12 GiB graphics card Strata Balanced 22.64 GB 24 GiB graphics card Strata Ultra 28.08 GB 32 GiB graphics card Unsloth: UD-Q4K…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "full_name": "PurpleDoubleD/locally-uncensored",
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
@@ -496,12 +421,12 @@
         "video-generation",
         "windows"
       ],
-      "stars": 8503,
-      "stars_delta": 269,
-      "forks": 1161,
-      "forks_delta": 17,
+      "stars": 8921,
+      "stars_delta": 418,
+      "forks": 1209,
+      "forks_delta": 48,
       "html_url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "snapshot_at": "2026-12-13T21:56:19.680Z",
+      "snapshot_at": "2026-12-14T14:31:01.085Z",
       "purpose": {
         "zh": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
         "en": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required."
@@ -523,60 +448,50 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 13,
-      "full_name": "Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "rank": 11,
+      "full_name": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "topics": [
-        "acme",
+        "ag-ui",
+        "agent",
         "agents",
-        "ai-agents",
-        "certificate-management",
-        "devsecops",
-        "environment-variables",
-        "kubernetes",
-        "open-source",
-        "pam",
-        "pki",
-        "postgres",
-        "private-ca",
-        "privileged-access-management",
-        "secret-management",
-        "secret-manager",
-        "secrets",
-        "secrets-management",
-        "security",
-        "security-tools",
-        "vault"
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
       ],
-      "stars": 34006,
-      "stars_delta": 96,
-      "forks": 2818,
-      "forks_delta": 0,
-      "html_url": "https://github.com/Infisical/infisical",
-      "snapshot_at": "2026-12-13T21:56:19.680Z",
+      "stars": 23601,
+      "stars_delta": 226,
+      "forks": 1645,
+      "forks_delta": 1,
+      "html_url": "https://github.com/thesysdev/openui",
+      "snapshot_at": "2026-12-14T14:31:01.085Z",
       "purpose": {
-        "zh": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-        "en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+        "zh": "The Open Standard for Generative UI",
+        "en": "The Open Standard for Generative UI"
       },
       "strengths": {
-        "zh": "The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. Community Infisical Cloud Self-Hosting Docs Website X Hiring (Remote/SF) Introduction I…",
-        "en": "The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. Community Infisical Cloud Self-Hosting Docs Website X Hiring (Remote/SF) Introduction I…"
+        "zh": "OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue…",
+        "en": "OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue…"
       },
       "innovations": {
-        "zh": "…on to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Features Secrets Management Centralize your application secrets and confi…",
-        "en": "…on to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Features Secrets Management Centralize your application secrets and confi…"
+        "zh": "…· Playground · Discord · Contributing Important: OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI name is unaffiliated with this project and is not endorsed by its maintainers. --- What is OpenUI…",
+        "en": "…· Playground · Discord · Contributing Important: OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI name is unaffiliated with this project and is not endorsed by its maintainers. --- What is OpenUI…"
       },
-      "purpose_zh": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "purpose_en": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "strengths_zh": "The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. Community Infisical Cloud Self-Hosting Docs Website X Hiring (Remote/SF) Introduction I…",
-      "strengths_en": "The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. Community Infisical Cloud Self-Hosting Docs Website X Hiring (Remote/SF) Introduction I…",
-      "innovations_zh": "…on to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Features Secrets Management Centralize your application secrets and confi…",
-      "innovations_en": "…on to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. Features Secrets Management Centralize your application secrets and confi…",
+      "purpose_zh": "The Open Standard for Generative UI",
+      "purpose_en": "The Open Standard for Generative UI",
+      "strengths_zh": "OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue…",
+      "strengths_en": "OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue…",
+      "innovations_zh": "…· Playground · Discord · Contributing Important: OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI name is unaffiliated with this project and is not endorsed by its maintainers. --- What is OpenUI…",
+      "innovations_en": "…· Playground · Discord · Contributing Important: OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI name is unaffiliated with this project and is not endorsed by its maintainers. --- What is OpenUI…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "full_name": "unslothai/unsloth",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
@@ -602,12 +517,12 @@
         "ui",
         "unsloth"
       ],
-      "stars": 83840,
+      "stars": 83975,
       "stars_delta": 135,
-      "forks": 7930,
-      "forks_delta": 0,
+      "forks": 7939,
+      "forks_delta": 9,
       "html_url": "https://github.com/unslothai/unsloth",
-      "snapshot_at": "2026-12-13T21:56:19.680Z",
+      "snapshot_at": "2026-12-14T14:31:01.085Z",
       "purpose": {
         "zh": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
         "en": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
@@ -629,98 +544,39 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 15,
-      "full_name": "jackwener/OpenCLI",
-      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "language": "JavaScript",
-      "topics": [
-        "agent-browser",
-        "ai-agent",
-        "ai-agents",
-        "ai-tools",
-        "automation",
-        "browser-automation",
-        "browser-use",
-        "chrome-extension",
-        "claude-code",
-        "cli",
-        "cursor",
-        "developer-tools",
-        "mcp",
-        "opencli",
-        "playwright",
-        "web-automation"
-      ],
-      "stars": 33315,
-      "stars_delta": 1509,
-      "forks": 3269,
-      "forks_delta": 0,
-      "html_url": "https://github.com/jackwener/OpenCLI",
-      "snapshot_at": "2026-12-13T21:56:19.680Z",
+      "rank": 13,
+      "full_name": "andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "topics": [],
+      "stars": 23536,
+      "stars_delta": 76,
+      "forks": 3391,
+      "forks_delta": 7,
+      "html_url": "https://github.com/andrewyng/openworker",
+      "snapshot_at": "2026-12-14T14:31:01.085Z",
       "purpose": {
-        "zh": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-        "en": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives."
+        "zh": "",
+        "en": ""
       },
       "strengths": {
-        "zh": "OpenCLI Convert any website into a CLI & run Browser Use on your logged-in Chrome. Turn websites and browser sessions into deterministic interfaces for humans and AI agents. Or run Browser Use against any page — navigate, fill for…",
-        "en": "OpenCLI Convert any website into a CLI & run Browser Use on your logged-in Chrome. Turn websites and browser sessions into deterministic interfaces for humans and AI agents. Or run Browser Use against any page — navigate, fill for…"
+        "zh": "OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the t…",
+        "en": "OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the t…"
       },
       "innovations": {
-        "zh": "…ral-purpose browser automation CLI for AI agents and an agent-browser alternative (Apache-2.0, 170+ built-in site adapters). Navigate, inspect, click, fill forms, extract, and screenshot websites through your logged-in Chrome — ze…",
-        "en": "…ral-purpose browser automation CLI for AI agents and an agent-browser alternative (Apache-2.0, 170+ built-in site adapters). Navigate, inspect, click, fill forms, extract, and screenshot websites through your logged-in Chrome — ze…"
+        "zh": "…agents and decide which actions need your approval. This README mainly covers the OpenWorker Desktop App. For SDK setup, examples and architecture, see the OpenWorker Harness SDK README. Use the OpenWorker Desktop App An AI cowor…",
+        "en": "…agents and decide which actions need your approval. This README mainly covers the OpenWorker Desktop App. For SDK setup, examples and architecture, see the OpenWorker Harness SDK README. Use the OpenWorker Desktop App An AI cowor…"
       },
-      "purpose_zh": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "purpose_en": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "strengths_zh": "OpenCLI Convert any website into a CLI & run Browser Use on your logged-in Chrome. Turn websites and browser sessions into deterministic interfaces for humans and AI agents. Or run Browser Use against any page — navigate, fill for…",
-      "strengths_en": "OpenCLI Convert any website into a CLI & run Browser Use on your logged-in Chrome. Turn websites and browser sessions into deterministic interfaces for humans and AI agents. Or run Browser Use against any page — navigate, fill for…",
-      "innovations_zh": "…ral-purpose browser automation CLI for AI agents and an agent-browser alternative (Apache-2.0, 170+ built-in site adapters). Navigate, inspect, click, fill forms, extract, and screenshot websites through your logged-in Chrome — ze…",
-      "innovations_en": "…ral-purpose browser automation CLI for AI agents and an agent-browser alternative (Apache-2.0, 170+ built-in site adapters). Navigate, inspect, click, fill forms, extract, and screenshot websites through your logged-in Chrome — ze…",
+      "purpose_zh": "",
+      "purpose_en": "",
+      "strengths_zh": "OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the t…",
+      "strengths_en": "OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the t…",
+      "innovations_zh": "…agents and decide which actions need your approval. This README mainly covers the OpenWorker Desktop App. For SDK setup, examples and architecture, see the OpenWorker Harness SDK README. Use the OpenWorker Desktop App An AI cowor…",
+      "innovations_en": "…agents and decide which actions need your approval. This README mainly covers the OpenWorker Desktop App. For SDK setup, examples and architecture, see the OpenWorker Harness SDK README. Use the OpenWorker Desktop App An AI cowor…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 16,
-      "full_name": "VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": "",
-      "topics": [
-        "awesome-list",
-        "design-md",
-        "design-system",
-        "design-tokens",
-        "figma",
-        "landing-page",
-        "vibe-coding",
-        "vibe-design",
-        "vibecoding"
-      ],
-      "stars": 140100,
-      "stars_delta": 344,
-      "forks": 15206,
-      "forks_delta": 16,
-      "html_url": "https://github.com/VoltAgent/awesome-design-md",
-      "snapshot_at": "2026-12-13T21:56:19.680Z",
-      "purpose": {
-        "zh": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-        "en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
-      },
-      "strengths": {
-        "zh": "Curated collection of DESIGN.md analysis by developer focused websites. Awesome DESIGN.md Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visua…",
-        "en": "Curated collection of DESIGN.md analysis by developer focused websites. Awesome DESIGN.md Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visua…"
-      },
-      "innovations": {
-        "zh": "…outputs. What is DESIGN.md? DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your proje…",
-        "en": "…outputs. What is DESIGN.md? DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your proje…"
-      },
-      "purpose_zh": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "purpose_en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "strengths_zh": "Curated collection of DESIGN.md analysis by developer focused websites. Awesome DESIGN.md Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visua…",
-      "strengths_en": "Curated collection of DESIGN.md analysis by developer focused websites. Awesome DESIGN.md Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visua…",
-      "innovations_zh": "…outputs. What is DESIGN.md? DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your proje…",
-      "innovations_en": "…outputs. What is DESIGN.md? DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your proje…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 17,
+      "rank": 14,
       "full_name": "hindsightai/hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
@@ -730,12 +586,12 @@
         "ai-memory",
         "memory"
       ],
-      "stars": 72540,
-      "stars_delta": 7402,
-      "forks": 9094,
-      "forks_delta": 0,
+      "stars": 72995,
+      "stars_delta": 455,
+      "forks": 9171,
+      "forks_delta": 77,
       "html_url": "https://github.com/hindsightai/hindsight",
-      "snapshot_at": "2026-12-13T21:56:19.680Z",
+      "snapshot_at": "2026-12-14T14:31:01.085Z",
       "purpose": {
         "zh": "Hindsight: Agent Memory That Learns",
         "en": "Hindsight: Agent Memory That Learns"
@@ -757,46 +613,39 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 18,
-      "full_name": "jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "rank": 15,
+      "full_name": "forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
-      "topics": [
-        "apple-silicon",
-        "inference-server",
-        "llm",
-        "macos",
-        "mlx",
-        "openai-api"
-      ],
-      "stars": 25659,
-      "stars_delta": 65,
-      "forks": 2516,
+      "topics": [],
+      "stars": 1619,
+      "stars_delta": 404,
+      "forks": 569,
       "forks_delta": 0,
-      "html_url": "https://github.com/jundot/omlx",
-      "snapshot_at": "2026-12-13T21:56:19.680Z",
+      "html_url": "https://github.com/forcedotcom/sf-skills",
+      "snapshot_at": "2026-12-14T14:31:01.085Z",
       "purpose": {
-        "zh": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-        "en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
+        "zh": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "en": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
       },
       "strengths": {
-        "zh": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…",
-        "en": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…"
+        "zh": "Salesforce Skills and Plugins Library This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web…",
+        "en": "Salesforce Skills and Plugins Library This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web…"
       },
       "innovations": {
-        "zh": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
-        "en": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…"
+        "zh": "…s, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest. The skills are contributed by Salesforce and the broader community. The skills library is optimized for A…",
+        "en": "…s, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest. The skills are contributed by Salesforce and the broader community. The skills library is optimized for A…"
       },
-      "purpose_zh": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "purpose_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "strengths_zh": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…",
-      "strengths_en": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…",
-      "innovations_zh": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
-      "innovations_en": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
+      "purpose_zh": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "purpose_en": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "strengths_zh": "Salesforce Skills and Plugins Library This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web…",
+      "strengths_en": "Salesforce Skills and Plugins Library This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web…",
+      "innovations_zh": "…s, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest. The skills are contributed by Salesforce and the broader community. The skills library is optimized for A…",
+      "innovations_en": "…s, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest. The skills are contributed by Salesforce and the broader community. The skills library is optimized for A…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 19,
+      "rank": 16,
       "full_name": "tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
@@ -822,12 +671,12 @@
         "system-design",
         "visualization"
       ],
-      "stars": 109595,
-      "stars_delta": 5224,
-      "forks": 7568,
-      "forks_delta": 0,
+      "stars": 110062,
+      "stars_delta": 467,
+      "forks": 7604,
+      "forks_delta": 36,
       "html_url": "https://github.com/tt-a1i/archify",
-      "snapshot_at": "2026-12-13T21:56:19.680Z",
+      "snapshot_at": "2026-12-14T14:31:01.085Z",
       "purpose": {
         "zh": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
         "en": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
@@ -846,6 +695,95 @@
       "strengths_en": "Turn anything you want to understand, plan, or share into an interactive visual. Official channels： archify.si · GitHub Archify is free and open source. Third-party online services and paid plans are operated by their respective p…",
       "innovations_zh": "…HTML you can explore, customize, and share. From travel itineraries and learning maps to complex systems—make it your own. 10 diagram types · One-page answers in 4 styles · Architecture Diagnosis · Story walkthroughs with 1080p v…",
       "innovations_en": "…HTML you can explore, customize, and share. From travel itineraries and learning maps to complex systems—make it your own. 10 diagram types · One-page answers in 4 styles · Architecture Diagnosis · Story walkthroughs with 1080p v…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 17,
+      "full_name": "ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "autonomous-agent",
+        "claude",
+        "claude-code",
+        "codex",
+        "cold-email",
+        "email-verification",
+        "grok",
+        "grok-bot",
+        "harvey",
+        "lead-generation",
+        "outreach",
+        "prospecting",
+        "python",
+        "sales-agent",
+        "sales-automation",
+        "sellbird"
+      ],
+      "stars": 11118,
+      "stars_delta": 2271,
+      "forks": 2215,
+      "forks_delta": 0,
+      "html_url": "https://github.com/ethanplusai/sellbird",
+      "snapshot_at": "2026-12-14T14:31:01.085Z",
+      "purpose": {
+        "zh": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+        "en": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies."
+      },
+      "strengths": {
+        "zh": "The open-source outreach platform that lives inside your agent, on your Claude or ChatGPT plan. Sellbird finds companies that need what you sell, finds the person who decides, checks their email address, writes each one a personal…",
+        "en": "The open-source outreach platform that lives inside your agent, on your Claude or ChatGPT plan. Sellbird finds companies that need what you sell, finds the person who decides, checks their email address, writes each one a personal…"
+      },
+      "innovations": {
+        "zh": "…me history, new name. Already running Harvey? Your setup carries over: see Upgrading from Harvey. New releases, features and the roadmap go out first on X: follow @sellbirdagent. Coming soon: a hosted version of Sellbird, at sellb…",
+        "en": "…me history, new name. Already running Harvey? Your setup carries over: see Upgrading from Harvey. New releases, features and the roadmap go out first on X: follow @sellbirdagent. Coming soon: a hosted version of Sellbird, at sellb…"
+      },
+      "purpose_zh": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "purpose_en": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "strengths_zh": "The open-source outreach platform that lives inside your agent, on your Claude or ChatGPT plan. Sellbird finds companies that need what you sell, finds the person who decides, checks their email address, writes each one a personal…",
+      "strengths_en": "The open-source outreach platform that lives inside your agent, on your Claude or ChatGPT plan. Sellbird finds companies that need what you sell, finds the person who decides, checks their email address, writes each one a personal…",
+      "innovations_zh": "…me history, new name. Already running Harvey? Your setup carries over: see Upgrading from Harvey. New releases, features and the roadmap go out first on X: follow @sellbirdagent. Coming soon: a hosted version of Sellbird, at sellb…",
+      "innovations_en": "…me history, new name. Already running Harvey? Your setup carries over: see Upgrading from Harvey. New releases, features and the roadmap go out first on X: follow @sellbirdagent. Coming soon: a hosted version of Sellbird, at sellb…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 18,
+      "full_name": "xtool-org/xtool",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "language": "Swift",
+      "topics": [
+        "ios",
+        "linux",
+        "swift",
+        "swift-package-manager",
+        "windows",
+        "xcode"
+      ],
+      "stars": 18146,
+      "stars_delta": 1582,
+      "forks": 1262,
+      "forks_delta": 0,
+      "html_url": "https://github.com/xtool-org/xtool",
+      "snapshot_at": "2026-12-14T14:31:01.085Z",
+      "purpose": {
+        "zh": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+        "en": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS."
+      },
+      "strengths": {
+        "zh": "xtool Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, and macOS. [!NOTE] xtool 2.0 is now in beta, with support for hot reloading, building Xcode projects, and compiling macOS apps! Feed…",
+        "en": "xtool Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, and macOS. [!NOTE] xtool 2.0 is now in beta, with support for hot reloading, building Xcode projects, and compiling macOS apps! Feed…"
+      },
+      "innovations": {
+        "zh": "…ackage into an iOS app ✅ Sign and install iOS apps ✅ Interact with Apple Developer Services programmatically Getting Started 1. Follow the guide to install xtool - Installation (Linux/Windows) - Installation (macOS) 2. Create and…",
+        "en": "…ackage into an iOS app ✅ Sign and install iOS apps ✅ Interact with Apple Developer Services programmatically Getting Started 1. Follow the guide to install xtool - Installation (Linux/Windows) - Installation (macOS) 2. Create and…"
+      },
+      "purpose_zh": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "purpose_en": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "strengths_zh": "xtool Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, and macOS. [!NOTE] xtool 2.0 is now in beta, with support for hot reloading, building Xcode projects, and compiling macOS apps! Feed…",
+      "strengths_en": "xtool Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, and macOS. [!NOTE] xtool 2.0 is now in beta, with support for hot reloading, building Xcode projects, and compiling macOS apps! Feed…",
+      "innovations_zh": "…ackage into an iOS app ✅ Sign and install iOS apps ✅ Interact with Apple Developer Services programmatically Getting Started 1. Follow the guide to install xtool - Installation (Linux/Windows) - Installation (macOS) 2. Create and…",
+      "innovations_en": "…ackage into an iOS app ✅ Sign and install iOS apps ✅ Interact with Apple Developer Services programmatically Getting Started 1. Follow the guide to install xtool - Installation (Linux/Windows) - Installation (macOS) 2. Create and…",
       "insights_source": "readme-excerpt"
     }
   ]
