@@ -18,51 +18,75 @@
   "items": [
     {
       "rank": 1,
-      "full_name": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "ai",
-        "ai-penetration-testing",
-        "autonomous-exploit-testing",
-        "cybersecurity",
-        "generative-ai",
-        "hacking",
-        "langchain",
-        "langgraph",
-        "llm",
-        "pentest",
-        "pentesting"
-      ],
-      "stars": 16886,
-      "stars_delta": 1940,
-      "forks": 2983,
-      "forks_delta": 285,
-      "html_url": "https://github.com/BitterSecurity/Decepticon",
-      "snapshot_at": "2026-12-16T08:42:08.978Z",
+      "full_name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 9967,
+      "stars_delta": 564,
+      "forks": 1255,
+      "forks_delta": 44,
+      "html_url": "https://github.com/openai/plugins",
+      "snapshot_at": "2026-12-16T21:13:47.739Z",
       "purpose": {
-        "zh": "Autonomous Hacking Agent for Red Team",
-        "en": "Autonomous Hacking Agent for Red Team"
+        "zh": "OpenAI Plugins",
+        "en": "OpenAI Plugins"
       },
       "strengths": {
-        "zh": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
-        "en": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…"
+        "zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
+        "en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…"
       },
       "innovations": {
-        "zh": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
-        "en": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…"
+        "zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
+        "en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…"
       },
-      "purpose_zh": "Autonomous Hacking Agent for Red Team",
-      "purpose_en": "Autonomous Hacking Agent for Red Team",
-      "strengths_zh": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
-      "strengths_en": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
-      "innovations_zh": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
-      "innovations_en": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
+      "purpose_zh": "OpenAI Plugins",
+      "purpose_en": "OpenAI Plugins",
+      "strengths_zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
+      "strengths_en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
+      "innovations_zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
+      "innovations_en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 2,
+      "full_name": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "topics": [
+        "artcraft",
+        "gpui",
+        "ms-teams",
+        "rust"
+      ],
+      "stars": 2520,
+      "stars_delta": 399,
+      "forks": 287,
+      "forks_delta": 50,
+      "html_url": "https://github.com/danieldaeschle/rusty-teams",
+      "snapshot_at": "2026-12-16T21:13:47.739Z",
+      "purpose": {
+        "zh": "A fast, native Microsoft Teams chat client.",
+        "en": "A fast, native Microsoft Teams chat client."
+      },
+      "strengths": {
+        "zh": "Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. Install · Features · How it works · Roadmap · Discord https://github.com/user-attachments/assets/64a73c8e-b39c-4b4b-9c9c…",
+        "en": "Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. Install · Features · How it works · Roadmap · Discord https://github.com/user-attachments/assets/64a73c8e-b39c-4b4b-9c9c…"
+      },
+      "innovations": {
+        "zh": "…for your platform from Releases and sign in with your work account. - Works in company tenants: just sign in with your work account. Nothing to register, it uses the Teams web app your account may already use. - Starts from a loca…",
+        "en": "…for your platform from Releases and sign in with your work account. - Works in company tenants: just sign in with your work account. Nothing to register, it uses the Teams web app your account may already use. - Starts from a loca…"
+      },
+      "purpose_zh": "A fast, native Microsoft Teams chat client.",
+      "purpose_en": "A fast, native Microsoft Teams chat client.",
+      "strengths_zh": "Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. Install · Features · How it works · Roadmap · Discord https://github.com/user-attachments/assets/64a73c8e-b39c-4b4b-9c9c…",
+      "strengths_en": "Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. Install · Features · How it works · Roadmap · Discord https://github.com/user-attachments/assets/64a73c8e-b39c-4b4b-9c9c…",
+      "innovations_zh": "…for your platform from Releases and sign in with your work account. - Works in company tenants: just sign in with your work account. Nothing to register, it uses the Teams web app your account may already use. - Starts from a loca…",
+      "innovations_en": "…for your platform from Releases and sign in with your work account. - Works in company tenants: just sign in with your work account. Nothing to register, it uses the Teams web app your account may already use. - Starts from a loca…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 3,
       "full_name": "heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
@@ -88,12 +112,12 @@
         "video-editor",
         "video-generation"
       ],
-      "stars": 107506,
-      "stars_delta": 1530,
-      "forks": 10139,
-      "forks_delta": 108,
+      "stars": 108397,
+      "stars_delta": 891,
+      "forks": 10207,
+      "forks_delta": 68,
       "html_url": "https://github.com/heygen-com/hyperframes",
-      "snapshot_at": "2026-12-16T08:42:08.978Z",
+      "snapshot_at": "2026-12-16T21:13:47.739Z",
       "purpose": {
         "zh": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
         "en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
@@ -115,264 +139,70 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 3,
-      "full_name": "NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
+      "rank": 4,
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
       "topics": [
+        "agentic-ai",
+        "agentic-coding",
+        "agentic-engineering",
+        "agentic-workflow",
         "ai",
-        "ai-agent",
         "ai-agents",
         "anthropic",
-        "chatgpt",
+        "best-practices",
+        "boris",
         "claude",
+        "claude-ai",
         "claude-code",
-        "codex",
-        "hermes",
-        "hermes-agent",
-        "llm",
-        "nous-research",
-        "openai"
+        "claude-code-agents",
+        "claude-code-best-practices",
+        "claude-code-commands",
+        "claude-code-skills",
+        "context-engineering",
+        "pakistan",
+        "pakistani-developer",
+        "vibe-coding"
       ],
-      "stars": 273257,
-      "stars_delta": 557,
-      "forks": 62618,
-      "forks_delta": 110,
-      "html_url": "https://github.com/NousResearch/hermes-agent",
-      "snapshot_at": "2026-12-16T08:42:08.978Z",
+      "stars": 71153,
+      "stars_delta": 899,
+      "forks": 7015,
+      "forks_delta": 0,
+      "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "snapshot_at": "2026-12-16T21:13:47.739Z",
       "purpose": {
-        "zh": "The agent that grows with you",
-        "en": "The agent that grows with you"
+        "zh": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "en": "from vibe coding to agentic engineering - practice makes claude perfect"
       },
       "strengths": {
-        "zh": "Hermes Agent ☤ Hermes Agent Hermes Desktop The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persi…",
-        "en": "Hermes Agent ☤ Hermes Agent Hermes Desktop The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persi…"
+        "zh": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) [!TIP] Visit the How to…",
+        "en": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) [!TIP] Visit the How to…"
       },
       "innovations": {
-        "zh": "…cture that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch…",
-        "en": "…cture that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch…"
+        "zh": "…/commands/ .md Skills .claude/skills/ /SKILL.md Official Skills · Skills for Mono-repos Workflows .claude/commands/weather-orchestrator.md Hooks .claude/hooks/ Guide MCP Servers .claude/settings.json, .mcp.json Plugins distributab…",
+        "en": "…/commands/ .md Skills .claude/skills/ /SKILL.md Official Skills · Skills for Mono-repos Workflows .claude/commands/weather-orchestrator.md Hooks .claude/hooks/ Guide MCP Servers .claude/settings.json, .mcp.json Plugins distributab…"
       },
-      "purpose_zh": "The agent that grows with you",
-      "purpose_en": "The agent that grows with you",
-      "strengths_zh": "Hermes Agent ☤ Hermes Agent Hermes Desktop The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persi…",
-      "strengths_en": "Hermes Agent ☤ Hermes Agent Hermes Desktop The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persi…",
-      "innovations_zh": "…cture that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch…",
-      "innovations_en": "…cture that costs nearly nothing when idle. It's not tied to your laptop — talk to it from Telegram while it works on a cloud VM. Use any model you want — Nous Portal, OpenRouter, OpenAI, your own endpoint, and many others. Switch…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 4,
-      "full_name": "horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "language": "Rust",
-      "topics": [
-        "game-engine",
-        "gamedev",
-        "linux",
-        "minecraft",
-        "minecraft-java",
-        "reimplementation",
-        "rust",
-        "voxel",
-        "vulkan",
-        "wgpu"
-      ],
-      "stars": 14333,
-      "stars_delta": 766,
-      "forks": 2574,
-      "forks_delta": 40,
-      "html_url": "https://github.com/horizon-rust/horizon",
-      "snapshot_at": "2026-12-16T08:42:08.978Z",
-      "purpose": {
-        "zh": "Minecraft 26.3 rewritten in Rust.",
-        "en": "Minecraft 26.3 rewritten in Rust."
-      },
-      "strengths": {
-        "zh": "Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are n…",
-        "en": "Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are n…"
-      },
-      "innovations": {
-        "zh": "…9800X3D with an RTX 5080. More computers on the benchmarks page . What you get - Vanilla Minecraft: survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they a…",
-        "en": "…9800X3D with an RTX 5080. More computers on the benchmarks page . What you get - Vanilla Minecraft: survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they a…"
-      },
-      "purpose_zh": "Minecraft 26.3 rewritten in Rust.",
-      "purpose_en": "Minecraft 26.3 rewritten in Rust.",
-      "strengths_zh": "Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are n…",
-      "strengths_en": "Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are n…",
-      "innovations_zh": "…9800X3D with an RTX 5080. More computers on the benchmarks page . What you get - Vanilla Minecraft: survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they a…",
-      "innovations_en": "…9800X3D with an RTX 5080. More computers on the benchmarks page . What you get - Vanilla Minecraft: survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they a…",
+      "purpose_zh": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "purpose_en": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "strengths_zh": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) [!TIP] Visit the How to…",
+      "strengths_en": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) [!TIP] Visit the How to…",
+      "innovations_zh": "…/commands/ .md Skills .claude/skills/ /SKILL.md Official Skills · Skills for Mono-repos Workflows .claude/commands/weather-orchestrator.md Hooks .claude/hooks/ Guide MCP Servers .claude/settings.json, .mcp.json Plugins distributab…",
+      "innovations_en": "…/commands/ .md Skills .claude/skills/ /SKILL.md Official Skills · Skills for Mono-repos Workflows .claude/commands/weather-orchestrator.md Hooks .claude/hooks/ Guide MCP Servers .claude/settings.json, .mcp.json Plugins distributab…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 5,
-      "full_name": "twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 18018,
-      "stars_delta": 1193,
-      "forks": 2105,
-      "forks_delta": 136,
-      "html_url": "https://github.com/twobirdsfly/Hentai-Park",
-      "snapshot_at": "2026-12-16T08:42:08.978Z",
-      "purpose": {
-        "zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-        "en": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
-      },
-      "strengths": {
-        "zh": "简体中文 · 繁體中文 · 日本語 · 한국어 · English · Español · Русский · العربية 成人内容聚合客户端。发现、阅读、观看与收藏，一站完成。 汇聚本子、里番、JAV、写真、视频、小说与游戏，跨站检索与内容管理贯穿阅读、观看和收藏。 下载 · 产品演示 · 功能 · 常见问题 · 反馈 18+ 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。 下载与平台 下载 Hent…",
-        "en": "简体中文 · 繁體中文 · 日本語 · 한국어 · English · Español · Русский · العربية 成人内容聚合客户端。发现、阅读、观看与收藏，一站完成。 汇聚本子、里番、JAV、写真、视频、小说与游戏，跨站检索与内容管理贯穿阅读、观看和收藏。 下载 · 产品演示 · 功能 · 常见问题 · 反馈 18+ 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。 下载与平台 下载 Hent…"
-      },
-      "innovations": {
-        "zh": "…大屏布局与交互仍在验证中。 - iPhone、iPad：iOS 或 iPadOS 15 及以上可试用，IPA 需签名后安装。 - Windows：按设备选择 x64 或 ARM64 安装程序或便携 ZIP。 - macOS：原生客户端仍在开发，当前发布页暂无 macOS 安装包。 - Web：可自行部署供一人使用，远程访问需要 HTTPS 和实例凭据。各端之间没有自动同步。 平台说明与安装方法 产品演示 https://github.com/user-at…",
-        "en": "…大屏布局与交互仍在验证中。 - iPhone、iPad：iOS 或 iPadOS 15 及以上可试用，IPA 需签名后安装。 - Windows：按设备选择 x64 或 ARM64 安装程序或便携 ZIP。 - macOS：原生客户端仍在开发，当前发布页暂无 macOS 安装包。 - Web：可自行部署供一人使用，远程访问需要 HTTPS 和实例凭据。各端之间没有自动同步。 平台说明与安装方法 产品演示 https://github.com/user-at…"
-      },
-      "purpose_zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "purpose_en": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "strengths_zh": "简体中文 · 繁體中文 · 日本語 · 한국어 · English · Español · Русский · العربية 成人内容聚合客户端。发现、阅读、观看与收藏，一站完成。 汇聚本子、里番、JAV、写真、视频、小说与游戏，跨站检索与内容管理贯穿阅读、观看和收藏。 下载 · 产品演示 · 功能 · 常见问题 · 反馈 18+ 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。 下载与平台 下载 Hent…",
-      "strengths_en": "简体中文 · 繁體中文 · 日本語 · 한국어 · English · Español · Русский · العربية 成人内容聚合客户端。发现、阅读、观看与收藏，一站完成。 汇聚本子、里番、JAV、写真、视频、小说与游戏，跨站检索与内容管理贯穿阅读、观看和收藏。 下载 · 产品演示 · 功能 · 常见问题 · 反馈 18+ 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。 下载与平台 下载 Hent…",
-      "innovations_zh": "…大屏布局与交互仍在验证中。 - iPhone、iPad：iOS 或 iPadOS 15 及以上可试用，IPA 需签名后安装。 - Windows：按设备选择 x64 或 ARM64 安装程序或便携 ZIP。 - macOS：原生客户端仍在开发，当前发布页暂无 macOS 安装包。 - Web：可自行部署供一人使用，远程访问需要 HTTPS 和实例凭据。各端之间没有自动同步。 平台说明与安装方法 产品演示 https://github.com/user-at…",
-      "innovations_en": "…大屏布局与交互仍在验证中。 - iPhone、iPad：iOS 或 iPadOS 15 及以上可试用，IPA 需签名后安装。 - Windows：按设备选择 x64 或 ARM64 安装程序或便携 ZIP。 - macOS：原生客户端仍在开发，当前发布页暂无 macOS 安装包。 - Web：可自行部署供一人使用，远程访问需要 HTTPS 和实例凭据。各端之间没有自动同步。 平台说明与安装方法 产品演示 https://github.com/user-at…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 6,
-      "full_name": "obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "topics": [
-        "ai",
-        "brainstorming",
-        "coding",
-        "obra",
-        "sdlc",
-        "skills",
-        "subagent-driven-development",
-        "superpowers"
-      ],
-      "stars": 338817,
-      "stars_delta": 599,
-      "forks": 30227,
-      "forks_delta": 31,
-      "html_url": "https://github.com/obra/superpowers",
-      "snapshot_at": "2026-12-16T08:42:08.978Z",
-      "purpose": {
-        "zh": "An agentic skills framework & software development methodology that works.",
-        "en": "An agentic skills framework & software development methodology that works."
-      },
-      "strengths": {
-        "zh": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
-        "en": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…"
-      },
-      "innovations": {
-        "zh": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
-        "en": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…"
-      },
-      "purpose_zh": "An agentic skills framework & software development methodology that works.",
-      "purpose_en": "An agentic skills framework & software development methodology that works.",
-      "strengths_zh": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
-      "strengths_en": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
-      "innovations_zh": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
-      "innovations_en": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 7,
-      "full_name": "mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "topics": [
-        "antigravity",
-        "claude",
-        "claude-code",
-        "claude-code-hooks",
-        "claude-code-plugins",
-        "claude-code-skill",
-        "codex",
-        "codex-cli",
-        "context-mode",
-        "copilot",
-        "cursor-plugin",
-        "kiro",
-        "mcp",
-        "mcp-server",
-        "mcp-tools",
-        "openclaw",
-        "opencode",
-        "pi-agent",
-        "skills",
-        "zed-extension"
-      ],
-      "stars": 41465,
-      "stars_delta": 596,
-      "forks": 2745,
-      "forks_delta": 43,
-      "html_url": "https://github.com/mksglu/context-mode",
-      "snapshot_at": "2026-12-16T08:42:08.978Z",
-      "purpose": {
-        "zh": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-        "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
-      },
-      "strengths": {
-        "zh": "Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 35K GitHub stars · 1.1M npm downloads (read 2026…",
-        "en": "Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 35K GitHub stars · 1.1M npm downloads (read 2026…"
-      },
-      "innovations": {
-        "zh": "…text Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what…",
-        "en": "…text Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what…"
-      },
-      "purpose_zh": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "purpose_en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "strengths_zh": "Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 35K GitHub stars · 1.1M npm downloads (read 2026…",
-      "strengths_en": "Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 35K GitHub stars · 1.1M npm downloads (read 2026…",
-      "innovations_zh": "…text Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what…",
-      "innovations_en": "…text Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 8,
-      "full_name": "shiyu-coder/Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "language": "Python",
-      "topics": [],
-      "stars": 49590,
-      "stars_delta": 266,
-      "forks": 8295,
-      "forks_delta": 28,
-      "html_url": "https://github.com/shiyu-coder/Kronos",
-      "snapshot_at": "2026-12-16T08:42:08.978Z",
-      "purpose": {
-        "zh": "Kronos: A Foundation Model for the Language of Financial Markets",
-        "en": "Kronos: A Foundation Model for the Language of Financial Markets"
-      },
-      "strengths": {
-        "zh": "Kronos: A Foundation Model for the Language of Financial Markets Deutsch Español Français 日本語 한국어 Português Русский 中文 Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from ove…",
-        "en": "Kronos: A Foundation Model for the Language of Financial Markets Deutsch Español Français 日本語 한국어 Português Русский 中文 Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from ove…"
-      },
-      "innovations": {
-        "zh": "…t Kronos to your own tasks. 🚩 [2025.08.02] Our paper is now available on arXiv! 📜 Introduction Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequenc…",
-        "en": "…t Kronos to your own tasks. 🚩 [2025.08.02] Our paper is now available on arXiv! 📜 Introduction Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequenc…"
-      },
-      "purpose_zh": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "purpose_en": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "strengths_zh": "Kronos: A Foundation Model for the Language of Financial Markets Deutsch Español Français 日本語 한국어 Português Русский 中文 Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from ove…",
-      "strengths_en": "Kronos: A Foundation Model for the Language of Financial Markets Deutsch Español Français 日本語 한국어 Português Русский 中文 Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from ove…",
-      "innovations_zh": "…t Kronos to your own tasks. 🚩 [2025.08.02] Our paper is now available on arXiv! 📜 Introduction Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequenc…",
-      "innovations_en": "…t Kronos to your own tasks. 🚩 [2025.08.02] Our paper is now available on arXiv! 📜 Introduction Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequenc…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 9,
       "full_name": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "topics": [],
-      "stars": 348788,
-      "stars_delta": 958,
-      "forks": 29622,
-      "forks_delta": 72,
+      "stars": 349484,
+      "stars_delta": 696,
+      "forks": 29679,
+      "forks_delta": 57,
       "html_url": "https://github.com/mattpocock/skills",
-      "snapshot_at": "2026-12-16T08:42:08.978Z",
+      "snapshot_at": "2026-12-16T21:13:47.739Z",
       "purpose": {
         "zh": "Skills for Real Engineers. Straight from my .agents directory.",
         "en": "Skills for Real Engineers. Straight from my .agents directory."
@@ -394,72 +224,301 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 10,
-      "full_name": "danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
+      "rank": 6,
+      "full_name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
       "topics": [
-        "artcraft",
-        "gpui",
-        "ms-teams",
-        "rust"
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
       ],
-      "stars": 2121,
-      "stars_delta": 598,
-      "forks": 237,
-      "forks_delta": 51,
-      "html_url": "https://github.com/danieldaeschle/rusty-teams",
-      "snapshot_at": "2026-12-16T08:42:08.978Z",
+      "stars": 17727,
+      "stars_delta": 841,
+      "forks": 3117,
+      "forks_delta": 134,
+      "html_url": "https://github.com/BitterSecurity/Decepticon",
+      "snapshot_at": "2026-12-16T21:13:47.739Z",
       "purpose": {
-        "zh": "A fast, native Microsoft Teams chat client.",
-        "en": "A fast, native Microsoft Teams chat client."
+        "zh": "Autonomous Hacking Agent for Red Team",
+        "en": "Autonomous Hacking Agent for Red Team"
       },
       "strengths": {
-        "zh": "Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. Install · Features · How it works · Roadmap · Discord https://github.com/user-attachments/assets/64a73c8e-b39c-4b4b-9c9c…",
-        "en": "Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. Install · Features · How it works · Roadmap · Discord https://github.com/user-attachments/assets/64a73c8e-b39c-4b4b-9c9c…"
+        "zh": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
+        "en": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…"
       },
       "innovations": {
-        "zh": "…for your platform from Releases and sign in with your work account. - Works in company tenants: just sign in with your work account. Nothing to register, it uses the Teams web app your account may already use. - Starts from a loca…",
-        "en": "…for your platform from Releases and sign in with your work account. - Works in company tenants: just sign in with your work account. Nothing to register, it uses the Teams web app your account may already use. - Starts from a loca…"
+        "zh": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
+        "en": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…"
       },
-      "purpose_zh": "A fast, native Microsoft Teams chat client.",
-      "purpose_en": "A fast, native Microsoft Teams chat client.",
-      "strengths_zh": "Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. Install · Features · How it works · Roadmap · Discord https://github.com/user-attachments/assets/64a73c8e-b39c-4b4b-9c9c…",
-      "strengths_en": "Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. Install · Features · How it works · Roadmap · Discord https://github.com/user-attachments/assets/64a73c8e-b39c-4b4b-9c9c…",
-      "innovations_zh": "…for your platform from Releases and sign in with your work account. - Works in company tenants: just sign in with your work account. Nothing to register, it uses the Teams web app your account may already use. - Starts from a loca…",
-      "innovations_en": "…for your platform from Releases and sign in with your work account. - Works in company tenants: just sign in with your work account. Nothing to register, it uses the Teams web app your account may already use. - Starts from a loca…",
+      "purpose_zh": "Autonomous Hacking Agent for Red Team",
+      "purpose_en": "Autonomous Hacking Agent for Red Team",
+      "strengths_zh": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
+      "strengths_en": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
+      "innovations_zh": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
+      "innovations_en": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 7,
+      "full_name": "Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "topics": [
+        "avalonia",
+        "csharp",
+        "debugger",
+        "dotnet",
+        "ide",
+        "mcp",
+        "profiler",
+        "roslyn"
+      ],
+      "stars": 1842,
+      "stars_delta": 521,
+      "forks": 133,
+      "forks_delta": 0,
+      "html_url": "https://github.com/Zaneris/passenger",
+      "snapshot_at": "2026-12-16T21:13:47.739Z",
+      "purpose": {
+        "zh": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+        "en": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
+      },
+      "strengths": {
+        "zh": "Passenger Debugger, profiler and Hot Reload, built in. The free IDE for C# and .NET: step back from any stop through what led to it, read every line's values, change the code while it runs, see where the time and memory go, query…",
+        "en": "Passenger Debugger, profiler and Hot Reload, built in. The free IDE for C# and .NET: step back from any stop through what led to it, read every line's values, change the code while it runs, see where the time and memory go, query…"
+      },
+      "innovations": {
+        "zh": "…t on .NET 11, it reads C# 15 and steps runtime async as written (.NET 11). Free and open source under MIT, for Windows, macOS and Linux (installing), in English and ten more languages (your language). Website • Download • What's n…",
+        "en": "…t on .NET 11, it reads C# 15 and steps runtime async as written (.NET 11). Free and open source under MIT, for Windows, macOS and Linux (installing), in English and ten more languages (your language). Website • Download • What's n…"
+      },
+      "purpose_zh": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "purpose_en": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "strengths_zh": "Passenger Debugger, profiler and Hot Reload, built in. The free IDE for C# and .NET: step back from any stop through what led to it, read every line's values, change the code while it runs, see where the time and memory go, query…",
+      "strengths_en": "Passenger Debugger, profiler and Hot Reload, built in. The free IDE for C# and .NET: step back from any stop through what led to it, read every line's values, change the code while it runs, see where the time and memory go, query…",
+      "innovations_zh": "…t on .NET 11, it reads C# 15 and steps runtime async as written (.NET 11). Free and open source under MIT, for Windows, macOS and Linux (installing), in English and ten more languages (your language). Website • Download • What's n…",
+      "innovations_en": "…t on .NET 11, it reads C# 15 and steps runtime async as written (.NET 11). Free and open source under MIT, for Windows, macOS and Linux (installing), in English and ten more languages (your language). Website • Download • What's n…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 8,
+      "full_name": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "topics": [
+        "game-engine",
+        "gamedev",
+        "linux",
+        "minecraft",
+        "minecraft-java",
+        "reimplementation",
+        "rust",
+        "voxel",
+        "vulkan",
+        "wgpu"
+      ],
+      "stars": 14749,
+      "stars_delta": 416,
+      "forks": 2601,
+      "forks_delta": 27,
+      "html_url": "https://github.com/horizon-rust/horizon",
+      "snapshot_at": "2026-12-16T21:13:47.739Z",
+      "purpose": {
+        "zh": "Minecraft 26.3 rewritten in Rust.",
+        "en": "Minecraft 26.3 rewritten in Rust."
+      },
+      "strengths": {
+        "zh": "Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are n…",
+        "en": "Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are n…"
+      },
+      "innovations": {
+        "zh": "…9800X3D with an RTX 5080. More computers on the benchmarks page . What you get - Vanilla Minecraft: survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they a…",
+        "en": "…9800X3D with an RTX 5080. More computers on the benchmarks page . What you get - Vanilla Minecraft: survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they a…"
+      },
+      "purpose_zh": "Minecraft 26.3 rewritten in Rust.",
+      "purpose_en": "Minecraft 26.3 rewritten in Rust.",
+      "strengths_zh": "Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are n…",
+      "strengths_en": "Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecraft: Java Edition. Download Horizon only from playhorizon.dev or this repository's Releases . Other sources are n…",
+      "innovations_zh": "…9800X3D with an RTX 5080. More computers on the benchmarks page . What you get - Vanilla Minecraft: survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they a…",
+      "innovations_en": "…9800X3D with an RTX 5080. More computers on the benchmarks page . What you get - Vanilla Minecraft: survival, creative and hardcore in every dimension, with the same terrain, mobs, villagers and redstone. Your saves open as they a…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 9,
+      "full_name": "jamwithai/production-agentic-rag-course",
+      "description": "",
+      "language": "Python",
+      "topics": [],
+      "stars": 10850,
+      "stars_delta": 170,
+      "forks": 2347,
+      "forks_delta": 0,
+      "html_url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "snapshot_at": "2026-12-16T21:13:47.739Z",
+      "purpose": {
+        "zh": "",
+        "en": ""
+      },
+      "strengths": {
+        "zh": "The Mother of AI Project Phase 1 RAG Systems: arXiv Paper Curator A Learner-Focused Journey into Production RAG Systems Learn to build modern AI systems from the ground up through hands-on implementation Master the most in-demand…",
+        "en": "The Mother of AI Project Phase 1 RAG Systems: arXiv Paper Curator A Learner-Focused Journey into Production RAG Systems Learn to build modern AI systems from the ground up through hands-on implementation Master the most in-demand…"
+      },
+      "innovations": {
+        "zh": "…that automatically fetches academic papers, understands their content, and answers your research questions using advanced RAG techniques. The arXiv Paper Curator will teach you to build a production-grade RAG system using industr…",
+        "en": "…that automatically fetches academic papers, understands their content, and answers your research questions using advanced RAG techniques. The arXiv Paper Curator will teach you to build a production-grade RAG system using industr…"
+      },
+      "purpose_zh": "",
+      "purpose_en": "",
+      "strengths_zh": "The Mother of AI Project Phase 1 RAG Systems: arXiv Paper Curator A Learner-Focused Journey into Production RAG Systems Learn to build modern AI systems from the ground up through hands-on implementation Master the most in-demand…",
+      "strengths_en": "The Mother of AI Project Phase 1 RAG Systems: arXiv Paper Curator A Learner-Focused Journey into Production RAG Systems Learn to build modern AI systems from the ground up through hands-on implementation Master the most in-demand…",
+      "innovations_zh": "…that automatically fetches academic papers, understands their content, and answers your research questions using advanced RAG techniques. The arXiv Paper Curator will teach you to build a production-grade RAG system using industr…",
+      "innovations_en": "…that automatically fetches academic papers, understands their content, and answers your research questions using advanced RAG techniques. The arXiv Paper Curator will teach you to build a production-grade RAG system using industr…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 10,
+      "full_name": "vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "topics": [
+        "inference",
+        "llm",
+        "llm-serving",
+        "llmops",
+        "mlops",
+        "model-serving",
+        "transformer",
+        "vllm"
+      ],
+      "stars": 3339,
+      "stars_delta": 6,
+      "forks": 3054,
+      "forks_delta": 0,
+      "html_url": "https://github.com/vllm-project/vllm-ascend",
+      "snapshot_at": "2026-12-16T21:13:47.739Z",
+      "purpose": {
+        "zh": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+        "en": "Community maintained hardware plugin for vLLM on Huawei Ascend"
+      },
+      "strengths": {
+        "zh": "vLLM Ascend Plugin About Ascend Documentation Support Matrix #SIG-Ascend Users Forum Weekly Meeting English 中文 --- Latest News 🔥 - [2026/12] We released the new post release v0.30.0.post2! Please follow the official guide to star…",
+        "en": "vLLM Ascend Plugin About Ascend Documentation Support Matrix #SIG-Ascend Users Forum Weekly Meeting English 中文 --- Latest News 🔥 - [2026/12] We released the new post release v0.30.0.post2! Please follow the official guide to star…"
+      },
+      "innovations": {
+        "zh": "…nd. - [2026/08] We released the new official version v0.23.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend. - [2026/05] We released the new official version v0.18.0! Please follow the official guide…",
+        "en": "…nd. - [2026/08] We released the new official version v0.23.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend. - [2026/05] We released the new official version v0.18.0! Please follow the official guide…"
+      },
+      "purpose_zh": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "purpose_en": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "strengths_zh": "vLLM Ascend Plugin About Ascend Documentation Support Matrix #SIG-Ascend Users Forum Weekly Meeting English 中文 --- Latest News 🔥 - [2026/12] We released the new post release v0.30.0.post2! Please follow the official guide to star…",
+      "strengths_en": "vLLM Ascend Plugin About Ascend Documentation Support Matrix #SIG-Ascend Users Forum Weekly Meeting English 中文 --- Latest News 🔥 - [2026/12] We released the new post release v0.30.0.post2! Please follow the official guide to star…",
+      "innovations_zh": "…nd. - [2026/08] We released the new official version v0.23.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend. - [2026/05] We released the new official version v0.18.0! Please follow the official guide…",
+      "innovations_en": "…nd. - [2026/08] We released the new official version v0.23.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend. - [2026/05] We released the new official version v0.18.0! Please follow the official guide…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 11,
-      "full_name": "openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 9403,
-      "stars_delta": 471,
-      "forks": 1211,
-      "forks_delta": 36,
-      "html_url": "https://github.com/openai/plugins",
-      "snapshot_at": "2026-12-16T08:42:08.978Z",
+      "full_name": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "topics": [
+        "containers",
+        "devsecops",
+        "docker",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "iac",
+        "infrastructure-as-code",
+        "kubernetes",
+        "misconfiguration",
+        "security",
+        "security-tools",
+        "vulnerability",
+        "vulnerability-detection",
+        "vulnerability-scanners"
+      ],
+      "stars": 40433,
+      "stars_delta": 77,
+      "forks": 1060,
+      "forks_delta": 0,
+      "html_url": "https://github.com/aquasecurity/trivy",
+      "snapshot_at": "2026-12-16T21:13:47.739Z",
       "purpose": {
-        "zh": "OpenAI Plugins",
-        "en": "OpenAI Plugins"
+        "zh": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "en": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
       },
       "strengths": {
-        "zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
-        "en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…"
+        "zh": "[![GitHub Release][release-img]][release] [![Test][test-img]][test] [![Go Report Card][go-report-img]][go-report] [![License: Apache-2.0][license-img]][license] [![GitHub Downloads][github-downloads-img]][release] ![Docker Pulls][…",
+        "en": "[![GitHub Release][release-img]][release] [![Test][test-img]][test] [![Go Report Card][go-report-img]][go-report] [![License: Apache-2.0][license-img]][license] [![GitHub Downloads][github-downloads-img]][release] ![Docker Pulls][…"
       },
       "innovations": {
-        "zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
-        "en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…"
+        "zh": "…issues, and targets where it can find those issues. Targets (what Trivy can scan): - Container Image - Filesystem - Git Repository (remote) - Virtual Machine Image - Kubernetes Scanners (what Trivy can find there): - OS packages…",
+        "en": "…issues, and targets where it can find those issues. Targets (what Trivy can scan): - Container Image - Filesystem - Git Repository (remote) - Virtual Machine Image - Kubernetes Scanners (what Trivy can find there): - OS packages…"
       },
-      "purpose_zh": "OpenAI Plugins",
-      "purpose_en": "OpenAI Plugins",
-      "strengths_zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
-      "strengths_en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
-      "innovations_zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
-      "innovations_en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
+      "purpose_zh": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "purpose_en": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "strengths_zh": "[![GitHub Release][release-img]][release] [![Test][test-img]][test] [![Go Report Card][go-report-img]][go-report] [![License: Apache-2.0][license-img]][license] [![GitHub Downloads][github-downloads-img]][release] ![Docker Pulls][…",
+      "strengths_en": "[![GitHub Release][release-img]][release] [![Test][test-img]][test] [![Go Report Card][go-report-img]][go-report] [![License: Apache-2.0][license-img]][license] [![GitHub Downloads][github-downloads-img]][release] ![Docker Pulls][…",
+      "innovations_zh": "…issues, and targets where it can find those issues. Targets (what Trivy can scan): - Container Image - Filesystem - Git Repository (remote) - Virtual Machine Image - Kubernetes Scanners (what Trivy can find there): - OS packages…",
+      "innovations_en": "…issues, and targets where it can find those issues. Targets (what Trivy can scan): - Container Image - Filesystem - Git Repository (remote) - Virtual Machine Image - Kubernetes Scanners (what Trivy can find there): - OS packages…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 12,
+      "full_name": "gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "topics": [
+        "express",
+        "expressjs",
+        "fast",
+        "fiber",
+        "flexible",
+        "framework",
+        "friendly",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "hacktoberfest2020",
+        "nodejs",
+        "performance",
+        "rest-api",
+        "web"
+      ],
+      "stars": 40634,
+      "stars_delta": 124,
+      "forks": 2294,
+      "forks_delta": 0,
+      "html_url": "https://github.com/gofiber/fiber",
+      "snapshot_at": "2026-12-16T21:13:47.739Z",
+      "purpose": {
+        "zh": "⚡️ Express inspired web framework written in Go",
+        "en": "⚡️ Express inspired web framework written in Go"
+      },
+      "strengths": {
+        "zh": "Fiber is an Express inspired web framework built on top of Fasthttp , the fastest HTTP engine for Go . Designed to ease things up for fast development with zero memory allocation and performance in mind. --- Tool Sponsors - suppor…",
+        "en": "Fiber is an Express inspired web framework built on top of Fasthttp , the fastest HTTP engine for Go . Designed to ease things up for fast development with zero memory allocation and performance in mind. --- Tool Sponsors - suppor…"
+      },
+      "innovations": {
+        "zh": "…visit the official Go download page. To start setting up your project, create a new directory for your project and navigate into it. Then, initialize your project with Go modules by executing the following command in your terminal…",
+        "en": "…visit the official Go download page. To start setting up your project, create a new directory for your project and navigate into it. Then, initialize your project with Go modules by executing the following command in your terminal…"
+      },
+      "purpose_zh": "⚡️ Express inspired web framework written in Go",
+      "purpose_en": "⚡️ Express inspired web framework written in Go",
+      "strengths_zh": "Fiber is an Express inspired web framework built on top of Fasthttp , the fastest HTTP engine for Go . Designed to ease things up for fast development with zero memory allocation and performance in mind. --- Tool Sponsors - suppor…",
+      "strengths_en": "Fiber is an Express inspired web framework built on top of Fasthttp , the fastest HTTP engine for Go . Designed to ease things up for fast development with zero memory allocation and performance in mind. --- Tool Sponsors - suppor…",
+      "innovations_zh": "…visit the official Go download page. To start setting up your project, create a new directory for your project and navigate into it. Then, initialize your project with Go modules by executing the following command in your terminal…",
+      "innovations_en": "…visit the official Go download page. To start setting up your project, create a new directory for your project and navigate into it. Then, initialize your project with Go modules by executing the following command in your terminal…",
       "insights_source": "readme-excerpt"
     }
   ]
