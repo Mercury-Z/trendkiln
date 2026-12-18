@@ -18,48 +18,16 @@
   "items": [
     {
       "rank": 1,
-      "full_name": "openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 11492,
-      "stars_delta": 329,
-      "forks": 1352,
-      "forks_delta": 20,
-      "html_url": "https://github.com/openai/plugins",
-      "snapshot_at": "2026-12-18T05:37:28.402Z",
-      "purpose": {
-        "zh": "OpenAI Plugins",
-        "en": "OpenAI Plugins"
-      },
-      "strengths": {
-        "zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
-        "en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…"
-      },
-      "innovations": {
-        "zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
-        "en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…"
-      },
-      "purpose_zh": "OpenAI Plugins",
-      "purpose_en": "OpenAI Plugins",
-      "strengths_zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
-      "strengths_en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
-      "innovations_zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
-      "innovations_en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 2,
       "full_name": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "topics": [],
-      "stars": 351122,
-      "stars_delta": 352,
-      "forks": 29770,
-      "forks_delta": 33,
+      "stars": 351527,
+      "stars_delta": 405,
+      "forks": 29808,
+      "forks_delta": 38,
       "html_url": "https://github.com/mattpocock/skills",
-      "snapshot_at": "2026-12-18T05:37:28.402Z",
+      "snapshot_at": "2026-12-18T13:00:12.585Z",
       "purpose": {
         "zh": "Skills for Real Engineers. Straight from my .agents directory.",
         "en": "Skills for Real Engineers. Straight from my .agents directory."
@@ -81,7 +49,182 @@
       "insights_source": "readme-excerpt"
     },
     {
+      "rank": 2,
+      "full_name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "launch-video",
+        "motion-design",
+        "remotion"
+      ],
+      "stars": 3372,
+      "stars_delta": 812,
+      "forks": 238,
+      "forks_delta": 0,
+      "html_url": "https://github.com/Leonxlnx/cinetic",
+      "snapshot_at": "2026-12-18T13:00:12.585Z",
+      "purpose": {
+        "zh": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "en": "Cinematic launch films and motion design from code, directed by your coding agent."
+      },
+      "strengths": {
+        "zh": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it wr…",
+        "en": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it wr…"
+      },
+      "innovations": {
+        "zh": "…ps are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio i…",
+        "en": "…ps are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio i…"
+      },
+      "purpose_zh": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "purpose_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "strengths_zh": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it wr…",
+      "strengths_en": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it wr…",
+      "innovations_zh": "…ps are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio i…",
+      "innovations_en": "…ps are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio i…",
+      "insights_source": "readme-excerpt"
+    },
+    {
       "rank": 3,
+      "full_name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 11801,
+      "stars_delta": 309,
+      "forks": 1390,
+      "forks_delta": 38,
+      "html_url": "https://github.com/openai/plugins",
+      "snapshot_at": "2026-12-18T13:00:12.585Z",
+      "purpose": {
+        "zh": "OpenAI Plugins",
+        "en": "OpenAI Plugins"
+      },
+      "strengths": {
+        "zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
+        "en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…"
+      },
+      "innovations": {
+        "zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
+        "en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…"
+      },
+      "purpose_zh": "OpenAI Plugins",
+      "purpose_en": "OpenAI Plugins",
+      "strengths_zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
+      "strengths_en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
+      "innovations_zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
+      "innovations_en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 4,
+      "full_name": "php/php-src",
+      "description": "The PHP Interpreter",
+      "language": "C",
+      "topics": [],
+      "stars": 41940,
+      "stars_delta": 17,
+      "forks": 8563,
+      "forks_delta": 0,
+      "html_url": "https://github.com/php/php-src",
+      "snapshot_at": "2026-12-18T13:00:12.585Z",
+      "purpose": {
+        "zh": "The PHP Interpreter",
+        "en": "The PHP Interpreter"
+      },
+      "strengths": {
+        "zh": "The PHP Interpreter PHP is a popular general-purpose scripting language that is especially suited to web development. Fast, flexible and pragmatic, PHP powers everything from your blog to the most popular websites in the world. PH…",
+        "en": "The PHP Interpreter PHP is a popular general-purpose scripting language that is especially suited to web development. Fast, flexible and pragmatic, PHP powers everything from your blog to the most popular websites in the world. PH…"
+      },
+      "innovations": {
+        "zh": "…packages and binaries Prebuilt packages and binaries can be used to get up and running fast with PHP. For Windows, the PHP binaries can be obtained from windows.php.net. After extracting the archive the .exe files are ready to use…",
+        "en": "…packages and binaries Prebuilt packages and binaries can be used to get up and running fast with PHP. For Windows, the PHP binaries can be obtained from windows.php.net. After extracting the archive the .exe files are ready to use…"
+      },
+      "purpose_zh": "The PHP Interpreter",
+      "purpose_en": "The PHP Interpreter",
+      "strengths_zh": "The PHP Interpreter PHP is a popular general-purpose scripting language that is especially suited to web development. Fast, flexible and pragmatic, PHP powers everything from your blog to the most popular websites in the world. PH…",
+      "strengths_en": "The PHP Interpreter PHP is a popular general-purpose scripting language that is especially suited to web development. Fast, flexible and pragmatic, PHP powers everything from your blog to the most popular websites in the world. PH…",
+      "innovations_zh": "…packages and binaries Prebuilt packages and binaries can be used to get up and running fast with PHP. For Windows, the PHP binaries can be obtained from windows.php.net. After extracting the archive the .exe files are ready to use…",
+      "innovations_en": "…packages and binaries Prebuilt packages and binaries can be used to get up and running fast with PHP. For Windows, the PHP binaries can be obtained from windows.php.net. After extracting the archive the .exe files are ready to use…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 5,
+      "full_name": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "topics": [
+        "gemini",
+        "gemini-api",
+        "skills"
+      ],
+      "stars": 6345,
+      "stars_delta": 203,
+      "forks": 661,
+      "forks_delta": 10,
+      "html_url": "https://github.com/google-gemini/gemini-skills",
+      "snapshot_at": "2026-12-18T13:00:12.585Z",
+      "purpose": {
+        "zh": "Skills for the Gemini API, SDK and model/agent interactions",
+        "en": "Skills for the Gemini API, SDK and model/agent interactions"
+      },
+      "strengths": {
+        "zh": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
+        "en": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…"
+      },
+      "innovations": {
+        "zh": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
+        "en": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…"
+      },
+      "purpose_zh": "Skills for the Gemini API, SDK and model/agent interactions",
+      "purpose_en": "Skills for the Gemini API, SDK and model/agent interactions",
+      "strengths_zh": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
+      "strengths_en": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
+      "innovations_zh": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
+      "innovations_en": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 6,
+      "full_name": "commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "topics": [
+        "advanced-driver-assistance-systems",
+        "driver-assistance-systems",
+        "robotics"
+      ],
+      "stars": 65643,
+      "stars_delta": 162,
+      "forks": 11606,
+      "forks_delta": 18,
+      "html_url": "https://github.com/commaai/openpilot",
+      "snapshot_at": "2026-12-18T13:00:12.585Z",
+      "purpose": {
+        "zh": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+      },
+      "strengths": {
+        "zh": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…",
+        "en": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…"
+      },
+      "innovations": {
+        "zh": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…",
+        "en": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…"
+      },
+      "purpose_zh": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "purpose_en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "strengths_zh": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…",
+      "strengths_en": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…",
+      "innovations_zh": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…",
+      "innovations_en": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 7,
       "full_name": "shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
@@ -107,12 +250,12 @@
         "pakistani-developer",
         "vibe-coding"
       ],
-      "stars": 72765,
-      "stars_delta": 346,
-      "forks": 7112,
-      "forks_delta": 16,
+      "stars": 73102,
+      "stars_delta": 337,
+      "forks": 7123,
+      "forks_delta": 11,
       "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "snapshot_at": "2026-12-18T05:37:28.402Z",
+      "snapshot_at": "2026-12-18T13:00:12.585Z",
       "purpose": {
         "zh": "from vibe coding to agentic engineering - practice makes claude perfect",
         "en": "from vibe coding to agentic engineering - practice makes claude perfect"
@@ -134,164 +277,133 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 4,
-      "full_name": "google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "language": "Python",
+      "rank": 8,
+      "full_name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
       "topics": [
-        "gemini",
-        "gemini-api",
-        "skills"
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
       ],
-      "stars": 6142,
-      "stars_delta": 238,
-      "forks": 651,
-      "forks_delta": 12,
-      "html_url": "https://github.com/google-gemini/gemini-skills",
-      "snapshot_at": "2026-12-18T05:37:28.402Z",
+      "stars": 340155,
+      "stars_delta": 228,
+      "forks": 30283,
+      "forks_delta": 18,
+      "html_url": "https://github.com/obra/superpowers",
+      "snapshot_at": "2026-12-18T13:00:12.585Z",
       "purpose": {
-        "zh": "Skills for the Gemini API, SDK and model/agent interactions",
-        "en": "Skills for the Gemini API, SDK and model/agent interactions"
+        "zh": "An agentic skills framework & software development methodology that works.",
+        "en": "An agentic skills framework & software development methodology that works."
       },
       "strengths": {
-        "zh": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
-        "en": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…"
+        "zh": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
+        "en": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…"
       },
       "innovations": {
-        "zh": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
-        "en": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…"
+        "zh": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
+        "en": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…"
       },
-      "purpose_zh": "Skills for the Gemini API, SDK and model/agent interactions",
-      "purpose_en": "Skills for the Gemini API, SDK and model/agent interactions",
-      "strengths_zh": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
-      "strengths_en": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
-      "innovations_zh": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
-      "innovations_en": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
+      "purpose_zh": "An agentic skills framework & software development methodology that works.",
+      "purpose_en": "An agentic skills framework & software development methodology that works.",
+      "strengths_zh": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
+      "strengths_en": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
+      "innovations_zh": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
+      "innovations_en": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 5,
-      "full_name": "danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
+      "rank": 9,
+      "full_name": "unitycatalog/unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "language": "Java",
+      "topics": [
+        "apache-iceberg",
+        "apache-spark",
+        "catalog-managed-tables",
+        "delta-lake",
+        "iceberg-rest-catalog",
+        "unity-catalog"
+      ],
+      "stars": 3811,
+      "stars_delta": 137,
+      "forks": 744,
+      "forks_delta": 0,
+      "html_url": "https://github.com/unitycatalog/unitycatalog",
+      "snapshot_at": "2026-12-18T13:00:12.585Z",
+      "purpose": {
+        "zh": "Open, Multi-modal Catalog for Data & AI",
+        "en": "Open, Multi-modal Catalog for Data & AI"
+      },
+      "strengths": {
+        "zh": "Unity Catalog: Open, Multimodal Catalog for Data, AI & Context Unity Catalog is the industry’s only universal governance and ontology platform for data, AI, and agents. - Unified catalog for data and AI - Govern, audit and secure…",
+        "en": "Unity Catalog: Open, Multimodal Catalog for Data, AI & Context Unity Catalog is the industry’s only universal governance and ontology platform for data, AI, and agents. - Unified catalog for data and AI - Govern, audit and secure…"
+      },
+      "innovations": {
+        "zh": "…I agents and people—combining curated business definitions (Pages), synced external knowledge (Snippets), Domains, RDF/OWL interchange, and a built-in MCP endpoint. - Open source API and implementation - OpenAPI spec and OSS imple…",
+        "en": "…I agents and people—combining curated business definitions (Pages), synced external knowledge (Snippets), Domains, RDF/OWL interchange, and a built-in MCP endpoint. - Open source API and implementation - OpenAPI spec and OSS imple…"
+      },
+      "purpose_zh": "Open, Multi-modal Catalog for Data & AI",
+      "purpose_en": "Open, Multi-modal Catalog for Data & AI",
+      "strengths_zh": "Unity Catalog: Open, Multimodal Catalog for Data, AI & Context Unity Catalog is the industry’s only universal governance and ontology platform for data, AI, and agents. - Unified catalog for data and AI - Govern, audit and secure…",
+      "strengths_en": "Unity Catalog: Open, Multimodal Catalog for Data, AI & Context Unity Catalog is the industry’s only universal governance and ontology platform for data, AI, and agents. - Unified catalog for data and AI - Govern, audit and secure…",
+      "innovations_zh": "…I agents and people—combining curated business definitions (Pages), synced external knowledge (Snippets), Domains, RDF/OWL interchange, and a built-in MCP endpoint. - Open source API and implementation - OpenAPI spec and OSS imple…",
+      "innovations_en": "…I agents and people—combining curated business definitions (Pages), synced external knowledge (Snippets), Domains, RDF/OWL interchange, and a built-in MCP endpoint. - Open source API and implementation - OpenAPI spec and OSS imple…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 10,
+      "full_name": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "topics": [
-        "artcraft",
+        "ai-notetaker",
+        "byok",
         "gpui",
-        "ms-teams",
-        "rust"
+        "local-first",
+        "mcp",
+        "meeting-notes",
+        "notetaking",
+        "open-source",
+        "privacy",
+        "rust",
+        "sqlite",
+        "typescript",
+        "whisper"
       ],
-      "stars": 3112,
-      "stars_delta": 78,
-      "forks": 331,
-      "forks_delta": 7,
-      "html_url": "https://github.com/danieldaeschle/rusty-teams",
-      "snapshot_at": "2026-12-18T05:37:28.402Z",
+      "stars": 10280,
+      "stars_delta": 16,
+      "forks": 875,
+      "forks_delta": 0,
+      "html_url": "https://github.com/fastrepl/anarlog",
+      "snapshot_at": "2026-12-18T13:00:12.585Z",
       "purpose": {
-        "zh": "A fast, native Microsoft Teams chat client.",
-        "en": "A fast, native Microsoft Teams chat client."
+        "zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
       },
       "strengths": {
-        "zh": "Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. Install · Features · How it works · Roadmap · Discord https://github.com/user-attachments/assets/64a73c8e-b39c-4b4b-9c9c…",
-        "en": "Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. Install · Features · How it works · Roadmap · Discord https://github.com/user-attachments/assets/64a73c8e-b39c-4b4b-9c9c…"
+        "zh": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlo…",
+        "en": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlo…"
       },
       "innovations": {
-        "zh": "…for your platform from Releases and sign in with your work account. - Works in company tenants: just sign in with your work account. Nothing to register, it uses the Teams web app your account may already use. - Starts from a loca…",
-        "en": "…for your platform from Releases and sign in with your work account. - Works in company tenants: just sign in with your work account. Nothing to register, it uses the Teams web app your account may already use. - Starts from a loca…"
+        "zh": "…ribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install Platform How to inst…",
+        "en": "…ribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install Platform How to inst…"
       },
-      "purpose_zh": "A fast, native Microsoft Teams chat client.",
-      "purpose_en": "A fast, native Microsoft Teams chat client.",
-      "strengths_zh": "Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. Install · Features · How it works · Roadmap · Discord https://github.com/user-attachments/assets/64a73c8e-b39c-4b4b-9c9c…",
-      "strengths_en": "Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. Install · Features · How it works · Roadmap · Discord https://github.com/user-attachments/assets/64a73c8e-b39c-4b4b-9c9c…",
-      "innovations_zh": "…for your platform from Releases and sign in with your work account. - Works in company tenants: just sign in with your work account. Nothing to register, it uses the Teams web app your account may already use. - Starts from a loca…",
-      "innovations_en": "…for your platform from Releases and sign in with your work account. - Works in company tenants: just sign in with your work account. Nothing to register, it uses the Teams web app your account may already use. - Starts from a loca…",
+      "purpose_zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "purpose_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "strengths_zh": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlo…",
+      "strengths_en": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlo…",
+      "innovations_zh": "…ribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install Platform How to inst…",
+      "innovations_en": "…ribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install Platform How to inst…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 6,
-      "full_name": "gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "language": "Go",
-      "topics": [
-        "express",
-        "expressjs",
-        "fast",
-        "fiber",
-        "flexible",
-        "framework",
-        "friendly",
-        "go",
-        "golang",
-        "hacktoberfest",
-        "hacktoberfest2020",
-        "nodejs",
-        "performance",
-        "rest-api",
-        "web"
-      ],
-      "stars": 41026,
-      "stars_delta": 81,
-      "forks": 2251,
-      "forks_delta": 2,
-      "html_url": "https://github.com/gofiber/fiber",
-      "snapshot_at": "2026-12-18T05:37:28.402Z",
-      "purpose": {
-        "zh": "⚡️ Express inspired web framework written in Go",
-        "en": "⚡️ Express inspired web framework written in Go"
-      },
-      "strengths": {
-        "zh": "Fiber is an Express inspired web framework built on top of Fasthttp , the fastest HTTP engine for Go . Designed to ease things up for fast development with zero memory allocation and performance in mind. --- Tool Sponsors - suppor…",
-        "en": "Fiber is an Express inspired web framework built on top of Fasthttp , the fastest HTTP engine for Go . Designed to ease things up for fast development with zero memory allocation and performance in mind. --- Tool Sponsors - suppor…"
-      },
-      "innovations": {
-        "zh": "…visit the official Go download page. To start setting up your project, create a new directory for your project and navigate into it. Then, initialize your project with Go modules by executing the following command in your terminal…",
-        "en": "…visit the official Go download page. To start setting up your project, create a new directory for your project and navigate into it. Then, initialize your project with Go modules by executing the following command in your terminal…"
-      },
-      "purpose_zh": "⚡️ Express inspired web framework written in Go",
-      "purpose_en": "⚡️ Express inspired web framework written in Go",
-      "strengths_zh": "Fiber is an Express inspired web framework built on top of Fasthttp , the fastest HTTP engine for Go . Designed to ease things up for fast development with zero memory allocation and performance in mind. --- Tool Sponsors - suppor…",
-      "strengths_en": "Fiber is an Express inspired web framework built on top of Fasthttp , the fastest HTTP engine for Go . Designed to ease things up for fast development with zero memory allocation and performance in mind. --- Tool Sponsors - suppor…",
-      "innovations_zh": "…visit the official Go download page. To start setting up your project, create a new directory for your project and navigate into it. Then, initialize your project with Go modules by executing the following command in your terminal…",
-      "innovations_en": "…visit the official Go download page. To start setting up your project, create a new directory for your project and navigate into it. Then, initialize your project with Go modules by executing the following command in your terminal…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 7,
-      "full_name": "commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "language": "Python",
-      "topics": [
-        "advanced-driver-assistance-systems",
-        "driver-assistance-systems",
-        "robotics"
-      ],
-      "stars": 65481,
-      "stars_delta": 222,
-      "forks": 11588,
-      "forks_delta": 15,
-      "html_url": "https://github.com/commaai/openpilot",
-      "snapshot_at": "2026-12-18T05:37:28.402Z",
-      "purpose": {
-        "zh": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-        "en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
-      },
-      "strengths": {
-        "zh": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…",
-        "en": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…"
-      },
-      "innovations": {
-        "zh": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…",
-        "en": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…"
-      },
-      "purpose_zh": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "purpose_en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "strengths_zh": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…",
-      "strengths_en": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…",
-      "innovations_zh": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…",
-      "innovations_en": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 8,
+      "rank": 11,
       "full_name": "aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
@@ -312,12 +424,12 @@
         "vulnerability-detection",
         "vulnerability-scanners"
       ],
-      "stars": 40886,
-      "stars_delta": 100,
-      "forks": 1083,
-      "forks_delta": 4,
+      "stars": 40983,
+      "stars_delta": 97,
+      "forks": 1085,
+      "forks_delta": 2,
       "html_url": "https://github.com/aquasecurity/trivy",
-      "snapshot_at": "2026-12-18T05:37:28.402Z",
+      "snapshot_at": "2026-12-18T13:00:12.585Z",
       "purpose": {
         "zh": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
         "en": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
@@ -339,130 +451,90 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 9,
-      "full_name": "Zaneris/passenger",
-      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "language": "C#",
-      "topics": [
-        "avalonia",
-        "csharp",
-        "debugger",
-        "dotnet",
-        "ide",
-        "mcp",
-        "profiler",
-        "roslyn"
-      ],
-      "stars": 2205,
-      "stars_delta": 62,
-      "forks": 155,
-      "forks_delta": 4,
-      "html_url": "https://github.com/Zaneris/passenger",
-      "snapshot_at": "2026-12-18T05:37:28.402Z",
-      "purpose": {
-        "zh": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-        "en": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
-      },
-      "strengths": {
-        "zh": "Passenger Debugger, profiler and Hot Reload, built in. The free IDE for C# and .NET: step back from any stop through what led to it, read every line's values, change the code while it runs, see where the time and memory go, query…",
-        "en": "Passenger Debugger, profiler and Hot Reload, built in. The free IDE for C# and .NET: step back from any stop through what led to it, read every line's values, change the code while it runs, see where the time and memory go, query…"
-      },
-      "innovations": {
-        "zh": "…t on .NET 11, it reads C# 15 and steps runtime async as written (.NET 11). Free and open source under MIT, for Windows, macOS and Linux (installing), in English and ten more languages (your language). Website • Download • What's n…",
-        "en": "…t on .NET 11, it reads C# 15 and steps runtime async as written (.NET 11). Free and open source under MIT, for Windows, macOS and Linux (installing), in English and ten more languages (your language). Website • Download • What's n…"
-      },
-      "purpose_zh": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "purpose_en": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "strengths_zh": "Passenger Debugger, profiler and Hot Reload, built in. The free IDE for C# and .NET: step back from any stop through what led to it, read every line's values, change the code while it runs, see where the time and memory go, query…",
-      "strengths_en": "Passenger Debugger, profiler and Hot Reload, built in. The free IDE for C# and .NET: step back from any stop through what led to it, read every line's values, change the code while it runs, see where the time and memory go, query…",
-      "innovations_zh": "…t on .NET 11, it reads C# 15 and steps runtime async as written (.NET 11). Free and open source under MIT, for Windows, macOS and Linux (installing), in English and ten more languages (your language). Website • Download • What's n…",
-      "innovations_en": "…t on .NET 11, it reads C# 15 and steps runtime async as written (.NET 11). Free and open source under MIT, for Windows, macOS and Linux (installing), in English and ten more languages (your language). Website • Download • What's n…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 10,
-      "full_name": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "rank": 12,
+      "full_name": "vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "language": "Python",
       "topics": [
-        "agent",
-        "ai",
-        "ai-penetration-testing",
-        "autonomous-exploit-testing",
-        "cybersecurity",
-        "generative-ai",
-        "hacking",
-        "langchain",
-        "langgraph",
+        "inference",
         "llm",
-        "pentest",
-        "pentesting"
+        "llm-serving",
+        "llmops",
+        "mlops",
+        "model-serving",
+        "transformer",
+        "vllm"
       ],
-      "stars": 19386,
-      "stars_delta": 307,
-      "forks": 3264,
-      "forks_delta": 25,
-      "html_url": "https://github.com/BitterSecurity/Decepticon",
-      "snapshot_at": "2026-12-18T05:37:28.402Z",
+      "stars": 3472,
+      "stars_delta": 136,
+      "forks": 3079,
+      "forks_delta": 0,
+      "html_url": "https://github.com/vllm-project/vllm-ascend",
+      "snapshot_at": "2026-12-18T13:00:12.585Z",
       "purpose": {
-        "zh": "Autonomous Hacking Agent for Red Team",
-        "en": "Autonomous Hacking Agent for Red Team"
+        "zh": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+        "en": "Community maintained hardware plugin for vLLM on Huawei Ascend"
       },
       "strengths": {
-        "zh": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
-        "en": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…"
+        "zh": "vLLM Ascend Plugin About Ascend Documentation Support Matrix #SIG-Ascend Users Forum Weekly Meeting English 中文 --- Latest News 🔥 - [2026/12] We released the new post release v0.30.0.post2! Please follow the official guide to star…",
+        "en": "vLLM Ascend Plugin About Ascend Documentation Support Matrix #SIG-Ascend Users Forum Weekly Meeting English 中文 --- Latest News 🔥 - [2026/12] We released the new post release v0.30.0.post2! Please follow the official guide to star…"
       },
       "innovations": {
-        "zh": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
-        "en": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…"
+        "zh": "…nd. - [2026/08] We released the new official version v0.23.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend. - [2026/05] We released the new official version v0.18.0! Please follow the official guide…",
+        "en": "…nd. - [2026/08] We released the new official version v0.23.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend. - [2026/05] We released the new official version v0.18.0! Please follow the official guide…"
       },
-      "purpose_zh": "Autonomous Hacking Agent for Red Team",
-      "purpose_en": "Autonomous Hacking Agent for Red Team",
-      "strengths_zh": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
-      "strengths_en": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
-      "innovations_zh": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
-      "innovations_en": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
+      "purpose_zh": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "purpose_en": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "strengths_zh": "vLLM Ascend Plugin About Ascend Documentation Support Matrix #SIG-Ascend Users Forum Weekly Meeting English 中文 --- Latest News 🔥 - [2026/12] We released the new post release v0.30.0.post2! Please follow the official guide to star…",
+      "strengths_en": "vLLM Ascend Plugin About Ascend Documentation Support Matrix #SIG-Ascend Users Forum Weekly Meeting English 中文 --- Latest News 🔥 - [2026/12] We released the new post release v0.30.0.post2! Please follow the official guide to star…",
+      "innovations_zh": "…nd. - [2026/08] We released the new official version v0.23.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend. - [2026/05] We released the new official version v0.18.0! Please follow the official guide…",
+      "innovations_en": "…nd. - [2026/08] We released the new official version v0.23.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend. - [2026/05] We released the new official version v0.18.0! Please follow the official guide…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 11,
-      "full_name": "obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
+      "rank": 13,
+      "full_name": "NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "language": "Python",
       "topics": [
-        "ai",
-        "brainstorming",
-        "coding",
-        "obra",
-        "sdlc",
-        "skills",
-        "subagent-driven-development",
-        "superpowers"
+        "cfd",
+        "deep-learning",
+        "machine-learning",
+        "nvidia-gpu",
+        "nvidia-warp",
+        "pde",
+        "physics",
+        "physics-ai",
+        "pytorch",
+        "scientific-machine-learning",
+        "sciml",
+        "structural-engineering",
+        "weather"
       ],
-      "stars": 339927,
-      "stars_delta": 180,
-      "forks": 30265,
-      "forks_delta": 11,
-      "html_url": "https://github.com/obra/superpowers",
-      "snapshot_at": "2026-12-18T05:37:28.402Z",
+      "stars": 3664,
+      "stars_delta": 37,
+      "forks": 886,
+      "forks_delta": 0,
+      "html_url": "https://github.com/NVIDIA/physicsnemo",
+      "snapshot_at": "2026-12-18T13:00:12.585Z",
       "purpose": {
-        "zh": "An agentic skills framework & software development methodology that works.",
-        "en": "An agentic skills framework & software development methodology that works."
+        "zh": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+        "en": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
       },
       "strengths": {
-        "zh": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
-        "en": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…"
+        "zh": "NVIDIA PhysicsNeMo Build, train, and scale physics AI models with PyTorch. Documentation · Examples · Models · Blog · Discussions · Contributing NVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning (…",
+        "en": "NVIDIA PhysicsNeMo Build, train, and scale physics AI models with PyTorch. Documentation · Examples · Models · Blog · Discussions · Contributing NVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning (…"
       },
       "innovations": {
-        "zh": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
-        "en": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…"
+        "zh": "…, a basic install, optional features, or source setup, refer to installation options. PhysicsNeMo in Action Aerodynamics Weather Forecasting Unified external aerodynamics : train and compare current surface and volume models Storm…",
+        "en": "…, a basic install, optional features, or source setup, refer to installation options. PhysicsNeMo in Action Aerodynamics Weather Forecasting Unified external aerodynamics : train and compare current surface and volume models Storm…"
       },
-      "purpose_zh": "An agentic skills framework & software development methodology that works.",
-      "purpose_en": "An agentic skills framework & software development methodology that works.",
-      "strengths_zh": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
-      "strengths_en": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
-      "innovations_zh": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
-      "innovations_en": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
+      "purpose_zh": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "purpose_en": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "strengths_zh": "NVIDIA PhysicsNeMo Build, train, and scale physics AI models with PyTorch. Documentation · Examples · Models · Blog · Discussions · Contributing NVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning (…",
+      "strengths_en": "NVIDIA PhysicsNeMo Build, train, and scale physics AI models with PyTorch. Documentation · Examples · Models · Blog · Discussions · Contributing NVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning (…",
+      "innovations_zh": "…, a basic install, optional features, or source setup, refer to installation options. PhysicsNeMo in Action Aerodynamics Weather Forecasting Unified external aerodynamics : train and compare current surface and volume models Storm…",
+      "innovations_en": "…, a basic install, optional features, or source setup, refer to installation options. PhysicsNeMo in Action Aerodynamics Weather Forecasting Unified external aerodynamics : train and compare current surface and volume models Storm…",
       "insights_source": "readme-excerpt"
     }
   ]

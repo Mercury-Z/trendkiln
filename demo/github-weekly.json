@@ -35,12 +35,12 @@
         "pentest",
         "pentesting"
       ],
-      "stars": 19386,
-      "stars_delta": 307,
-      "forks": 3264,
-      "forks_delta": 25,
+      "stars": 19673,
+      "stars_delta": 287,
+      "forks": 3306,
+      "forks_delta": 42,
       "html_url": "https://github.com/BitterSecurity/Decepticon",
-      "snapshot_at": "2026-12-18T05:37:30.490Z",
+      "snapshot_at": "2026-12-18T13:00:15.514Z",
       "purpose": {
         "zh": "Autonomous Hacking Agent for Red Team",
         "en": "Autonomous Hacking Agent for Red Team"
@@ -67,12 +67,12 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "topics": [],
-      "stars": 19440,
-      "stars_delta": 223,
-      "forks": 1989,
+      "stars": 19722,
+      "stars_delta": 282,
+      "forks": 2010,
       "forks_delta": 21,
       "html_url": "https://github.com/twobirdsfly/Hentai-Park",
-      "snapshot_at": "2026-12-18T05:37:30.490Z",
+      "snapshot_at": "2026-12-18T13:00:15.514Z",
       "purpose": {
         "zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "en": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
@@ -120,12 +120,12 @@
         "skills",
         "zed-extension"
       ],
-      "stars": 42212,
-      "stars_delta": 101,
-      "forks": 2782,
-      "forks_delta": 7,
+      "stars": 42374,
+      "stars_delta": 162,
+      "forks": 2791,
+      "forks_delta": 9,
       "html_url": "https://github.com/mksglu/context-mode",
-      "snapshot_at": "2026-12-18T05:37:30.490Z",
+      "snapshot_at": "2026-12-18T13:00:15.514Z",
       "purpose": {
         "zh": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
@@ -148,6 +148,38 @@
     },
     {
       "rank": 4,
+      "full_name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 11801,
+      "stars_delta": 309,
+      "forks": 1390,
+      "forks_delta": 38,
+      "html_url": "https://github.com/openai/plugins",
+      "snapshot_at": "2026-12-18T13:00:15.514Z",
+      "purpose": {
+        "zh": "OpenAI Plugins",
+        "en": "OpenAI Plugins"
+      },
+      "strengths": {
+        "zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
+        "en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…"
+      },
+      "innovations": {
+        "zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
+        "en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…"
+      },
+      "purpose_zh": "OpenAI Plugins",
+      "purpose_en": "OpenAI Plugins",
+      "strengths_zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
+      "strengths_en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
+      "innovations_zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
+      "innovations_en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 5,
       "full_name": "langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
@@ -173,12 +205,12 @@
         "telegram",
         "wechat"
       ],
-      "stars": 25646,
-      "stars_delta": 73,
-      "forks": 2384,
-      "forks_delta": 16,
+      "stars": 25750,
+      "stars_delta": 104,
+      "forks": 2393,
+      "forks_delta": 9,
       "html_url": "https://github.com/langbot-app/LangBot",
-      "snapshot_at": "2026-12-18T05:37:30.490Z",
+      "snapshot_at": "2026-12-18T13:00:15.514Z",
       "purpose": {
         "zh": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
         "en": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow"
@@ -200,195 +232,90 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 5,
-      "full_name": "magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "topics": [],
-      "stars": 21873,
-      "stars_delta": 146,
-      "forks": 1800,
-      "forks_delta": 12,
-      "html_url": "https://github.com/magnitudedev/magnitude",
-      "snapshot_at": "2026-12-18T05:37:30.490Z",
-      "purpose": {
-        "zh": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-        "en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
-      },
-      "strengths": {
-        "zh": "Magnitude Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVI…",
-        "en": "Magnitude Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVI…"
-      },
-      "innovations": {
-        "zh": "…agnitude community. Star this repo! Get started Download the installer: - macOS: Apple silicon · Intel - Windows: x64 - Linux x64: .deb · .rpm · .pkg.tar.zst - Linux ARM64: .deb · .rpm Setting up a server? Install the CLI only: Fo…",
-        "en": "…agnitude community. Star this repo! Get started Download the installer: - macOS: Apple silicon · Intel - Windows: x64 - Linux x64: .deb · .rpm · .pkg.tar.zst - Linux ARM64: .deb · .rpm Setting up a server? Install the CLI only: Fo…"
-      },
-      "purpose_zh": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "purpose_en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "strengths_zh": "Magnitude Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVI…",
-      "strengths_en": "Magnitude Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVI…",
-      "innovations_zh": "…agnitude community. Star this repo! Get started Download the installer: - macOS: Apple silicon · Intel - Windows: x64 - Linux x64: .deb · .rpm · .pkg.tar.zst - Linux ARM64: .deb · .rpm Setting up a server? Install the CLI only: Fo…",
-      "innovations_en": "…agnitude community. Star this repo! Get started Download the installer: - macOS: Apple silicon · Intel - Windows: x64 - Linux x64: .deb · .rpm · .pkg.tar.zst - Linux ARM64: .deb · .rpm Setting up a server? Install the CLI only: Fo…",
-      "insights_source": "readme-excerpt"
-    },
-    {
       "rank": 6,
-      "full_name": "koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
+      "full_name": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
       "topics": [
-        "agent",
-        "ai",
-        "dashboard",
-        "gemini-cli-extension",
-        "geopolitics",
-        "mcp",
-        "mcp-server",
-        "monitoring",
-        "news",
-        "opensource",
-        "osint",
-        "palantir",
-        "situation"
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
       ],
-      "stars": 95468,
-      "stars_delta": 67,
-      "forks": 14624,
-      "forks_delta": 10,
-      "html_url": "https://github.com/koala73/worldmonitor",
-      "snapshot_at": "2026-12-18T05:37:30.490Z",
+      "stars": 25486,
+      "stars_delta": 11560,
+      "forks": 863,
+      "forks_delta": 0,
+      "html_url": "https://github.com/Ray-lea/Argus",
+      "snapshot_at": "2026-12-18T13:00:15.514Z",
       "purpose": {
-        "zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-        "en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+        "zh": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+        "en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
       },
       "strengths": {
-        "zh": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
-        "en": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…"
+        "zh": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…",
+        "en": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…"
       },
       "innovations": {
-        "zh": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
-        "en": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…"
+        "zh": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…",
+        "en": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…"
       },
-      "purpose_zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "purpose_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "strengths_zh": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
-      "strengths_en": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
-      "innovations_zh": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
-      "innovations_en": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
+      "purpose_zh": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "purpose_en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "strengths_zh": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…",
+      "strengths_en": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…",
+      "innovations_zh": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…",
+      "innovations_en": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 7,
-      "full_name": "openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 11492,
-      "stars_delta": 329,
-      "forks": 1352,
-      "forks_delta": 20,
-      "html_url": "https://github.com/openai/plugins",
-      "snapshot_at": "2026-12-18T05:37:30.490Z",
+      "full_name": "zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "topics": [
+        "cross-platform",
+        "desktop",
+        "framework",
+        "gpu",
+        "gpu-acceleration",
+        "gpui",
+        "gui",
+        "mobile",
+        "rust",
+        "web"
+      ],
+      "stars": 7675,
+      "stars_delta": 3244,
+      "forks": 336,
+      "forks_delta": 0,
+      "html_url": "https://github.com/zed-industries/gpui",
+      "snapshot_at": "2026-12-18T13:00:15.514Z",
       "purpose": {
-        "zh": "OpenAI Plugins",
-        "en": "OpenAI Plugins"
+        "zh": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
       },
       "strengths": {
-        "zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
-        "en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…"
+        "zh": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and FreeBSD, and in the browser via WebAssembly. iOS support is experimental. GPUI i…",
+        "en": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and FreeBSD, and in the browser via WebAssembly. iOS support is experimental. GPUI i…"
       },
       "innovations": {
-        "zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
-        "en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…"
+        "zh": "…ersion: GPUI makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Multithreaded web builds, the default on web, require nightly Rust. Design Goals Fast: Dra…",
+        "en": "…ersion: GPUI makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Multithreaded web builds, the default on web, require nightly Rust. Design Goals Fast: Dra…"
       },
-      "purpose_zh": "OpenAI Plugins",
-      "purpose_en": "OpenAI Plugins",
-      "strengths_zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
-      "strengths_en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
-      "innovations_zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
-      "innovations_en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
+      "purpose_zh": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "purpose_en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "strengths_zh": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and FreeBSD, and in the browser via WebAssembly. iOS support is experimental. GPUI i…",
+      "strengths_en": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and FreeBSD, and in the browser via WebAssembly. iOS support is experimental. GPUI i…",
+      "innovations_zh": "…ersion: GPUI makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Multithreaded web builds, the default on web, require nightly Rust. Design Goals Fast: Dra…",
+      "innovations_en": "…ersion: GPUI makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Multithreaded web builds, the default on web, require nightly Rust. Design Goals Fast: Dra…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 8,
-      "full_name": "MiniMax-AI/minimax-code",
-      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "language": "TypeScript",
-      "topics": [
-        "coding-agents",
-        "harness",
-        "minimax"
-      ],
-      "stars": 3785,
-      "stars_delta": 26,
-      "forks": 442,
-      "forks_delta": 1,
-      "html_url": "https://github.com/MiniMax-AI/minimax-code",
-      "snapshot_at": "2026-12-18T05:37:30.490Z",
-      "purpose": {
-        "zh": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-        "en": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints"
-      },
-      "strengths": {
-        "zh": "MiniMax Code Open-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript &amp; Python SDKs, ACP server, and the Bunny multi-workline coordinator. Download MCode · Install CLI · Technical Report ·…",
-        "en": "MiniMax Code Open-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript &amp; Python SDKs, ACP server, and the Bunny multi-workline coordinator. Download MCode · Install CLI · Technical Report ·…"
-      },
-      "innovations": {
-        "zh": "…an in-process agentic runtime. Use it with a MiniMax account / Token Plan or bring your own API key across OpenAI, Anthropic, and Google Gemini protocols—from an interactive terminal, CI pipelines, Node.js and Python applications…",
-        "en": "…an in-process agentic runtime. Use it with a MiniMax account / Token Plan or bring your own API key across OpenAI, Anthropic, and Google Gemini protocols—from an interactive terminal, CI pipelines, Node.js and Python applications…"
-      },
-      "purpose_zh": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "purpose_en": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "strengths_zh": "MiniMax Code Open-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript &amp; Python SDKs, ACP server, and the Bunny multi-workline coordinator. Download MCode · Install CLI · Technical Report ·…",
-      "strengths_en": "MiniMax Code Open-source agentic coding harness and local runtime — terminal TUI, headless CLI, TypeScript &amp; Python SDKs, ACP server, and the Bunny multi-workline coordinator. Download MCode · Install CLI · Technical Report ·…",
-      "innovations_zh": "…an in-process agentic runtime. Use it with a MiniMax account / Token Plan or bring your own API key across OpenAI, Anthropic, and Google Gemini protocols—from an interactive terminal, CI pipelines, Node.js and Python applications…",
-      "innovations_en": "…an in-process agentic runtime. Use it with a MiniMax account / Token Plan or bring your own API key across OpenAI, Anthropic, and Google Gemini protocols—from an interactive terminal, CI pipelines, Node.js and Python applications…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 9,
-      "full_name": "KKKKhazix/khazix-skills",
-      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude",
-        "claude-code",
-        "codex",
-        "developer-tools",
-        "llm",
-        "skills",
-        "vibe-coding"
-      ],
-      "stars": 24154,
-      "stars_delta": 58,
-      "forks": 2505,
-      "forks_delta": 2,
-      "html_url": "https://github.com/KKKKhazix/khazix-skills",
-      "snapshot_at": "2026-12-18T05:37:30.490Z",
-      "purpose": {
-        "zh": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-        "en": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents"
-      },
-      "strengths": {
-        "zh": "中文 · English 🧰 Khazix Skills 我自己每天在用的一些 AI Skill，都开源在这里 都是在自己项目里跑通了一段时间，确实省事，才搬出来开源的。没什么花活，就是几个挺实用的东西。 这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 Agent Skills 开放标准。Claude Code、Codex、Qoder、Kimi Code、iFlow、CodeBuddy、Cursor 等 40+ 支持该标准的 A…",
-        "en": "中文 · English 🧰 Khazix Skills 我自己每天在用的一些 AI Skill，都开源在这里 都是在自己项目里跑通了一段时间，确实省事，才搬出来开源的。没什么花活，就是几个挺实用的东西。 这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 Agent Skills 开放标准。Claude Code、Codex、Qoder、Kimi Code、iFlow、CodeBuddy、Cursor 等 40+ 支持该标准的 A…"
-      },
-      "innovations": {
-        "zh": "…storage-analyzer（清理垃圾） 一句话扫描 Mac / Windows / Linux 整机磁盘，三色分级给清理决策，网页上一键移废纸篓 公众号文章 🔥 aihot（AI HOT 资讯查询） 让 Agent 用一句话拿到 aihot.news 每天的 AI HOT 日报和全部 AI 动态，无需 API Key aihot.news 🧹 neat-freak（洁癖） 干完活跑一下 /neat，自动对齐项目文档、CLAUDE.md、Agent…",
-        "en": "…storage-analyzer（清理垃圾） 一句话扫描 Mac / Windows / Linux 整机磁盘，三色分级给清理决策，网页上一键移废纸篓 公众号文章 🔥 aihot（AI HOT 资讯查询） 让 Agent 用一句话拿到 aihot.news 每天的 AI HOT 日报和全部 AI 动态，无需 API Key aihot.news 🧹 neat-freak（洁癖） 干完活跑一下 /neat，自动对齐项目文档、CLAUDE.md、Agent…"
-      },
-      "purpose_zh": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-      "purpose_en": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-      "strengths_zh": "中文 · English 🧰 Khazix Skills 我自己每天在用的一些 AI Skill，都开源在这里 都是在自己项目里跑通了一段时间，确实省事，才搬出来开源的。没什么花活，就是几个挺实用的东西。 这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 Agent Skills 开放标准。Claude Code、Codex、Qoder、Kimi Code、iFlow、CodeBuddy、Cursor 等 40+ 支持该标准的 A…",
-      "strengths_en": "中文 · English 🧰 Khazix Skills 我自己每天在用的一些 AI Skill，都开源在这里 都是在自己项目里跑通了一段时间，确实省事，才搬出来开源的。没什么花活，就是几个挺实用的东西。 这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 Agent Skills 开放标准。Claude Code、Codex、Qoder、Kimi Code、iFlow、CodeBuddy、Cursor 等 40+ 支持该标准的 A…",
-      "innovations_zh": "…storage-analyzer（清理垃圾） 一句话扫描 Mac / Windows / Linux 整机磁盘，三色分级给清理决策，网页上一键移废纸篓 公众号文章 🔥 aihot（AI HOT 资讯查询） 让 Agent 用一句话拿到 aihot.news 每天的 AI HOT 日报和全部 AI 动态，无需 API Key aihot.news 🧹 neat-freak（洁癖） 干完活跑一下 /neat，自动对齐项目文档、CLAUDE.md、Agent…",
-      "innovations_en": "…storage-analyzer（清理垃圾） 一句话扫描 Mac / Windows / Linux 整机磁盘，三色分级给清理决策，网页上一键移废纸篓 公众号文章 🔥 aihot（AI HOT 资讯查询） 让 Agent 用一句话拿到 aihot.news 每天的 AI HOT 日报和全部 AI 动态，无需 API Key aihot.news 🧹 neat-freak（洁癖） 干完活跑一下 /neat，自动对齐项目文档、CLAUDE.md、Agent…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 10,
       "full_name": "shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
@@ -414,12 +341,12 @@
         "pakistani-developer",
         "vibe-coding"
       ],
-      "stars": 72765,
-      "stars_delta": 346,
-      "forks": 7112,
-      "forks_delta": 16,
+      "stars": 73102,
+      "stars_delta": 337,
+      "forks": 7123,
+      "forks_delta": 11,
       "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "snapshot_at": "2026-12-18T05:37:30.490Z",
+      "snapshot_at": "2026-12-18T13:00:15.514Z",
       "purpose": {
         "zh": "from vibe coding to agentic engineering - practice makes claude perfect",
         "en": "from vibe coding to agentic engineering - practice makes claude perfect"
@@ -441,7 +368,117 @@
       "insights_source": "readme-excerpt"
     },
     {
+      "rank": 9,
+      "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "",
+      "language": "Lua",
+      "topics": [],
+      "stars": 2324,
+      "stars_delta": 307,
+      "forks": 646,
+      "forks_delta": 0,
+      "html_url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "snapshot_at": "2026-12-18T13:00:15.514Z",
+      "purpose": {
+        "zh": "",
+        "en": ""
+      },
+      "strengths": {
+        "zh": "Path of Building 2 Community Welcome to Path of Building 2, an offline build planner for Path of Exile 2! Download Head over to the Releases page to download the install wizard or portable zip. Features Comprehensive offence + def…",
+        "en": "Path of Building 2 Community Welcome to Path of Building 2, an offline build planner for Path of Exile 2! Download Head over to the Releases page to download the install wizard or portable zip. Features Comprehensive offence + def…"
+      },
+      "innovations": {
+        "zh": "…e, to estimate your effective DPS Also calculates life/mana reservations Shows a summary of character stats in the side bar, as well as a detailed calculations breakdown tab which can show you how the stats were derived Supports a…",
+        "en": "…e, to estimate your effective DPS Also calculates life/mana reservations Shows a summary of character stats in the side bar, as well as a detailed calculations breakdown tab which can show you how the stats were derived Supports a…"
+      },
+      "purpose_zh": "",
+      "purpose_en": "",
+      "strengths_zh": "Path of Building 2 Community Welcome to Path of Building 2, an offline build planner for Path of Exile 2! Download Head over to the Releases page to download the install wizard or portable zip. Features Comprehensive offence + def…",
+      "strengths_en": "Path of Building 2 Community Welcome to Path of Building 2, an offline build planner for Path of Exile 2! Download Head over to the Releases page to download the install wizard or portable zip. Features Comprehensive offence + def…",
+      "innovations_zh": "…e, to estimate your effective DPS Also calculates life/mana reservations Shows a summary of character stats in the side bar, as well as a detailed calculations breakdown tab which can show you how the stats were derived Supports a…",
+      "innovations_en": "…e, to estimate your effective DPS Also calculates life/mana reservations Shows a summary of character stats in the side bar, as well as a detailed calculations breakdown tab which can show you how the stats were derived Supports a…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 10,
+      "full_name": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 22073,
+      "stars_delta": 200,
+      "forks": 1825,
+      "forks_delta": 25,
+      "html_url": "https://github.com/magnitudedev/magnitude",
+      "snapshot_at": "2026-12-18T13:00:15.514Z",
+      "purpose": {
+        "zh": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+      },
+      "strengths": {
+        "zh": "Magnitude Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVI…",
+        "en": "Magnitude Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVI…"
+      },
+      "innovations": {
+        "zh": "…agnitude community. Star this repo! Get started Download the installer: - macOS: Apple silicon · Intel - Windows: x64 - Linux x64: .deb · .rpm · .pkg.tar.zst - Linux ARM64: .deb · .rpm Setting up a server? Install the CLI only: Fo…",
+        "en": "…agnitude community. Star this repo! Get started Download the installer: - macOS: Apple silicon · Intel - Windows: x64 - Linux x64: .deb · .rpm · .pkg.tar.zst - Linux ARM64: .deb · .rpm Setting up a server? Install the CLI only: Fo…"
+      },
+      "purpose_zh": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "purpose_en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "strengths_zh": "Magnitude Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVI…",
+      "strengths_en": "Magnitude Run powerful open models on the hardware you already own Magnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVI…",
+      "innovations_zh": "…agnitude community. Star this repo! Get started Download the installer: - macOS: Apple silicon · Intel - Windows: x64 - Linux x64: .deb · .rpm · .pkg.tar.zst - Linux ARM64: .deb · .rpm Setting up a server? Install the CLI only: Fo…",
+      "innovations_en": "…agnitude community. Star this repo! Get started Download the installer: - macOS: Apple silicon · Intel - Windows: x64 - Linux x64: .deb · .rpm · .pkg.tar.zst - Linux ARM64: .deb · .rpm Setting up a server? Install the CLI only: Fo…",
+      "insights_source": "readme-excerpt"
+    },
+    {
       "rank": 11,
+      "full_name": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "ai",
+        "dashboard",
+        "gemini-cli-extension",
+        "geopolitics",
+        "mcp",
+        "mcp-server",
+        "monitoring",
+        "news",
+        "opensource",
+        "osint",
+        "palantir",
+        "situation"
+      ],
+      "stars": 95529,
+      "stars_delta": 61,
+      "forks": 14629,
+      "forks_delta": 5,
+      "html_url": "https://github.com/koala73/worldmonitor",
+      "snapshot_at": "2026-12-18T13:00:15.514Z",
+      "purpose": {
+        "zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+      },
+      "strengths": {
+        "zh": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
+        "en": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…"
+      },
+      "innovations": {
+        "zh": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
+        "en": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…"
+      },
+      "purpose_zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "purpose_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "strengths_zh": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
+      "strengths_en": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
+      "innovations_zh": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
+      "innovations_en": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 12,
       "full_name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
@@ -460,12 +497,12 @@
         "nous-research",
         "openai"
       ],
-      "stars": 274001,
-      "stars_delta": 83,
-      "forks": 62566,
-      "forks_delta": 29,
+      "stars": 274113,
+      "stars_delta": 112,
+      "forks": 62603,
+      "forks_delta": 37,
       "html_url": "https://github.com/NousResearch/hermes-agent",
-      "snapshot_at": "2026-12-18T05:37:30.490Z",
+      "snapshot_at": "2026-12-18T13:00:15.514Z",
       "purpose": {
         "zh": "The agent that grows with you",
         "en": "The agent that grows with you"
@@ -487,17 +524,88 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 12,
+      "rank": 13,
+      "full_name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "launch-video",
+        "motion-design",
+        "remotion"
+      ],
+      "stars": 3372,
+      "stars_delta": 1093,
+      "forks": 238,
+      "forks_delta": 0,
+      "html_url": "https://github.com/Leonxlnx/cinetic",
+      "snapshot_at": "2026-12-18T13:00:15.514Z",
+      "purpose": {
+        "zh": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "en": "Cinematic launch films and motion design from code, directed by your coding agent."
+      },
+      "strengths": {
+        "zh": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it wr…",
+        "en": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it wr…"
+      },
+      "innovations": {
+        "zh": "…ps are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio i…",
+        "en": "…ps are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio i…"
+      },
+      "purpose_zh": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "purpose_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "strengths_zh": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it wr…",
+      "strengths_en": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it wr…",
+      "innovations_zh": "…ps are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio i…",
+      "innovations_en": "…ps are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio i…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 14,
+      "full_name": "shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "topics": [],
+      "stars": 50090,
+      "stars_delta": 1358,
+      "forks": 8225,
+      "forks_delta": 0,
+      "html_url": "https://github.com/shiyu-coder/Kronos",
+      "snapshot_at": "2026-12-18T13:00:15.514Z",
+      "purpose": {
+        "zh": "Kronos: A Foundation Model for the Language of Financial Markets",
+        "en": "Kronos: A Foundation Model for the Language of Financial Markets"
+      },
+      "strengths": {
+        "zh": "Kronos: A Foundation Model for the Language of Financial Markets Deutsch Español Français 日本語 한국어 Português Русский 中文 Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from ove…",
+        "en": "Kronos: A Foundation Model for the Language of Financial Markets Deutsch Español Français 日本語 한국어 Português Русский 中文 Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from ove…"
+      },
+      "innovations": {
+        "zh": "…t Kronos to your own tasks. 🚩 [2025.08.02] Our paper is now available on arXiv! 📜 Introduction Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequenc…",
+        "en": "…t Kronos to your own tasks. 🚩 [2025.08.02] Our paper is now available on arXiv! 📜 Introduction Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequenc…"
+      },
+      "purpose_zh": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "purpose_en": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "strengths_zh": "Kronos: A Foundation Model for the Language of Financial Markets Deutsch Español Français 日本語 한국어 Português Русский 中文 Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from ove…",
+      "strengths_en": "Kronos: A Foundation Model for the Language of Financial Markets Deutsch Español Français 日本語 한국어 Português Русский 中文 Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from ove…",
+      "innovations_zh": "…t Kronos to your own tasks. 🚩 [2025.08.02] Our paper is now available on arXiv! 📜 Introduction Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequenc…",
+      "innovations_en": "…t Kronos to your own tasks. 🚩 [2025.08.02] Our paper is now available on arXiv! 📜 Introduction Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequenc…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 15,
       "full_name": "jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "topics": [],
-      "stars": 8087,
-      "stars_delta": 87,
-      "forks": 1297,
-      "forks_delta": 18,
+      "stars": 8193,
+      "stars_delta": 106,
+      "forks": 1311,
+      "forks_delta": 14,
       "html_url": "https://github.com/jesdga95/basalt",
-      "snapshot_at": "2026-12-18T05:37:30.490Z",
+      "snapshot_at": "2026-12-18T13:00:15.514Z",
       "purpose": {
         "zh": "Local inference engine optimized for NVIDIA Blackwell",
         "en": "Local inference engine optimized for NVIDIA Blackwell"
@@ -519,115 +627,56 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 13,
-      "full_name": "hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "language": "Python",
+      "rank": 16,
+      "full_name": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
       "topics": [
-        "agentic-ai",
-        "agents",
-        "ai-memory",
-        "memory"
-      ],
-      "stars": 74602,
-      "stars_delta": 90,
-      "forks": 9226,
-      "forks_delta": 6,
-      "html_url": "https://github.com/hindsightai/hindsight",
-      "snapshot_at": "2026-12-18T05:37:30.490Z",
-      "purpose": {
-        "zh": "Hindsight: Agent Memory That Learns",
-        "en": "Hindsight: Agent Memory That Learns"
-      },
-      "strengths": {
-        "zh": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud --- What is Hindsight? Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on rec…",
-        "en": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud --- What is Hindsight? Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on rec…"
-      },
-      "innovations": {
-        "zh": "…knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 Vectorize is now Hindsight AI: the company behind Hindsight now goes by its name, at hindsight.ai. The project stays MIT licensed, now at git…",
-        "en": "…knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 Vectorize is now Hindsight AI: the company behind Hindsight now goes by its name, at hindsight.ai. The project stays MIT licensed, now at git…"
-      },
-      "purpose_zh": "Hindsight: Agent Memory That Learns",
-      "purpose_en": "Hindsight: Agent Memory That Learns",
-      "strengths_zh": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud --- What is Hindsight? Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on rec…",
-      "strengths_en": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud --- What is Hindsight? Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on rec…",
-      "innovations_zh": "…knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 Vectorize is now Hindsight AI: the company behind Hindsight now goes by its name, at hindsight.ai. The project stays MIT licensed, now at git…",
-      "innovations_en": "…knowledge graph and delivers state-of-the-art performance on long term memory tasks. 🆕 Vectorize is now Hindsight AI: the company behind Hindsight now goes by its name, at hindsight.ai. The project stays MIT licensed, now at git…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 14,
-      "full_name": "forcedotcom/sf-skills",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "language": "Python",
-      "topics": [],
-      "stars": 1765,
-      "stars_delta": 11,
-      "forks": 476,
-      "forks_delta": 2,
-      "html_url": "https://github.com/forcedotcom/sf-skills",
-      "snapshot_at": "2026-12-18T05:37:30.490Z",
-      "purpose": {
-        "zh": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-        "en": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
-      },
-      "strengths": {
-        "zh": "Salesforce Skills and Plugins Library This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web…",
-        "en": "Salesforce Skills and Plugins Library This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web…"
-      },
-      "innovations": {
-        "zh": "…s, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest. The skills are contributed by Salesforce and the broader community. The skills library is optimized for A…",
-        "en": "…s, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest. The skills are contributed by Salesforce and the broader community. The skills library is optimized for A…"
-      },
-      "purpose_zh": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "purpose_en": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "strengths_zh": "Salesforce Skills and Plugins Library This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web…",
-      "strengths_en": "Salesforce Skills and Plugins Library This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web…",
-      "innovations_zh": "…s, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest. The skills are contributed by Salesforce and the broader community. The skills library is optimized for A…",
-      "innovations_en": "…s, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest. The skills are contributed by Salesforce and the broader community. The skills library is optimized for A…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 15,
-      "full_name": "DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "language": "JavaScript",
-      "topics": [
-        "agent-skills",
+        "agent-ide",
         "ai-agents",
-        "claude",
+        "automation",
+        "bot",
         "claude-code",
-        "claude-code-plugin",
-        "cursor-rules",
-        "developer-tools",
-        "llm",
-        "prompt-engineering",
-        "yagni"
+        "codex",
+        "ghostty",
+        "grok-bot",
+        "hermes-agent",
+        "mobile-app",
+        "muse",
+        "openclaw",
+        "opencode",
+        "orchestration",
+        "pi",
+        "runtime",
+        "swarm",
+        "terminal",
+        "worktrees",
+        "yc-backed"
       ],
-      "stars": 215558,
-      "stars_delta": 191,
-      "forks": 12641,
-      "forks_delta": 17,
-      "html_url": "https://github.com/DietrichGebert/ponytail",
-      "snapshot_at": "2026-12-18T05:37:30.490Z",
+      "stars": 193686,
+      "stars_delta": 19640,
+      "forks": 12516,
+      "forks_delta": 0,
+      "html_url": "https://github.com/stablyai/orca",
+      "snapshot_at": "2026-12-18T13:00:15.514Z",
       "purpose": {
-        "zh": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+        "zh": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
       },
       "strengths": {
-        "zh": "Ponytail He says nothing. He writes one line. It works. Ponytail 5: rebuilt from the ground up. -53% code &middot; -41% time &middot; -26% cost &middot; -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail:…",
-        "en": "Ponytail He says nothing. He writes one line. It works. Ponytail 5: rebuilt from the ground up. -53% code &middot; -41% time &middot; -26% cost &middot; -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail:…"
+        "zh": "Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский Bots inside your agent IDE. Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or yo…",
+        "en": "Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский Bots inside your agent IDE. Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or yo…"
       },
       "innovations": {
-        "zh": "…ot; 한국어 &middot; 简体中文 &middot; 日本語 --- Already built with Ponytail --- You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, a…",
-        "en": "…ot; 한국어 &middot; 简体中文 &middot; 日本語 --- Already built with Ponytail --- You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, a…"
+        "zh": "…back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversa…",
+        "en": "…back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversa…"
       },
-      "purpose_zh": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "purpose_en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "strengths_zh": "Ponytail He says nothing. He writes one line. It works. Ponytail 5: rebuilt from the ground up. -53% code &middot; -41% time &middot; -26% cost &middot; -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail:…",
-      "strengths_en": "Ponytail He says nothing. He writes one line. It works. Ponytail 5: rebuilt from the ground up. -53% code &middot; -41% time &middot; -26% cost &middot; -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail:…",
-      "innovations_zh": "…ot; 한국어 &middot; 简体中文 &middot; 日本語 --- Already built with Ponytail --- You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, a…",
-      "innovations_en": "…ot; 한국어 &middot; 简体中文 &middot; 日本語 --- Already built with Ponytail --- You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, a…",
+      "purpose_zh": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "purpose_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "strengths_zh": "Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский Bots inside your agent IDE. Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or yo…",
+      "strengths_en": "Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский Bots inside your agent IDE. Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or yo…",
+      "innovations_zh": "…back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversa…",
+      "innovations_en": "…back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversa…",
       "insights_source": "readme-excerpt"
     }
   ]
