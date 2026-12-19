@@ -35,12 +35,12 @@
         "pentest",
         "pentesting"
       ],
-      "stars": 20093,
-      "stars_delta": 151,
-      "forks": 3377,
-      "forks_delta": 32,
+      "stars": 20277,
+      "stars_delta": 184,
+      "forks": 3403,
+      "forks_delta": 26,
       "html_url": "https://github.com/BitterSecurity/Decepticon",
-      "snapshot_at": "2026-12-19T05:27:59.372Z",
+      "snapshot_at": "2026-12-19T12:31:04.575Z",
       "purpose": {
         "zh": "Autonomous Hacking Agent for Red Team",
         "en": "Autonomous Hacking Agent for Red Team"
@@ -67,12 +67,12 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "topics": [],
-      "stars": 19988,
-      "stars_delta": 128,
-      "forks": 2032,
-      "forks_delta": 15,
+      "stars": 20213,
+      "stars_delta": 225,
+      "forks": 2054,
+      "forks_delta": 22,
       "html_url": "https://github.com/twobirdsfly/Hentai-Park",
-      "snapshot_at": "2026-12-19T05:27:59.372Z",
+      "snapshot_at": "2026-12-19T12:31:04.575Z",
       "purpose": {
         "zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "en": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
@@ -95,6 +95,38 @@
     },
     {
       "rank": 3,
+      "full_name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 12195,
+      "stars_delta": 116,
+      "forks": 1437,
+      "forks_delta": 22,
+      "html_url": "https://github.com/openai/plugins",
+      "snapshot_at": "2026-12-19T12:31:04.575Z",
+      "purpose": {
+        "zh": "OpenAI Plugins",
+        "en": "OpenAI Plugins"
+      },
+      "strengths": {
+        "zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
+        "en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…"
+      },
+      "innovations": {
+        "zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
+        "en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…"
+      },
+      "purpose_zh": "OpenAI Plugins",
+      "purpose_en": "OpenAI Plugins",
+      "strengths_zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
+      "strengths_en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
+      "innovations_zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
+      "innovations_en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 4,
       "full_name": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
@@ -120,12 +152,12 @@
         "skills",
         "zed-extension"
       ],
-      "stars": 42591,
-      "stars_delta": 104,
-      "forks": 2803,
-      "forks_delta": 8,
+      "stars": 42702,
+      "stars_delta": 111,
+      "forks": 2812,
+      "forks_delta": 9,
       "html_url": "https://github.com/mksglu/context-mode",
-      "snapshot_at": "2026-12-19T05:27:59.372Z",
+      "snapshot_at": "2026-12-19T12:31:04.575Z",
       "purpose": {
         "zh": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
@@ -147,175 +179,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 4,
-      "full_name": "openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 12079,
-      "stars_delta": 118,
-      "forks": 1415,
-      "forks_delta": 15,
-      "html_url": "https://github.com/openai/plugins",
-      "snapshot_at": "2026-12-19T05:27:59.372Z",
-      "purpose": {
-        "zh": "OpenAI Plugins",
-        "en": "OpenAI Plugins"
-      },
-      "strengths": {
-        "zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
-        "en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…"
-      },
-      "innovations": {
-        "zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
-        "en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…"
-      },
-      "purpose_zh": "OpenAI Plugins",
-      "purpose_en": "OpenAI Plugins",
-      "strengths_zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
-      "strengths_en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
-      "innovations_zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
-      "innovations_en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
-      "insights_source": "readme-excerpt"
-    },
-    {
       "rank": 5,
-      "full_name": "langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "coze",
-        "deepseek",
-        "dify",
-        "dingtalk",
-        "discord",
-        "feishu",
-        "kook",
-        "langbot",
-        "lark",
-        "line",
-        "llm",
-        "n8n",
-        "ollama",
-        "openai",
-        "plugins",
-        "qq",
-        "rag",
-        "telegram",
-        "wechat"
-      ],
-      "stars": 25881,
-      "stars_delta": 65,
-      "forks": 2409,
-      "forks_delta": 11,
-      "html_url": "https://github.com/langbot-app/LangBot",
-      "snapshot_at": "2026-12-19T05:27:59.372Z",
-      "purpose": {
-        "zh": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-        "en": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow"
-      },
-      "strengths": {
-        "zh": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…",
-        "en": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…"
-      },
-      "innovations": {
-        "zh": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…",
-        "en": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…"
-      },
-      "purpose_zh": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-      "purpose_en": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-      "strengths_zh": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…",
-      "strengths_en": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…",
-      "innovations_zh": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…",
-      "innovations_en": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 6,
-      "full_name": "Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "language": "Rust",
-      "topics": [
-        "gpui",
-        "process-manager",
-        "rust",
-        "system-monitor",
-        "task-manager",
-        "windows",
-        "windows-11"
-      ],
-      "stars": 26421,
-      "stars_delta": 388,
-      "forks": 900,
-      "forks_delta": 15,
-      "html_url": "https://github.com/Ray-lea/Argus",
-      "snapshot_at": "2026-12-19T05:27:59.372Z",
-      "purpose": {
-        "zh": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-        "en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
-      },
-      "strengths": {
-        "zh": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…",
-        "en": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…"
-      },
-      "innovations": {
-        "zh": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…",
-        "en": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…"
-      },
-      "purpose_zh": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "purpose_en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "strengths_zh": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…",
-      "strengths_en": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…",
-      "innovations_zh": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…",
-      "innovations_en": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 7,
-      "full_name": "zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "language": "Rust",
-      "topics": [
-        "cross-platform",
-        "desktop",
-        "framework",
-        "gpu",
-        "gpu-acceleration",
-        "gpui",
-        "gui",
-        "mobile",
-        "rust",
-        "web"
-      ],
-      "stars": 7811,
-      "stars_delta": 59,
-      "forks": 355,
-      "forks_delta": 6,
-      "html_url": "https://github.com/zed-industries/gpui",
-      "snapshot_at": "2026-12-19T05:27:59.372Z",
-      "purpose": {
-        "zh": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-        "en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
-      },
-      "strengths": {
-        "zh": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and FreeBSD, and in the browser via WebAssembly. iOS support is experimental. GPUI i…",
-        "en": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and FreeBSD, and in the browser via WebAssembly. iOS support is experimental. GPUI i…"
-      },
-      "innovations": {
-        "zh": "…ersion: GPUI makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Multithreaded web builds, the default on web, require nightly Rust. Design Goals Fast: Dra…",
-        "en": "…ersion: GPUI makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Multithreaded web builds, the default on web, require nightly Rust. Design Goals Fast: Dra…"
-      },
-      "purpose_zh": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "purpose_en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "strengths_zh": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and FreeBSD, and in the browser via WebAssembly. iOS support is experimental. GPUI i…",
-      "strengths_en": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and FreeBSD, and in the browser via WebAssembly. iOS support is experimental. GPUI i…",
-      "innovations_zh": "…ersion: GPUI makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Multithreaded web builds, the default on web, require nightly Rust. Design Goals Fast: Dra…",
-      "innovations_en": "…ersion: GPUI makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Multithreaded web builds, the default on web, require nightly Rust. Design Goals Fast: Dra…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 8,
       "full_name": "shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
@@ -341,12 +205,12 @@
         "pakistani-developer",
         "vibe-coding"
       ],
-      "stars": 73723,
-      "stars_delta": 253,
-      "forks": 7153,
-      "forks_delta": 14,
+      "stars": 73932,
+      "stars_delta": 209,
+      "forks": 7173,
+      "forks_delta": 20,
       "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "snapshot_at": "2026-12-19T05:27:59.372Z",
+      "snapshot_at": "2026-12-19T12:31:04.575Z",
       "purpose": {
         "zh": "from vibe coding to agentic engineering - practice makes claude perfect",
         "en": "from vibe coding to agentic engineering - practice makes claude perfect"
@@ -368,49 +232,110 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 9,
-      "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "description": "",
-      "language": "Lua",
-      "topics": [],
-      "stars": 2344,
-      "stars_delta": 9,
-      "forks": 650,
-      "forks_delta": 1,
-      "html_url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "snapshot_at": "2026-12-19T05:27:59.372Z",
+      "rank": 6,
+      "full_name": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "topics": [
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
+      ],
+      "stars": 26903,
+      "stars_delta": 482,
+      "forks": 910,
+      "forks_delta": 10,
+      "html_url": "https://github.com/Ray-lea/Argus",
+      "snapshot_at": "2026-12-19T12:31:04.575Z",
       "purpose": {
-        "zh": "",
-        "en": ""
+        "zh": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+        "en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
       },
       "strengths": {
-        "zh": "Path of Building 2 Community Welcome to Path of Building 2, an offline build planner for Path of Exile 2! Download Head over to the Releases page to download the install wizard or portable zip. Features Comprehensive offence + def…",
-        "en": "Path of Building 2 Community Welcome to Path of Building 2, an offline build planner for Path of Exile 2! Download Head over to the Releases page to download the install wizard or portable zip. Features Comprehensive offence + def…"
+        "zh": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…",
+        "en": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…"
       },
       "innovations": {
-        "zh": "…e, to estimate your effective DPS Also calculates life/mana reservations Shows a summary of character stats in the side bar, as well as a detailed calculations breakdown tab which can show you how the stats were derived Supports a…",
-        "en": "…e, to estimate your effective DPS Also calculates life/mana reservations Shows a summary of character stats in the side bar, as well as a detailed calculations breakdown tab which can show you how the stats were derived Supports a…"
+        "zh": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…",
+        "en": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…"
       },
-      "purpose_zh": "",
-      "purpose_en": "",
-      "strengths_zh": "Path of Building 2 Community Welcome to Path of Building 2, an offline build planner for Path of Exile 2! Download Head over to the Releases page to download the install wizard or portable zip. Features Comprehensive offence + def…",
-      "strengths_en": "Path of Building 2 Community Welcome to Path of Building 2, an offline build planner for Path of Exile 2! Download Head over to the Releases page to download the install wizard or portable zip. Features Comprehensive offence + def…",
-      "innovations_zh": "…e, to estimate your effective DPS Also calculates life/mana reservations Shows a summary of character stats in the side bar, as well as a detailed calculations breakdown tab which can show you how the stats were derived Supports a…",
-      "innovations_en": "…e, to estimate your effective DPS Also calculates life/mana reservations Shows a summary of character stats in the side bar, as well as a detailed calculations breakdown tab which can show you how the stats were derived Supports a…",
+      "purpose_zh": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "purpose_en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "strengths_zh": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…",
+      "strengths_en": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…",
+      "innovations_zh": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…",
+      "innovations_en": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "full_name": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "coze",
+        "deepseek",
+        "dify",
+        "dingtalk",
+        "discord",
+        "feishu",
+        "kook",
+        "langbot",
+        "lark",
+        "line",
+        "llm",
+        "n8n",
+        "ollama",
+        "openai",
+        "plugins",
+        "qq",
+        "rag",
+        "telegram",
+        "wechat"
+      ],
+      "stars": 25970,
+      "stars_delta": 89,
+      "forks": 2426,
+      "forks_delta": 17,
+      "html_url": "https://github.com/langbot-app/LangBot",
+      "snapshot_at": "2026-12-19T12:31:04.575Z",
+      "purpose": {
+        "zh": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+        "en": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow"
+      },
+      "strengths": {
+        "zh": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…",
+        "en": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…"
+      },
+      "innovations": {
+        "zh": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…",
+        "en": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…"
+      },
+      "purpose_zh": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "purpose_en": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "strengths_zh": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…",
+      "strengths_en": "Production-grade platform for building agentic IM bots. Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more. English / 简体中文 / 繁體中文 / 日本語 / Español / Français / 한국어 / Русский / Tiếng Việt Website ｜…",
+      "innovations_zh": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…",
+      "innovations_en": "…g bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows. Key Capabilities - AI Conversations & A…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 8,
       "full_name": "magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "topics": [],
-      "stars": 22444,
-      "stars_delta": 163,
-      "forks": 1861,
-      "forks_delta": 19,
+      "stars": 22627,
+      "stars_delta": 183,
+      "forks": 1875,
+      "forks_delta": 14,
       "html_url": "https://github.com/magnitudedev/magnitude",
-      "snapshot_at": "2026-12-19T05:27:59.372Z",
+      "snapshot_at": "2026-12-19T12:31:04.575Z",
       "purpose": {
         "zh": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "en": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
@@ -432,53 +357,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 11,
-      "full_name": "koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "topics": [
-        "agent",
-        "ai",
-        "dashboard",
-        "gemini-cli-extension",
-        "geopolitics",
-        "mcp",
-        "mcp-server",
-        "monitoring",
-        "news",
-        "opensource",
-        "osint",
-        "palantir",
-        "situation"
-      ],
-      "stars": 95629,
-      "stars_delta": 49,
-      "forks": 14638,
-      "forks_delta": 4,
-      "html_url": "https://github.com/koala73/worldmonitor",
-      "snapshot_at": "2026-12-19T05:27:59.372Z",
-      "purpose": {
-        "zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-        "en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
-      },
-      "strengths": {
-        "zh": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
-        "en": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…"
-      },
-      "innovations": {
-        "zh": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
-        "en": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…"
-      },
-      "purpose_zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "purpose_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "strengths_zh": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
-      "strengths_en": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
-      "innovations_zh": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
-      "innovations_en": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 12,
+      "rank": 9,
       "full_name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
@@ -497,12 +376,12 @@
         "nous-research",
         "openai"
       ],
-      "stars": 274335,
-      "stars_delta": 98,
-      "forks": 62683,
-      "forks_delta": 24,
+      "stars": 274407,
+      "stars_delta": 72,
+      "forks": 62699,
+      "forks_delta": 16,
       "html_url": "https://github.com/NousResearch/hermes-agent",
-      "snapshot_at": "2026-12-19T05:27:59.372Z",
+      "snapshot_at": "2026-12-19T12:31:04.575Z",
       "purpose": {
         "zh": "The agent that grows with you",
         "en": "The agent that grows with you"
@@ -524,56 +403,17 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 13,
-      "full_name": "Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-skills",
-        "launch-video",
-        "motion-design",
-        "remotion"
-      ],
-      "stars": 4239,
-      "stars_delta": 326,
-      "forks": 286,
-      "forks_delta": 20,
-      "html_url": "https://github.com/Leonxlnx/cinetic",
-      "snapshot_at": "2026-12-19T05:27:59.372Z",
-      "purpose": {
-        "zh": "Cinematic launch films and motion design from code, directed by your coding agent.",
-        "en": "Cinematic launch films and motion design from code, directed by your coding agent."
-      },
-      "strengths": {
-        "zh": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it wr…",
-        "en": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it wr…"
-      },
-      "innovations": {
-        "zh": "…ps are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio i…",
-        "en": "…ps are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio i…"
-      },
-      "purpose_zh": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "purpose_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "strengths_zh": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it wr…",
-      "strengths_en": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it wr…",
-      "innovations_zh": "…ps are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio i…",
-      "innovations_en": "…ps are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio i…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 14,
+      "rank": 10,
       "full_name": "shiyu-coder/Kronos",
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
       "topics": [],
-      "stars": 50177,
-      "stars_delta": 37,
-      "forks": 8243,
+      "stars": 50218,
+      "stars_delta": 41,
+      "forks": 8249,
       "forks_delta": 6,
       "html_url": "https://github.com/shiyu-coder/Kronos",
-      "snapshot_at": "2026-12-19T05:27:59.372Z",
+      "snapshot_at": "2026-12-19T12:31:04.575Z",
       "purpose": {
         "zh": "Kronos: A Foundation Model for the Language of Financial Markets",
         "en": "Kronos: A Foundation Model for the Language of Financial Markets"
@@ -595,46 +435,86 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 15,
-      "full_name": "jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "language": "C++",
+      "rank": 11,
+      "full_name": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
       "topics": [
-        "blackwell",
-        "cuda",
-        "llm-inference",
-        "local-llm",
-        "moe",
-        "nvidia"
+        "gemini",
+        "gemini-api",
+        "skills"
       ],
-      "stars": 8353,
-      "stars_delta": 57,
-      "forks": 1357,
-      "forks_delta": 22,
-      "html_url": "https://github.com/jesdga95/basalt",
-      "snapshot_at": "2026-12-19T05:27:59.372Z",
+      "stars": 6810,
+      "stars_delta": 1173,
+      "forks": 692,
+      "forks_delta": 0,
+      "html_url": "https://github.com/google-gemini/gemini-skills",
+      "snapshot_at": "2026-12-19T12:31:04.575Z",
       "purpose": {
-        "zh": "Local inference engine optimized for NVIDIA Blackwell",
-        "en": "Local inference engine optimized for NVIDIA Blackwell"
+        "zh": "Skills for the Gemini API, SDK and model/agent interactions",
+        "en": "Skills for the Gemini API, SDK and model/agent interactions"
       },
       "strengths": {
-        "zh": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…",
-        "en": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…"
+        "zh": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
+        "en": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…"
       },
       "innovations": {
-        "zh": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…",
-        "en": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…"
+        "zh": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
+        "en": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…"
       },
-      "purpose_zh": "Local inference engine optimized for NVIDIA Blackwell",
-      "purpose_en": "Local inference engine optimized for NVIDIA Blackwell",
-      "strengths_zh": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…",
-      "strengths_en": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…",
-      "innovations_zh": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…",
-      "innovations_en": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…",
+      "purpose_zh": "Skills for the Gemini API, SDK and model/agent interactions",
+      "purpose_en": "Skills for the Gemini API, SDK and model/agent interactions",
+      "strengths_zh": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
+      "strengths_en": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
+      "innovations_zh": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
+      "innovations_en": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 16,
+      "rank": 12,
+      "full_name": "zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "topics": [
+        "cross-platform",
+        "desktop",
+        "framework",
+        "gpu",
+        "gpu-acceleration",
+        "gpui",
+        "gui",
+        "mobile",
+        "rust",
+        "web"
+      ],
+      "stars": 7892,
+      "stars_delta": 81,
+      "forks": 368,
+      "forks_delta": 13,
+      "html_url": "https://github.com/zed-industries/gpui",
+      "snapshot_at": "2026-12-19T12:31:04.575Z",
+      "purpose": {
+        "zh": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
+      },
+      "strengths": {
+        "zh": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and FreeBSD, and in the browser via WebAssembly. iOS support is experimental. GPUI i…",
+        "en": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and FreeBSD, and in the browser via WebAssembly. iOS support is experimental. GPUI i…"
+      },
+      "innovations": {
+        "zh": "…ersion: GPUI makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Multithreaded web builds, the default on web, require nightly Rust. Design Goals Fast: Dra…",
+        "en": "…ersion: GPUI makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Multithreaded web builds, the default on web, require nightly Rust. Design Goals Fast: Dra…"
+      },
+      "purpose_zh": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "purpose_en": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "strengths_zh": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and FreeBSD, and in the browser via WebAssembly. iOS support is experimental. GPUI i…",
+      "strengths_en": "GPUI What is GPUI? GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and FreeBSD, and in the browser via WebAssembly. iOS support is experimental. GPUI i…",
+      "innovations_zh": "…ersion: GPUI makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Multithreaded web builds, the default on web, require nightly Rust. Design Goals Fast: Dra…",
+      "innovations_en": "…ersion: GPUI makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (rustup update stable). Multithreaded web builds, the default on web, require nightly Rust. Design Goals Fast: Dra…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 13,
       "full_name": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
@@ -660,12 +540,12 @@
         "worktrees",
         "yc-backed"
       ],
-      "stars": 194896,
-      "stars_delta": 546,
-      "forks": 12605,
-      "forks_delta": 42,
+      "stars": 195649,
+      "stars_delta": 753,
+      "forks": 12665,
+      "forks_delta": 60,
       "html_url": "https://github.com/stablyai/orca",
-      "snapshot_at": "2026-12-19T05:27:59.372Z",
+      "snapshot_at": "2026-12-19T12:31:04.575Z",
       "purpose": {
         "zh": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
@@ -684,6 +564,134 @@
       "strengths_en": "Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский Bots inside your agent IDE. Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or yo…",
       "innovations_zh": "…back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversa…",
       "innovations_en": "…back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversa…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 14,
+      "full_name": "DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules",
+        "developer-tools",
+        "llm",
+        "prompt-engineering",
+        "yagni"
+      ],
+      "stars": 216313,
+      "stars_delta": 7072,
+      "forks": 12726,
+      "forks_delta": 0,
+      "html_url": "https://github.com/DietrichGebert/ponytail",
+      "snapshot_at": "2026-12-19T12:31:04.575Z",
+      "purpose": {
+        "zh": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+      },
+      "strengths": {
+        "zh": "Ponytail He says nothing. He writes one line. It works. Ponytail 5: rebuilt from the ground up. -53% code &middot; -41% time &middot; -26% cost &middot; -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail:…",
+        "en": "Ponytail He says nothing. He writes one line. It works. Ponytail 5: rebuilt from the ground up. -53% code &middot; -41% time &middot; -26% cost &middot; -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail:…"
+      },
+      "innovations": {
+        "zh": "…ot; 한국어 &middot; 简体中文 &middot; 日本語 --- Already built with Ponytail --- You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, a…",
+        "en": "…ot; 한국어 &middot; 简体中文 &middot; 日本語 --- Already built with Ponytail --- You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, a…"
+      },
+      "purpose_zh": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "purpose_en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "strengths_zh": "Ponytail He says nothing. He writes one line. It works. Ponytail 5: rebuilt from the ground up. -53% code &middot; -41% time &middot; -26% cost &middot; -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail:…",
+      "strengths_en": "Ponytail He says nothing. He writes one line. It works. Ponytail 5: rebuilt from the ground up. -53% code &middot; -41% time &middot; -26% cost &middot; -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail:…",
+      "innovations_zh": "…ot; 한국어 &middot; 简体中文 &middot; 日本語 --- Already built with Ponytail --- You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, a…",
+      "innovations_en": "…ot; 한국어 &middot; 简体中文 &middot; 日本語 --- Already built with Ponytail --- You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, a…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 15,
+      "full_name": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "topics": [
+        "blackwell",
+        "cuda",
+        "llm-inference",
+        "local-llm",
+        "moe",
+        "nvidia"
+      ],
+      "stars": 8453,
+      "stars_delta": 100,
+      "forks": 1376,
+      "forks_delta": 19,
+      "html_url": "https://github.com/jesdga95/basalt",
+      "snapshot_at": "2026-12-19T12:31:04.575Z",
+      "purpose": {
+        "zh": "Local inference engine optimized for NVIDIA Blackwell",
+        "en": "Local inference engine optimized for NVIDIA Blackwell"
+      },
+      "strengths": {
+        "zh": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…",
+        "en": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…"
+      },
+      "innovations": {
+        "zh": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…",
+        "en": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…"
+      },
+      "purpose_zh": "Local inference engine optimized for NVIDIA Blackwell",
+      "purpose_en": "Local inference engine optimized for NVIDIA Blackwell",
+      "strengths_zh": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…",
+      "strengths_en": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on…",
+      "innovations_zh": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…",
+      "innovations_en": "…n system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com. Help wanted: spare Blackwell compute for testing? See Contributing. Questions, help or just hanging out: join…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 16,
+      "full_name": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "ai",
+        "dashboard",
+        "gemini-cli-extension",
+        "geopolitics",
+        "mcp",
+        "mcp-server",
+        "monitoring",
+        "news",
+        "opensource",
+        "osint",
+        "palantir",
+        "situation"
+      ],
+      "stars": 95664,
+      "stars_delta": 35,
+      "forks": 14643,
+      "forks_delta": 5,
+      "html_url": "https://github.com/koala73/worldmonitor",
+      "snapshot_at": "2026-12-19T12:31:04.575Z",
+      "purpose": {
+        "zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+      },
+      "strengths": {
+        "zh": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
+        "en": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…"
+      },
+      "innovations": {
+        "zh": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
+        "en": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…"
+      },
+      "purpose_zh": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "purpose_en": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "strengths_zh": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
+      "strengths_en": "World Monitor 简体中文 日本語 Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wo…",
+      "innovations_zh": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
+      "innovations_en": "…bsp; &nbsp; &nbsp; &nbsp; Documentation &nbsp;·&nbsp; Releases &nbsp;·&nbsp; Contributing Ways to Use It Surface Get it Docs ----------------------- Web app worldmonitor.app and the tech, finance, commodity, happy and energy varia…",
       "insights_source": "readme-excerpt"
     }
   ]
