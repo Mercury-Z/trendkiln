@@ -27,12 +27,12 @@
         "gnm",
         "parametric-model"
       ],
-      "stars": 3579,
-      "stars_delta": 423,
-      "forks": 333,
-      "forks_delta": 37,
+      "stars": 4067,
+      "stars_delta": 488,
+      "forks": 379,
+      "forks_delta": 46,
       "html_url": "https://github.com/google/GNM",
-      "snapshot_at": "2026-12-20T12:37:18.912Z",
+      "snapshot_at": "2026-12-20T21:45:48.153Z",
       "purpose": {
         "zh": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
@@ -55,6 +55,56 @@
     },
     {
       "rank": 2,
+      "full_name": "HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "deterministic-search",
+        "gemini-cli-extension",
+        "knolo",
+        "knowledge-bases",
+        "knowledge-sharing",
+        "llm",
+        "local-first-ai",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "multi-agent-systems",
+        "provenance",
+        "rag",
+        "retrieval-engineering",
+        "verifiable-ai"
+      ],
+      "stars": 751,
+      "stars_delta": 143,
+      "forks": 311,
+      "forks_delta": 14,
+      "html_url": "https://github.com/HiveForensics-AI/knolo-core",
+      "snapshot_at": "2026-12-20T21:45:48.153Z",
+      "purpose": {
+        "zh": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+        "en": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required."
+      },
+      "strengths": {
+        "zh": "Knolo Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used. One agent packs knowledge into a file. Anot…",
+        "en": "Knolo Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used. One agent packs knowledge into a file. Anot…"
+      },
+      "innovations": {
+        "zh": "…query. It is an integrity check. It does not mean a claim is proven. The next agent checks the mounted image against its pin. Knolo does not call a model, and it does not run the agent. The short guide is two agents sharing knowle…",
+        "en": "…query. It is an integrity check. It does not mean a claim is proven. The next agent checks the mounted image against its pin. Knolo does not call a model, and it does not run the agent. The short guide is two agents sharing knowle…"
+      },
+      "purpose_zh": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "purpose_en": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "strengths_zh": "Knolo Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used. One agent packs knowledge into a file. Anot…",
+      "strengths_en": "Knolo Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used. One agent packs knowledge into a file. Anot…",
+      "innovations_zh": "…query. It is an integrity check. It does not mean a claim is proven. The next agent checks the mounted image against its pin. Knolo does not call a model, and it does not run the agent. The short guide is two agents sharing knowle…",
+      "innovations_en": "…query. It is an integrity check. It does not mean a claim is proven. The next agent checks the mounted image against its pin. Knolo does not call a model, and it does not run the agent. The short guide is two agents sharing knowle…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 3,
       "full_name": "Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
@@ -66,12 +116,12 @@
         "motion-design",
         "remotion"
       ],
-      "stars": 6039,
-      "stars_delta": 479,
-      "forks": 388,
-      "forks_delta": 30,
+      "stars": 6706,
+      "stars_delta": 667,
+      "forks": 447,
+      "forks_delta": 59,
       "html_url": "https://github.com/Leonxlnx/cinetic",
-      "snapshot_at": "2026-12-20T12:37:18.912Z",
+      "snapshot_at": "2026-12-20T21:45:48.153Z",
       "purpose": {
         "zh": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "en": "Cinematic launch films and motion design from code, directed by your coding agent."
@@ -93,7 +143,122 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "full_name": "ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "language": "TypeScript",
+      "topics": [
+        "ag-ui-protocol",
+        "agent-frontend",
+        "agent-ui",
+        "agentic-workflow",
+        "ai-agents"
+      ],
+      "stars": 23293,
+      "stars_delta": 91,
+      "forks": 2062,
+      "forks_delta": 0,
+      "html_url": "https://github.com/ag-ui-protocol/ag-ui",
+      "snapshot_at": "2026-12-20T21:45:48.153Z",
+      "purpose": {
+        "zh": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+        "en": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications."
+      },
+      "strengths": {
+        "zh": "The open protocol that connects any agent to any app. Docs · Examples · Spec · Discord AG-UI is an open, lightweight, event-based protocol that standardizes how AI agents connect to user-facing applications. Agents don't fit the r…",
+        "en": "The open protocol that connects any agent to any app. Docs · Examples · Spec · Discord AG-UI is an open, lightweight, event-based protocol that standardizes how AI agents connect to user-facing applications. Agents don't fit the r…"
+      },
+      "innovations": {
+        "zh": "…AG-UI replaces that custom wiring with one bi-directional event stream: the agent emits typed events, and any client can render them, no matter which framework built the agent. The same agent can power a web app, a mobile app, a t…",
+        "en": "…AG-UI replaces that custom wiring with one bi-directional event stream: the agent emits typed events, and any client can render them, no matter which framework built the agent. The same agent can power a web app, a mobile app, a t…"
+      },
+      "purpose_zh": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "purpose_en": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "strengths_zh": "The open protocol that connects any agent to any app. Docs · Examples · Spec · Discord AG-UI is an open, lightweight, event-based protocol that standardizes how AI agents connect to user-facing applications. Agents don't fit the r…",
+      "strengths_en": "The open protocol that connects any agent to any app. Docs · Examples · Spec · Discord AG-UI is an open, lightweight, event-based protocol that standardizes how AI agents connect to user-facing applications. Agents don't fit the r…",
+      "innovations_zh": "…AG-UI replaces that custom wiring with one bi-directional event stream: the agent emits typed events, and any client can render them, no matter which framework built the agent. The same agent can power a web app, a mobile app, a t…",
+      "innovations_en": "…AG-UI replaces that custom wiring with one bi-directional event stream: the agent emits typed events, and any client can render them, no matter which framework built the agent. The same agent can power a web app, a mobile app, a t…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 5,
+      "full_name": "1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-coding-agent",
+        "claude",
+        "cli",
+        "coding-agent",
+        "llm",
+        "mcp",
+        "openai",
+        "rust",
+        "terminal",
+        "tui"
+      ],
+      "stars": 23013,
+      "stars_delta": 180,
+      "forks": 2725,
+      "forks_delta": 0,
+      "html_url": "https://github.com/1jehuang/jcode",
+      "snapshot_at": "2026-12-20T21:45:48.153Z",
+      "purpose": {
+        "zh": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+        "en": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
+      },
+      "strengths": {
+        "zh": "jcode High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration (1x speed) Installation Windows: Open PowerShell (not Git Bash) and run: The installer picks x64 or A…",
+        "en": "jcode High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration (1x speed) Installation Windows: Open PowerShell (not Git Bash) and run: The installer picks x64 or A…"
+      },
+      "innovations": {
+        "zh": "…update running sessions? Run: Already on a recent build? You can also run jcode update --prerelease (or /update prerelease inside jcode), and switch back anytime with jcode update --stable (or /update stable). See Update channels…",
+        "en": "…update running sessions? Run: Already on a recent build? You can also run jcode update --prerelease (or /update prerelease inside jcode), and switch back anytime with jcode update --stable (or /update stable). See Update channels…"
+      },
+      "purpose_zh": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "purpose_en": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "strengths_zh": "jcode High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration (1x speed) Installation Windows: Open PowerShell (not Git Bash) and run: The installer picks x64 or A…",
+      "strengths_en": "jcode High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration (1x speed) Installation Windows: Open PowerShell (not Git Bash) and run: The installer picks x64 or A…",
+      "innovations_zh": "…update running sessions? Run: Already on a recent build? You can also run jcode update --prerelease (or /update prerelease inside jcode), and switch back anytime with jcode update --stable (or /update stable). See Update channels…",
+      "innovations_en": "…update running sessions? Run: Already on a recent build? You can also run jcode update --prerelease (or /update prerelease inside jcode), and switch back anytime with jcode update --stable (or /update stable). See Update channels…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 6,
+      "full_name": "antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "topics": [],
+      "stars": 25027,
+      "stars_delta": 75,
+      "forks": 2458,
+      "forks_delta": 5,
+      "html_url": "https://github.com/antirez/ds4",
+      "snapshot_at": "2026-12-20T21:45:48.153Z",
+      "purpose": {
+        "zh": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+        "en": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm"
+      },
+      "strengths": {
+        "zh": "DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized fi…",
+        "en": "DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized fi…"
+      },
+      "innovations": {
+        "zh": "…Metal, CUDA and ROCm), and additionally GLM 5.2 and 5.3, GLM 5.3 Flash and DeepSeek V4 PRO, and Qwen3.8 Flash Next (Metal, CUDA and ROCm on Strix Halo). If you want a smaller model that answers quickly, we also support Qwen4-35B-…",
+        "en": "…Metal, CUDA and ROCm), and additionally GLM 5.2 and 5.3, GLM 5.3 Flash and DeepSeek V4 PRO, and Qwen3.8 Flash Next (Metal, CUDA and ROCm on Strix Halo). If you want a smaller model that answers quickly, we also support Qwen4-35B-…"
+      },
+      "purpose_zh": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "purpose_en": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "strengths_zh": "DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized fi…",
+      "strengths_en": "DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized fi…",
+      "innovations_zh": "…Metal, CUDA and ROCm), and additionally GLM 5.2 and 5.3, GLM 5.3 Flash and DeepSeek V4 PRO, and Qwen3.8 Flash Next (Metal, CUDA and ROCm on Strix Halo). If you want a smaller model that answers quickly, we also support Qwen4-35B-…",
+      "innovations_en": "…Metal, CUDA and ROCm), and additionally GLM 5.2 and 5.3, GLM 5.3 Flash and DeepSeek V4 PRO, and Qwen3.8 Flash Next (Metal, CUDA and ROCm on Strix Halo). If you want a smaller model that answers quickly, we also support Qwen4-35B-…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 7,
       "full_name": "sickn33/agentic-awesome-skills",
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
@@ -119,12 +284,12 @@
         "mcp",
         "skill-library"
       ],
-      "stars": 52444,
-      "stars_delta": 185,
-      "forks": 7619,
-      "forks_delta": 18,
+      "stars": 52705,
+      "stars_delta": 261,
+      "forks": 7644,
+      "forks_delta": 25,
       "html_url": "https://github.com/sickn33/agentic-awesome-skills",
-      "snapshot_at": "2026-12-20T12:37:18.912Z",
+      "snapshot_at": "2026-12-20T21:45:48.153Z",
       "purpose": {
         "zh": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "en": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
@@ -146,125 +311,78 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 4,
-      "full_name": "HiveForensics-AI/knolo-core",
-      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "language": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "deterministic-search",
-        "gemini-cli-extension",
-        "knolo",
-        "knowledge-bases",
-        "knowledge-sharing",
-        "llm",
-        "local-first-ai",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "multi-agent-systems",
-        "provenance",
-        "rag",
-        "retrieval-engineering",
-        "verifiable-ai"
-      ],
-      "stars": 608,
-      "stars_delta": 92,
-      "forks": 297,
-      "forks_delta": 17,
-      "html_url": "https://github.com/HiveForensics-AI/knolo-core",
-      "snapshot_at": "2026-12-20T12:37:18.912Z",
-      "purpose": {
-        "zh": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-        "en": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required."
-      },
-      "strengths": {
-        "zh": "Knolo Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used. One agent packs knowledge into a file. Anot…",
-        "en": "Knolo Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used. One agent packs knowledge into a file. Anot…"
-      },
-      "innovations": {
-        "zh": "…query. It is an integrity check. It does not mean a claim is proven. The next agent checks the mounted image against its pin. Knolo does not call a model, and it does not run the agent. The short guide is two agents sharing knowle…",
-        "en": "…query. It is an integrity check. It does not mean a claim is proven. The next agent checks the mounted image against its pin. Knolo does not call a model, and it does not run the agent. The short guide is two agents sharing knowle…"
-      },
-      "purpose_zh": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "purpose_en": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "strengths_zh": "Knolo Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used. One agent packs knowledge into a file. Anot…",
-      "strengths_en": "Knolo Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used. One agent packs knowledge into a file. Anot…",
-      "innovations_zh": "…query. It is an integrity check. It does not mean a claim is proven. The next agent checks the mounted image against its pin. Knolo does not call a model, and it does not run the agent. The short guide is two agents sharing knowle…",
-      "innovations_en": "…query. It is an integrity check. It does not mean a claim is proven. The next agent checks the mounted image against its pin. Knolo does not call a model, and it does not run the agent. The short guide is two agents sharing knowle…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 5,
-      "full_name": "mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
+      "rank": 8,
+      "full_name": "google-research/harness2",
+      "description": "",
+      "language": "Python",
       "topics": [],
-      "stars": 353480,
-      "stars_delta": 278,
-      "forks": 29957,
-      "forks_delta": 18,
-      "html_url": "https://github.com/mattpocock/skills",
-      "snapshot_at": "2026-12-20T12:37:18.912Z",
+      "stars": 30828,
+      "stars_delta": 357,
+      "forks": 3072,
+      "forks_delta": 0,
+      "html_url": "https://github.com/google-research/harness2",
+      "snapshot_at": "2026-12-20T21:45:48.153Z",
       "purpose": {
-        "zh": "Skills for Real Engineers. Straight from my .agents directory.",
-        "en": "Skills for Real Engineers. Straight from my .agents directory."
+        "zh": "",
+        "en": ""
       },
       "strengths": {
-        "zh": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while do…",
-        "en": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while do…"
+        "zh": "Recursive Agent Harnessing for an Open World A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system.…",
+        "en": "Recursive Agent Harnessing for an Open World A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system.…"
       },
       "innovations": {
-        "zh": "…model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my ne…",
-        "en": "…model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my ne…"
+        "zh": "…f recursion while keeping model weights fixed: Task-level recursion refines the execution harness for the current task through a contrastive Propose–Probe–Compose step: propose edits, probe their effects on the same task, and comp…",
+        "en": "…f recursion while keeping model weights fixed: Task-level recursion refines the execution harness for the current task through a contrastive Propose–Probe–Compose step: propose edits, probe their effects on the same task, and comp…"
       },
-      "purpose_zh": "Skills for Real Engineers. Straight from my .agents directory.",
-      "purpose_en": "Skills for Real Engineers. Straight from my .agents directory.",
-      "strengths_zh": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while do…",
-      "strengths_en": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while do…",
-      "innovations_zh": "…model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my ne…",
-      "innovations_en": "…model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my ne…",
+      "purpose_zh": "",
+      "purpose_en": "",
+      "strengths_zh": "Recursive Agent Harnessing for an Open World A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system.…",
+      "strengths_en": "Recursive Agent Harnessing for an Open World A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system.…",
+      "innovations_zh": "…f recursion while keeping model weights fixed: Task-level recursion refines the execution harness for the current task through a contrastive Propose–Probe–Compose step: propose edits, probe their effects on the same task, and comp…",
+      "innovations_en": "…f recursion while keeping model weights fixed: Task-level recursion refines the execution harness for the current task through a contrastive Propose–Probe–Compose step: propose edits, probe their effects on the same task, and comp…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 6,
-      "full_name": "commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "rank": 9,
+      "full_name": "SnailSploit/Claude-Red",
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
       "language": "Python",
       "topics": [
-        "advanced-driver-assistance-systems",
-        "driver-assistance-systems",
-        "robotics"
+        "claude-ai",
+        "claude-pt",
+        "claude-skills",
+        "redteam",
+        "redteam-tools",
+        "skills"
       ],
-      "stars": 66336,
-      "stars_delta": 77,
-      "forks": 11647,
-      "forks_delta": 5,
-      "html_url": "https://github.com/commaai/openpilot",
-      "snapshot_at": "2026-12-20T12:37:18.912Z",
+      "stars": 12902,
+      "stars_delta": 191,
+      "forks": 1838,
+      "forks_delta": 0,
+      "html_url": "https://github.com/SnailSploit/Claude-Red",
+      "snapshot_at": "2026-12-20T21:45:48.153Z",
       "purpose": {
-        "zh": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-        "en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+        "zh": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+        "en": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development."
       },
       "strengths": {
-        "zh": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…",
-        "en": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…"
+        "zh": "claude-red Offensive security skills for Claude — drop-in SKILL.md files that turn Claude into a context-aware red team operator. Overview &bull; Quickstart &bull; Categories &bull; Skill Index &bull; Roadmap &bull; Contributing -…",
+        "en": "claude-red Offensive security skills for Claude — drop-in SKILL.md files that turn Claude into a context-aware red team operator. Overview &bull; Quickstart &bull; Categories &bull; Skill Index &bull; Roadmap &bull; Contributing -…"
       },
       "innovations": {
-        "zh": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…",
-        "en": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…"
+        "zh": "…pert-level methodology for a specific attack surface — from SQL injection to shellcode, EDR evasion to ADCS abuse. Drop a skill into your Claude environment and it behaves like a domain specialist: it knows the techniques, the too…",
+        "en": "…pert-level methodology for a specific attack surface — from SQL injection to shellcode, EDR evasion to ADCS abuse. Drop a skill into your Claude environment and it behaves like a domain specialist: it knows the techniques, the too…"
       },
-      "purpose_zh": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "purpose_en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "strengths_zh": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…",
-      "strengths_en": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…",
-      "innovations_zh": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…",
-      "innovations_en": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…",
+      "purpose_zh": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "purpose_en": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "strengths_zh": "claude-red Offensive security skills for Claude — drop-in SKILL.md files that turn Claude into a context-aware red team operator. Overview &bull; Quickstart &bull; Categories &bull; Skill Index &bull; Roadmap &bull; Contributing -…",
+      "strengths_en": "claude-red Offensive security skills for Claude — drop-in SKILL.md files that turn Claude into a context-aware red team operator. Overview &bull; Quickstart &bull; Categories &bull; Skill Index &bull; Roadmap &bull; Contributing -…",
+      "innovations_zh": "…pert-level methodology for a specific attack surface — from SQL injection to shellcode, EDR evasion to ADCS abuse. Drop a skill into your Claude environment and it behaves like a domain specialist: it knows the techniques, the too…",
+      "innovations_en": "…pert-level methodology for a specific attack surface — from SQL injection to shellcode, EDR evasion to ADCS abuse. Drop a skill into your Claude environment and it behaves like a domain specialist: it knows the techniques, the too…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 7,
+      "rank": 10,
       "full_name": "fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
@@ -283,12 +401,12 @@
         "typescript",
         "whisper"
       ],
-      "stars": 11360,
-      "stars_delta": 177,
-      "forks": 915,
-      "forks_delta": 5,
+      "stars": 11679,
+      "stars_delta": 319,
+      "forks": 931,
+      "forks_delta": 16,
       "html_url": "https://github.com/fastrepl/anarlog",
-      "snapshot_at": "2026-12-20T12:37:18.912Z",
+      "snapshot_at": "2026-12-20T21:45:48.153Z",
       "purpose": {
         "zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
@@ -310,180 +428,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 8,
-      "full_name": "NVIDIA/physicsnemo",
-      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "language": "Python",
-      "topics": [
-        "cfd",
-        "deep-learning",
-        "machine-learning",
-        "nvidia-gpu",
-        "nvidia-warp",
-        "pde",
-        "physics",
-        "physics-ai",
-        "pytorch",
-        "scientific-machine-learning",
-        "sciml",
-        "structural-engineering",
-        "weather"
-      ],
-      "stars": 4275,
-      "stars_delta": 105,
-      "forks": 915,
-      "forks_delta": 5,
-      "html_url": "https://github.com/NVIDIA/physicsnemo",
-      "snapshot_at": "2026-12-20T12:37:18.912Z",
-      "purpose": {
-        "zh": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-        "en": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
-      },
-      "strengths": {
-        "zh": "NVIDIA PhysicsNeMo Build, train, and scale physics AI models with PyTorch. Documentation · Examples · Models · Blog · Discussions · Contributing NVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning (…",
-        "en": "NVIDIA PhysicsNeMo Build, train, and scale physics AI models with PyTorch. Documentation · Examples · Models · Blog · Discussions · Contributing NVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning (…"
-      },
-      "innovations": {
-        "zh": "…, a basic install, optional features, or source setup, refer to installation options. PhysicsNeMo in Action Aerodynamics Weather Forecasting Unified external aerodynamics : train and compare current surface and volume models Storm…",
-        "en": "…, a basic install, optional features, or source setup, refer to installation options. PhysicsNeMo in Action Aerodynamics Weather Forecasting Unified external aerodynamics : train and compare current surface and volume models Storm…"
-      },
-      "purpose_zh": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "purpose_en": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "strengths_zh": "NVIDIA PhysicsNeMo Build, train, and scale physics AI models with PyTorch. Documentation · Examples · Models · Blog · Discussions · Contributing NVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning (…",
-      "strengths_en": "NVIDIA PhysicsNeMo Build, train, and scale physics AI models with PyTorch. Documentation · Examples · Models · Blog · Discussions · Contributing NVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning (…",
-      "innovations_zh": "…, a basic install, optional features, or source setup, refer to installation options. PhysicsNeMo in Action Aerodynamics Weather Forecasting Unified external aerodynamics : train and compare current surface and volume models Storm…",
-      "innovations_en": "…, a basic install, optional features, or source setup, refer to installation options. PhysicsNeMo in Action Aerodynamics Weather Forecasting Unified external aerodynamics : train and compare current surface and volume models Storm…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 9,
-      "full_name": "antirez/ds4",
-      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-      "language": "C",
-      "topics": [],
-      "stars": 24952,
-      "stars_delta": 53,
-      "forks": 2453,
-      "forks_delta": 5,
-      "html_url": "https://github.com/antirez/ds4",
-      "snapshot_at": "2026-12-20T12:37:18.912Z",
-      "purpose": {
-        "zh": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-        "en": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm"
-      },
-      "strengths": {
-        "zh": "DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized fi…",
-        "en": "DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized fi…"
-      },
-      "innovations": {
-        "zh": "…Metal, CUDA and ROCm), and additionally GLM 5.2 and 5.3, GLM 5.3 Flash and DeepSeek V4 PRO, and Qwen3.8 Flash Next (Metal, CUDA and ROCm on Strix Halo). If you want a smaller model that answers quickly, we also support Qwen4-35B-…",
-        "en": "…Metal, CUDA and ROCm), and additionally GLM 5.2 and 5.3, GLM 5.3 Flash and DeepSeek V4 PRO, and Qwen3.8 Flash Next (Metal, CUDA and ROCm on Strix Halo). If you want a smaller model that answers quickly, we also support Qwen4-35B-…"
-      },
-      "purpose_zh": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-      "purpose_en": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-      "strengths_zh": "DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized fi…",
-      "strengths_en": "DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized fi…",
-      "innovations_zh": "…Metal, CUDA and ROCm), and additionally GLM 5.2 and 5.3, GLM 5.3 Flash and DeepSeek V4 PRO, and Qwen3.8 Flash Next (Metal, CUDA and ROCm on Strix Halo). If you want a smaller model that answers quickly, we also support Qwen4-35B-…",
-      "innovations_en": "…Metal, CUDA and ROCm), and additionally GLM 5.2 and 5.3, GLM 5.3 Flash and DeepSeek V4 PRO, and Qwen3.8 Flash Next (Metal, CUDA and ROCm on Strix Halo). If you want a smaller model that answers quickly, we also support Qwen4-35B-…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 10,
-      "full_name": "0x4m4/hexstrike-ai",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "language": "Python",
-      "topics": [
-        "0x4m4",
-        "ai",
-        "ai-agents",
-        "ai-cybersecurity",
-        "ai-hacking",
-        "ai-penetration-testing",
-        "ai-security-tool",
-        "artificial-intelligence",
-        "ctf-tools",
-        "generative-ai",
-        "hexstrike",
-        "kali-linux",
-        "kali-tools",
-        "llm",
-        "llm-integration",
-        "mcp",
-        "mcp-server",
-        "mcp-tools",
-        "pentesting",
-        "pentesting-tools"
-      ],
-      "stars": 16045,
-      "stars_delta": 207,
-      "forks": 3292,
-      "forks_delta": 12,
-      "html_url": "https://github.com/0x4m4/hexstrike-ai",
-      "snapshot_at": "2026-12-20T12:37:18.912Z",
-      "purpose": {
-        "zh": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-        "en": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities."
-      },
-      "strengths": {
-        "zh": "HexStrike AI MCP Agents v6.0 AI-Powered MCP Cybersecurity Automation Platform Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents Owned & developed by OTT Cybersecurity LLC \ud83d…",
-        "en": "HexStrike AI MCP Agents v6.0 AI-Powered MCP Cybersecurity Automation Platform Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents Owned & developed by OTT Cybersecurity LLC \ud83d…"
-      },
-      "innovations": {
-        "zh": "…exStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence. How It Works 1. AI Agent Connection - Claude, GPT, or other MCP-compatible agents con…",
-        "en": "…exStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence. How It Works 1. AI Agent Connection - Claude, GPT, or other MCP-compatible agents con…"
-      },
-      "purpose_zh": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "purpose_en": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "strengths_zh": "HexStrike AI MCP Agents v6.0 AI-Powered MCP Cybersecurity Automation Platform Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents Owned & developed by OTT Cybersecurity LLC \ud83d…",
-      "strengths_en": "HexStrike AI MCP Agents v6.0 AI-Powered MCP Cybersecurity Automation Platform Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents Owned & developed by OTT Cybersecurity LLC \ud83d…",
-      "innovations_zh": "…exStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence. How It Works 1. AI Agent Connection - Claude, GPT, or other MCP-compatible agents con…",
-      "innovations_en": "…exStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence. How It Works 1. AI Agent Connection - Claude, GPT, or other MCP-compatible agents con…",
-      "insights_source": "readme-excerpt"
-    },
-    {
       "rank": 11,
-      "full_name": "seemoo-lab/openhaystack",
-      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-      "language": "Swift",
-      "topics": [
-        "airtag",
-        "apple",
-        "bluetooth",
-        "find-my",
-        "location-tracker",
-        "macos",
-        "microbit",
-        "offline-finding",
-        "reverse-engineering"
-      ],
-      "stars": 15188,
-      "stars_delta": 166,
-      "forks": 778,
-      "forks_delta": 22,
-      "html_url": "https://github.com/seemoo-lab/openhaystack",
-      "snapshot_at": "2026-12-20T12:37:18.912Z",
-      "purpose": {
-        "zh": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-        "en": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network."
-      },
-      "strengths": {
-        "zh": "OpenHaystack OpenHaystack is a framework for tracking personal Bluetooth devices via Apple's massive Find My network. Use it to create your own tracking tags that you can append to physical objects (keyrings, backpacks, ...) or in…",
-        "en": "OpenHaystack OpenHaystack is a framework for tracking personal Bluetooth devices via Apple's massive Find My network. Use it to create your own tracking tags that you can append to physical objects (keyrings, backpacks, ...) or in…"
-      },
-      "innovations": {
-        "zh": "…quirements - Installation - Usage - How does Apple's Find My network work? - Pairing - Losing - Finding - Searching - How to track other Bluetooth devices? - OpenHaystack Mobile - Authors - References - License What is OpenHaystac…",
-        "en": "…quirements - Installation - Usage - How does Apple's Find My network work? - Pairing - Losing - Finding - Searching - How to track other Bluetooth devices? - OpenHaystack Mobile - Authors - References - License What is OpenHaystac…"
-      },
-      "purpose_zh": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-      "purpose_en": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-      "strengths_zh": "OpenHaystack OpenHaystack is a framework for tracking personal Bluetooth devices via Apple's massive Find My network. Use it to create your own tracking tags that you can append to physical objects (keyrings, backpacks, ...) or in…",
-      "strengths_en": "OpenHaystack OpenHaystack is a framework for tracking personal Bluetooth devices via Apple's massive Find My network. Use it to create your own tracking tags that you can append to physical objects (keyrings, backpacks, ...) or in…",
-      "innovations_zh": "…quirements - Installation - Usage - How does Apple's Find My network work? - Pairing - Losing - Finding - Searching - How to track other Bluetooth devices? - OpenHaystack Mobile - Authors - References - License What is OpenHaystac…",
-      "innovations_en": "…quirements - Installation - Usage - How does Apple's Find My network work? - Pairing - Losing - Finding - Searching - How to track other Bluetooth devices? - OpenHaystack Mobile - Authors - References - License What is OpenHaystac…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 12,
       "full_name": "immich-app/immich",
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
@@ -505,12 +450,12 @@
         "typescript",
         "videos"
       ],
-      "stars": 122619,
-      "stars_delta": 200,
-      "forks": 7970,
-      "forks_delta": 9,
+      "stars": 122898,
+      "stars_delta": 279,
+      "forks": 7976,
+      "forks_delta": 6,
       "html_url": "https://github.com/immich-app/immich",
-      "snapshot_at": "2026-12-20T12:37:18.912Z",
+      "snapshot_at": "2026-12-20T21:45:48.153Z",
       "purpose": {
         "zh": "High performance self-hosted photo and video management solution.",
         "en": "High performance self-hosted photo and video management solution."
@@ -532,82 +477,96 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 13,
-      "full_name": "google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "language": "Python",
+      "rank": 12,
+      "full_name": "openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
       "topics": [
-        "gemini",
-        "gemini-api",
-        "skills"
+        "agents",
+        "ai",
+        "cybersecurity",
+        "hacking",
+        "llm",
+        "pentest",
+        "sast",
+        "security"
       ],
-      "stars": 7358,
-      "stars_delta": 175,
-      "forks": 734,
-      "forks_delta": 11,
-      "html_url": "https://github.com/google-gemini/gemini-skills",
-      "snapshot_at": "2026-12-20T12:37:18.912Z",
+      "stars": 2824,
+      "stars_delta": 512,
+      "forks": 528,
+      "forks_delta": 0,
+      "html_url": "https://github.com/openhackai/OpenHack",
+      "snapshot_at": "2026-12-20T21:45:48.153Z",
       "purpose": {
-        "zh": "Skills for the Gemini API, SDK and model/agent interactions",
-        "en": "Skills for the Gemini API, SDK and model/agent interactions"
+        "zh": "The #1 Open Source Pentest Harness",
+        "en": "The #1 Open Source Pentest Harness"
       },
       "strengths": {
-        "zh": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
-        "en": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…"
+        "zh": "OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboar…",
+        "en": "OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboar…"
       },
       "innovations": {
-        "zh": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
-        "en": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…"
+        "zh": "…confirmed finding comes with a proof of concept to run yourself. - Pentests test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See…",
+        "en": "…confirmed finding comes with a proof of concept to run yourself. - Pentests test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See…"
       },
-      "purpose_zh": "Skills for the Gemini API, SDK and model/agent interactions",
-      "purpose_en": "Skills for the Gemini API, SDK and model/agent interactions",
-      "strengths_zh": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
-      "strengths_en": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
-      "innovations_zh": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
-      "innovations_en": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
+      "purpose_zh": "The #1 Open Source Pentest Harness",
+      "purpose_en": "The #1 Open Source Pentest Harness",
+      "strengths_zh": "OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboar…",
+      "strengths_en": "OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboar…",
+      "innovations_zh": "…confirmed finding comes with a proof of concept to run yourself. - Pentests test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See…",
+      "innovations_en": "…confirmed finding comes with a proof of concept to run yourself. - Pentests test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 14,
-      "full_name": "HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "rank": 13,
+      "full_name": "debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "topics": [
-        "ai-agent",
-        "algorithmic-trading",
-        "backtesting",
-        "fintech",
-        "llm",
-        "mcp",
-        "multi-agent",
-        "python",
-        "quantitative-finance",
-        "trading"
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative",
+        "huggingface",
+        "local-first",
+        "mlx",
+        "omnivoice-studio",
+        "speech-to-text",
+        "text-to-speech",
+        "transcription",
+        "translate",
+        "tts",
+        "voice-ai",
+        "voice-cloning",
+        "voice-generation",
+        "voicestudio",
+        "workflow"
       ],
-      "stars": 40982,
-      "stars_delta": 176,
-      "forks": 6601,
-      "forks_delta": 19,
-      "html_url": "https://github.com/HKUDS/Vibe-Trading",
-      "snapshot_at": "2026-12-20T12:37:18.912Z",
+      "stars": 131330,
+      "stars_delta": 656,
+      "forks": 14800,
+      "forks_delta": 0,
+      "html_url": "https://github.com/debpalash/VoiceStudio",
+      "snapshot_at": "2026-12-20T21:45:48.153Z",
       "purpose": {
-        "zh": "\"Vibe-Trading: Your Personal Trading Agent\"",
-        "en": "\"Vibe-Trading: Your Personal Trading Agent\""
+        "zh": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "en": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
       },
       "strengths": {
-        "zh": "English 中文 日本語 한국어 العربية Español Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report &nbsp; GitHub topic rankings by s…",
-        "en": "English 中文 日本語 한국어 العربية Español Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report &nbsp; GitHub topic rankings by s…"
+        "zh": "VoiceStudio AI voice studio. On your device. Clone, design, dub, dictate, transcribe and narrate in 646 languages. Runs on your laptop, desktop, servers, phone, tablets and more Website · Download · Get started · Docs · VoiceStudi…",
+        "en": "VoiceStudio AI voice studio. On your device. Clone, design, dub, dictate, transcribe and narrate in 646 languages. Runs on your laptop, desktop, servers, phone, tablets and more Website · Download · Get started · Docs · VoiceStudi…"
       },
       "innovations": {
-        "zh": "…nbsp;&middot;&nbsp; Features &nbsp;&middot;&nbsp; Shadow Account &nbsp;&middot;&nbsp; Demo &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Examples &nbsp;&middot;&nbsp; API / MCP &nbsp;&middot;&nbsp; Roadmap &nbsp;&middot;&n…",
-        "en": "…nbsp;&middot;&nbsp; Features &nbsp;&middot;&nbsp; Shadow Account &nbsp;&middot;&nbsp; Demo &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Examples &nbsp;&middot;&nbsp; API / MCP &nbsp;&middot;&nbsp; Roadmap &nbsp;&middot;&n…"
+        "zh": "…hasa Indonesia · 🇮🇹 Italiano · 🇳🇱 Nederlands · 🇵🇱 Polski · 🇵🇹 Português · 🇹🇭 ไทย · 🇹🇷 Türkçe · 🇹🇼 繁體中文 · 🇺🇦 Українська · 🇻🇳 Tiếng Việt Strategic sponsors · Special sponsor Demo workspace · Default dark theme · Wa…",
+        "en": "…hasa Indonesia · 🇮🇹 Italiano · 🇳🇱 Nederlands · 🇵🇱 Polski · 🇵🇹 Português · 🇹🇭 ไทย · 🇹🇷 Türkçe · 🇹🇼 繁體中文 · 🇺🇦 Українська · 🇻🇳 Tiếng Việt Strategic sponsors · Special sponsor Demo workspace · Default dark theme · Wa…"
       },
-      "purpose_zh": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "purpose_en": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "strengths_zh": "English 中文 日本語 한국어 العربية Español Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report &nbsp; GitHub topic rankings by s…",
-      "strengths_en": "English 中文 日本語 한국어 العربية Español Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report &nbsp; GitHub topic rankings by s…",
-      "innovations_zh": "…nbsp;&middot;&nbsp; Features &nbsp;&middot;&nbsp; Shadow Account &nbsp;&middot;&nbsp; Demo &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Examples &nbsp;&middot;&nbsp; API / MCP &nbsp;&middot;&nbsp; Roadmap &nbsp;&middot;&n…",
-      "innovations_en": "…nbsp;&middot;&nbsp; Features &nbsp;&middot;&nbsp; Shadow Account &nbsp;&middot;&nbsp; Demo &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Examples &nbsp;&middot;&nbsp; API / MCP &nbsp;&middot;&nbsp; Roadmap &nbsp;&middot;&n…",
+      "purpose_zh": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "purpose_en": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "strengths_zh": "VoiceStudio AI voice studio. On your device. Clone, design, dub, dictate, transcribe and narrate in 646 languages. Runs on your laptop, desktop, servers, phone, tablets and more Website · Download · Get started · Docs · VoiceStudi…",
+      "strengths_en": "VoiceStudio AI voice studio. On your device. Clone, design, dub, dictate, transcribe and narrate in 646 languages. Runs on your laptop, desktop, servers, phone, tablets and more Website · Download · Get started · Docs · VoiceStudi…",
+      "innovations_zh": "…hasa Indonesia · 🇮🇹 Italiano · 🇳🇱 Nederlands · 🇵🇱 Polski · 🇵🇹 Português · 🇹🇭 ไทย · 🇹🇷 Türkçe · 🇹🇼 繁體中文 · 🇺🇦 Українська · 🇻🇳 Tiếng Việt Strategic sponsors · Special sponsor Demo workspace · Default dark theme · Wa…",
+      "innovations_en": "…hasa Indonesia · 🇮🇹 Italiano · 🇳🇱 Nederlands · 🇵🇱 Polski · 🇵🇹 Português · 🇹🇭 ไทย · 🇹🇷 Türkçe · 🇹🇼 繁體中文 · 🇺🇦 Українська · 🇻🇳 Tiếng Việt Strategic sponsors · Special sponsor Demo workspace · Default dark theme · Wa…",
       "insights_source": "readme-excerpt"
     }
   ]
