@@ -29,12 +29,12 @@
         "motion-design",
         "remotion"
       ],
-      "stars": 11834,
-      "stars_delta": 275,
-      "forks": 730,
-      "forks_delta": 14,
+      "stars": 12225,
+      "stars_delta": 391,
+      "forks": 763,
+      "forks_delta": 33,
       "html_url": "https://github.com/Leonxlnx/cinetic",
-      "snapshot_at": "2026-12-24T06:23:40.667Z",
+      "snapshot_at": "2026-12-24T18:56:39.892Z",
       "purpose": {
         "zh": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "en": "Cinematic launch films and motion design from code, directed by your coding agent."
@@ -57,38 +57,90 @@
     },
     {
       "rank": 2,
-      "full_name": "openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 12983,
-      "stars_delta": 53,
-      "forks": 1508,
-      "forks_delta": 1,
-      "html_url": "https://github.com/openai/plugins",
-      "snapshot_at": "2026-12-24T06:23:40.667Z",
+      "full_name": "deepseek-ai/3FS",
+      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "language": "C++",
+      "topics": [
+        "ai-infra",
+        "distributed-file-system",
+        "erasure-coding",
+        "kvcache",
+        "rdma"
+      ],
+      "stars": 12682,
+      "stars_delta": 79,
+      "forks": 1329,
+      "forks_delta": 7,
+      "html_url": "https://github.com/deepseek-ai/3FS",
+      "snapshot_at": "2026-12-24T18:56:39.892Z",
       "purpose": {
-        "zh": "OpenAI Plugins",
-        "en": "OpenAI Plugins"
+        "zh": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+        "en": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. "
       },
       "strengths": {
-        "zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
-        "en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…"
+        "zh": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…",
+        "en": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…"
       },
       "innovations": {
-        "zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
-        "en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…"
+        "zh": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…",
+        "en": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…"
       },
-      "purpose_zh": "OpenAI Plugins",
-      "purpose_en": "OpenAI Plugins",
-      "strengths_zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
-      "strengths_en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
-      "innovations_zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
-      "innovations_en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
+      "purpose_zh": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "purpose_en": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "strengths_zh": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…",
+      "strengths_en": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…",
+      "innovations_zh": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…",
+      "innovations_en": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 3,
+      "full_name": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "topics": [
+        "ai-notetaker",
+        "byok",
+        "gpui",
+        "local-first",
+        "mcp",
+        "meeting-notes",
+        "notetaking",
+        "open-source",
+        "privacy",
+        "rust",
+        "sqlite",
+        "typescript",
+        "whisper"
+      ],
+      "stars": 14061,
+      "stars_delta": 207,
+      "forks": 1046,
+      "forks_delta": 11,
+      "html_url": "https://github.com/fastrepl/anarlog",
+      "snapshot_at": "2026-12-24T18:56:39.892Z",
+      "purpose": {
+        "zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+      },
+      "strengths": {
+        "zh": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlo…",
+        "en": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlo…"
+      },
+      "innovations": {
+        "zh": "…ribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install Platform How to inst…",
+        "en": "…ribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install Platform How to inst…"
+      },
+      "purpose_zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "purpose_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "strengths_zh": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlo…",
+      "strengths_en": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlo…",
+      "innovations_zh": "…ribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install Platform How to inst…",
+      "innovations_en": "…ribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install Platform How to inst…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 4,
       "full_name": "shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
@@ -114,12 +166,12 @@
         "pakistani-developer",
         "vibe-coding"
       ],
-      "stars": 75513,
-      "stars_delta": 83,
-      "forks": 7304,
-      "forks_delta": 5,
+      "stars": 75643,
+      "stars_delta": 130,
+      "forks": 7320,
+      "forks_delta": 16,
       "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "snapshot_at": "2026-12-24T06:23:40.667Z",
+      "snapshot_at": "2026-12-24T18:56:39.892Z",
       "purpose": {
         "zh": "from vibe coding to agentic engineering - practice makes claude perfect",
         "en": "from vibe coding to agentic engineering - practice makes claude perfect"
@@ -141,87 +193,35 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 4,
-      "full_name": "deepseek-ai/3FS",
-      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "language": "C++",
-      "topics": [
-        "ai-infra",
-        "distributed-file-system",
-        "erasure-coding",
-        "kvcache",
-        "rdma"
-      ],
-      "stars": 12603,
-      "stars_delta": 66,
-      "forks": 1322,
-      "forks_delta": 6,
-      "html_url": "https://github.com/deepseek-ai/3FS",
-      "snapshot_at": "2026-12-24T06:23:40.667Z",
-      "purpose": {
-        "zh": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-        "en": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. "
-      },
-      "strengths": {
-        "zh": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…",
-        "en": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…"
-      },
-      "innovations": {
-        "zh": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…",
-        "en": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…"
-      },
-      "purpose_zh": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "purpose_en": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "strengths_zh": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…",
-      "strengths_en": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…",
-      "innovations_zh": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…",
-      "innovations_en": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…",
-      "insights_source": "readme-excerpt"
-    },
-    {
       "rank": 5,
-      "full_name": "fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "topics": [
-        "ai-notetaker",
-        "byok",
-        "gpui",
-        "local-first",
-        "mcp",
-        "meeting-notes",
-        "notetaking",
-        "open-source",
-        "privacy",
-        "rust",
-        "sqlite",
-        "typescript",
-        "whisper"
-      ],
-      "stars": 13854,
-      "stars_delta": 48,
-      "forks": 1035,
-      "forks_delta": 4,
-      "html_url": "https://github.com/fastrepl/anarlog",
-      "snapshot_at": "2026-12-24T06:23:40.667Z",
+      "full_name": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "topics": [],
+      "stars": 9719,
+      "stars_delta": 780,
+      "forks": 920,
+      "forks_delta": 45,
+      "html_url": "https://github.com/kalil0321/reverse-api-engineer",
+      "snapshot_at": "2026-12-24T18:56:39.892Z",
       "purpose": {
-        "zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-        "en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+        "zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
       },
       "strengths": {
-        "zh": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlo…",
-        "en": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlo…"
+        "zh": "Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode --- How it works 1. You give it a website and a goal (\"fetch all App…",
+        "en": "Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode --- How it works 1. You give it a website and a goal (\"fetch all App…"
       },
       "innovations": {
-        "zh": "…ribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install Platform How to inst…",
-        "en": "…ribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install Platform How to inst…"
+        "zh": "…and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE De…",
+        "en": "…and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE De…"
       },
-      "purpose_zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "purpose_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "strengths_zh": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlo…",
-      "strengths_en": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlo…",
-      "innovations_zh": "…ribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install Platform How to inst…",
-      "innovations_en": "…ribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install Platform How to inst…",
+      "purpose_zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "purpose_en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "strengths_zh": "Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode --- How it works 1. You give it a website and a goal (\"fetch all App…",
+      "strengths_en": "Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode --- How it works 1. You give it a website and a goal (\"fetch all App…",
+      "innovations_zh": "…and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE De…",
+      "innovations_en": "…and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE De…",
       "insights_source": "readme-excerpt"
     },
     {
@@ -234,12 +234,12 @@
         "gemini-api",
         "skills"
       ],
-      "stars": 7935,
-      "stars_delta": 59,
-      "forks": 781,
-      "forks_delta": 3,
+      "stars": 8028,
+      "stars_delta": 93,
+      "forks": 793,
+      "forks_delta": 12,
       "html_url": "https://github.com/google-gemini/gemini-skills",
-      "snapshot_at": "2026-12-24T06:23:40.667Z",
+      "snapshot_at": "2026-12-24T18:56:39.892Z",
       "purpose": {
         "zh": "Skills for the Gemini API, SDK and model/agent interactions",
         "en": "Skills for the Gemini API, SDK and model/agent interactions"
@@ -262,48 +262,34 @@
     },
     {
       "rank": 7,
-      "full_name": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "ai",
-        "ai-penetration-testing",
-        "aof",
-        "autonomous-exploit-testing",
-        "cybersecurity",
-        "generative-ai",
-        "hacking",
-        "langchain",
-        "langgraph",
-        "llm",
-        "pentest",
-        "pentesting"
-      ],
-      "stars": 23276,
-      "stars_delta": 107,
-      "forks": 3953,
-      "forks_delta": 19,
-      "html_url": "https://github.com/BitterSecurity/Decepticon",
-      "snapshot_at": "2026-12-24T06:23:40.667Z",
+      "full_name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 13053,
+      "stars_delta": 70,
+      "forks": 1517,
+      "forks_delta": 9,
+      "html_url": "https://github.com/openai/plugins",
+      "snapshot_at": "2026-12-24T18:56:39.892Z",
       "purpose": {
-        "zh": "Autonomous Hacking Agent for Red Team",
-        "en": "Autonomous Hacking Agent for Red Team"
+        "zh": "OpenAI Plugins",
+        "en": "OpenAI Plugins"
       },
       "strengths": {
-        "zh": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
-        "en": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…"
+        "zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
+        "en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…"
       },
       "innovations": {
-        "zh": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
-        "en": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…"
+        "zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
+        "en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…"
       },
-      "purpose_zh": "Autonomous Hacking Agent for Red Team",
-      "purpose_en": "Autonomous Hacking Agent for Red Team",
-      "strengths_zh": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
-      "strengths_en": "Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Co…",
-      "innovations_zh": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
-      "innovations_en": "…starts the services on your machine with Docker Compose and opens the terminal CLI. Prerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — nat…",
+      "purpose_zh": "OpenAI Plugins",
+      "purpose_en": "OpenAI Plugins",
+      "strengths_zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
+      "strengths_en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
+      "innovations_zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
+      "innovations_en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
       "insights_source": "readme-excerpt"
     },
     {
@@ -320,12 +306,12 @@
         "windows",
         "windows-11"
       ],
-      "stars": 35063,
-      "stars_delta": 494,
-      "forks": 1144,
-      "forks_delta": 18,
+      "stars": 35965,
+      "stars_delta": 902,
+      "forks": 1171,
+      "forks_delta": 27,
       "html_url": "https://github.com/Ray-lea/Argus",
-      "snapshot_at": "2026-12-24T06:23:40.667Z",
+      "snapshot_at": "2026-12-24T18:56:39.892Z",
       "purpose": {
         "zh": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
         "en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
@@ -348,74 +334,6 @@
     },
     {
       "rank": 9,
-      "full_name": "kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "topics": [],
-      "stars": 8939,
-      "stars_delta": 2748,
-      "forks": 875,
-      "forks_delta": 0,
-      "html_url": "https://github.com/kalil0321/reverse-api-engineer",
-      "snapshot_at": "2026-12-24T06:23:40.667Z",
-      "purpose": {
-        "zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
-      },
-      "strengths": {
-        "zh": "Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode --- How it works 1. You give it a website and a goal (\"fetch all App…",
-        "en": "Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode --- How it works 1. You give it a website and a goal (\"fetch all App…"
-      },
-      "innovations": {
-        "zh": "…and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE De…",
-        "en": "…and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE De…"
-      },
-      "purpose_zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "purpose_en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "strengths_zh": "Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode --- How it works 1. You give it a website and a goal (\"fetch all App…",
-      "strengths_en": "Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode --- How it works 1. You give it a website and a goal (\"fetch all App…",
-      "innovations_zh": "…and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE De…",
-      "innovations_en": "…and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE De…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 10,
-      "full_name": "commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "language": "Python",
-      "topics": [
-        "advanced-driver-assistance-systems",
-        "driver-assistance-systems",
-        "robotics"
-      ],
-      "stars": 66680,
-      "stars_delta": 29,
-      "forks": 11703,
-      "forks_delta": 2,
-      "html_url": "https://github.com/commaai/openpilot",
-      "snapshot_at": "2026-12-24T06:23:40.667Z",
-      "purpose": {
-        "zh": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-        "en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
-      },
-      "strengths": {
-        "zh": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…",
-        "en": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…"
-      },
-      "innovations": {
-        "zh": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…",
-        "en": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…"
-      },
-      "purpose_zh": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "purpose_en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "strengths_zh": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…",
-      "strengths_en": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…",
-      "innovations_zh": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…",
-      "innovations_en": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 11,
       "full_name": "HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
@@ -431,12 +349,12 @@
         "quantitative-finance",
         "trading"
       ],
-      "stars": 43216,
-      "stars_delta": 92,
-      "forks": 6807,
-      "forks_delta": 10,
+      "stars": 43363,
+      "stars_delta": 147,
+      "forks": 6824,
+      "forks_delta": 17,
       "html_url": "https://github.com/HKUDS/Vibe-Trading",
-      "snapshot_at": "2026-12-24T06:23:40.667Z",
+      "snapshot_at": "2026-12-24T18:56:39.892Z",
       "purpose": {
         "zh": "\"Vibe-Trading: Your Personal Trading Agent\"",
         "en": "\"Vibe-Trading: Your Personal Trading Agent\""
@@ -458,9 +376,9 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "full_name": "sickn33/agentic-awesome-skills",
-      "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -484,12 +402,12 @@
         "mcp",
         "skill-library"
       ],
-      "stars": 54755,
-      "stars_delta": 72,
-      "forks": 7824,
-      "forks_delta": 9,
+      "stars": 54884,
+      "stars_delta": 129,
+      "forks": 7844,
+      "forks_delta": 20,
       "html_url": "https://github.com/sickn33/agentic-awesome-skills",
-      "snapshot_at": "2026-12-24T06:23:40.667Z",
+      "snapshot_at": "2026-12-24T18:56:39.892Z",
       "purpose": {
         "zh": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "en": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
@@ -511,7 +429,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "full_name": "0x4m4/hexstrike-ai",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
@@ -537,12 +455,12 @@
         "pentesting",
         "pentesting-tools"
       ],
-      "stars": 16595,
-      "stars_delta": 39,
-      "forks": 3379,
-      "forks_delta": 6,
+      "stars": 16687,
+      "stars_delta": 92,
+      "forks": 3389,
+      "forks_delta": 10,
       "html_url": "https://github.com/0x4m4/hexstrike-ai",
-      "snapshot_at": "2026-12-24T06:23:40.667Z",
+      "snapshot_at": "2026-12-24T18:56:39.892Z",
       "purpose": {
         "zh": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
         "en": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities."
@@ -564,35 +482,158 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 14,
-      "full_name": "mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
+      "rank": 12,
+      "full_name": "anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "language": "Rust",
       "topics": [],
-      "stars": 356414,
-      "stars_delta": 224,
-      "forks": 30181,
-      "forks_delta": 19,
-      "html_url": "https://github.com/mattpocock/skills",
-      "snapshot_at": "2026-12-24T06:23:40.667Z",
+      "stars": 14415,
+      "stars_delta": 3396,
+      "forks": 656,
+      "forks_delta": 0,
+      "html_url": "https://github.com/anomalyco/rune",
+      "snapshot_at": "2026-12-24T18:56:39.892Z",
       "purpose": {
-        "zh": "Skills for Real Engineers. Straight from my .agents directory.",
-        "en": "Skills for Real Engineers. Straight from my .agents directory."
+        "zh": "Rune: Native UI framework",
+        "en": "Rune: Native UI framework"
       },
       "strengths": {
-        "zh": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while do…",
-        "en": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while do…"
+        "zh": "Rune A native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs. Every app can run headless, so an agent can render to PNG, dump the element tree an…",
+        "en": "Rune A native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs. Every app can run headless, so an agent can render to PNG, dump the element tree an…"
       },
       "innovations": {
-        "zh": "…model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my ne…",
-        "en": "…model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my ne…"
+        "zh": "…then check its own work headlessly by rendering PNGs and inspecting the element tree. Build me a with Rune (github.com/anomalyco/rune). Start from examples/hello and check your work headlessly. Add it Rune is pre-release. Pin a r…",
+        "en": "…then check its own work headlessly by rendering PNGs and inspecting the element tree. Build me a with Rune (github.com/anomalyco/rune). Start from examples/hello and check your work headlessly. Add it Rune is pre-release. Pin a r…"
       },
-      "purpose_zh": "Skills for Real Engineers. Straight from my .agents directory.",
-      "purpose_en": "Skills for Real Engineers. Straight from my .agents directory.",
-      "strengths_zh": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while do…",
-      "strengths_en": "Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while do…",
-      "innovations_zh": "…model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my ne…",
-      "innovations_en": "…model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy. If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my ne…",
+      "purpose_zh": "Rune: Native UI framework",
+      "purpose_en": "Rune: Native UI framework",
+      "strengths_zh": "Rune A native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs. Every app can run headless, so an agent can render to PNG, dump the element tree an…",
+      "strengths_en": "Rune A native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs. Every app can run headless, so an agent can render to PNG, dump the element tree an…",
+      "innovations_zh": "…then check its own work headlessly by rendering PNGs and inspecting the element tree. Build me a with Rune (github.com/anomalyco/rune). Start from examples/hello and check your work headlessly. Add it Rune is pre-release. Pin a r…",
+      "innovations_en": "…then check its own work headlessly by rendering PNGs and inspecting the element tree. Build me a with Rune (github.com/anomalyco/rune). Start from examples/hello and check your work headlessly. Add it Rune is pre-release. Pin a r…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 13,
+      "full_name": "commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "topics": [
+        "advanced-driver-assistance-systems",
+        "driver-assistance-systems",
+        "robotics"
+      ],
+      "stars": 66733,
+      "stars_delta": 53,
+      "forks": 11704,
+      "forks_delta": 1,
+      "html_url": "https://github.com/commaai/openpilot",
+      "snapshot_at": "2026-12-24T18:56:39.892Z",
+      "purpose": {
+        "zh": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+      },
+      "strengths": {
+        "zh": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…",
+        "en": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…"
+      },
+      "innovations": {
+        "zh": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…",
+        "en": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…"
+      },
+      "purpose_zh": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "purpose_en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "strengths_zh": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…",
+      "strengths_en": "openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash Using openpilo…",
+      "innovations_zh": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…",
+      "innovations_en": "…the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version. 3. Supported Car: Ensure that you have one of the 325+ supported cars. 4. Car Harness: You will also n…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 14,
+      "full_name": "immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "topics": [
+        "backup-tool",
+        "flutter",
+        "google-photos",
+        "google-photos-alternative",
+        "javascript",
+        "mobile-app",
+        "nestjs",
+        "nodejs",
+        "photo-gallery",
+        "photos",
+        "photos-management",
+        "self-hosted",
+        "svelte",
+        "sveltekit",
+        "typescript",
+        "videos"
+      ],
+      "stars": 123861,
+      "stars_delta": 2189,
+      "forks": 8068,
+      "forks_delta": 0,
+      "html_url": "https://github.com/immich-app/immich",
+      "snapshot_at": "2026-12-24T18:56:39.892Z",
+      "purpose": {
+        "zh": "High performance self-hosted photo and video management solution.",
+        "en": "High performance self-hosted photo and video management solution."
+      },
+      "strengths": {
+        "zh": "High performance self-hosted photo and video management solution Català Español Français Italiano 日本語 한국어 Deutsch Nederlands Türkçe 简体中文 正體中文 Українська Русский Български Polski Português Brasileiro Svenska العربية Tiếng Việt ภาษา…",
+        "en": "High performance self-hosted photo and video management solution Català Español Français Italiano 日本語 한국어 Deutsch Nederlands Türkçe 简体中文 正體中文 Українська Русский Български Polski Português Brasileiro Svenska العربية Tiếng Việt ภาษา…"
+      },
+      "innovations": {
+        "zh": "…at https://immich.app/. Links - Documentation - About - Installation - Roadmap - Demo - Features - Translations - Contributing Demo Access the demo here. For the mobile app, you can use https://demo.immich.app for the Server Endpo…",
+        "en": "…at https://immich.app/. Links - Documentation - About - Installation - Roadmap - Demo - Features - Translations - Contributing Demo Access the demo here. For the mobile app, you can use https://demo.immich.app for the Server Endpo…"
+      },
+      "purpose_zh": "High performance self-hosted photo and video management solution.",
+      "purpose_en": "High performance self-hosted photo and video management solution.",
+      "strengths_zh": "High performance self-hosted photo and video management solution Català Español Français Italiano 日本語 한국어 Deutsch Nederlands Türkçe 简体中文 正體中文 Українська Русский Български Polski Português Brasileiro Svenska العربية Tiếng Việt ภาษา…",
+      "strengths_en": "High performance self-hosted photo and video management solution Català Español Français Italiano 日本語 한국어 Deutsch Nederlands Türkçe 简体中文 正體中文 Українська Русский Български Polski Português Brasileiro Svenska العربية Tiếng Việt ภาษา…",
+      "innovations_zh": "…at https://immich.app/. Links - Documentation - About - Installation - Roadmap - Demo - Features - Translations - Contributing Demo Access the demo here. For the mobile app, you can use https://demo.immich.app for the Server Endpo…",
+      "innovations_en": "…at https://immich.app/. Links - Documentation - About - Installation - Roadmap - Demo - Features - Translations - Contributing Demo Access the demo here. For the mobile app, you can use https://demo.immich.app for the Server Endpo…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 15,
+      "full_name": "NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "llm-evaluation",
+        "llm-security",
+        "security-scanners",
+        "vulnerability-assessment"
+      ],
+      "stars": 12989,
+      "stars_delta": 2364,
+      "forks": 1920,
+      "forks_delta": 0,
+      "html_url": "https://github.com/NVIDIA/garak",
+      "snapshot_at": "2026-12-24T18:56:39.892Z",
+      "purpose": {
+        "zh": "the LLM vulnerability scanner",
+        "en": "the LLM vulnerability scanner"
+      },
+      "strengths": {
+        "zh": "garak, LLM vulnerability scanner Generative AI Red-teaming & Assessment Kit garak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, dat…",
+        "en": "garak, LLM vulnerability scanner Generative AI Red-teaming & Assessment Kit garak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, dat…"
+      },
+      "innovations": {
+        "zh": "…at similar things. garak works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes. garak's a free tool. We love developing it and are always…",
+        "en": "…at similar things. garak works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes. garak's a free tool. We love developing it and are always…"
+      },
+      "purpose_zh": "the LLM vulnerability scanner",
+      "purpose_en": "the LLM vulnerability scanner",
+      "strengths_zh": "garak, LLM vulnerability scanner Generative AI Red-teaming & Assessment Kit garak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, dat…",
+      "strengths_en": "garak, LLM vulnerability scanner Generative AI Red-teaming & Assessment Kit garak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, dat…",
+      "innovations_zh": "…at similar things. garak works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes. garak's a free tool. We love developing it and are always…",
+      "innovations_en": "…at similar things. garak works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes. garak's a free tool. We love developing it and are always…",
       "insights_source": "readme-excerpt"
     }
   ]
