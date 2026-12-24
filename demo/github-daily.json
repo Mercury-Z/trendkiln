@@ -18,544 +18,571 @@
   "items": [
     {
       "rank": 1,
-      "full_name": "NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "full_name": "mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
-      "topics": [],
-      "stars": 11104,
-      "stars_delta": 797,
-      "forks": 919,
-      "forks_delta": 59,
-      "html_url": "https://github.com/NVIDIA/NOCA",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
+      "topics": [
+        "agentops",
+        "agents",
+        "ai",
+        "ai-governance",
+        "apache-spark",
+        "evaluation",
+        "langchain",
+        "llm-evaluation",
+        "llm-observability",
+        "llmops",
+        "machine-learning",
+        "mlflow",
+        "mlops",
+        "model-management",
+        "observability",
+        "open-source",
+        "openai",
+        "prompt-engineering",
+        "self-hosted",
+        "tracing"
+      ],
+      "stars": 29737,
+      "stars_delta": 14,
+      "forks": 6812,
+      "forks_delta": 0,
+      "html_url": "https://github.com/mlflow/mlflow",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
       "purpose": {
-        "zh": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-        "en": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+        "zh": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "en": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data."
       },
       "strengths": {
-        "zh": "Run AI agents across multiple desktops from one terminal. Docs &nbsp;·&nbsp; Quick Start &nbsp;·&nbsp; CLI Reference &nbsp;·&nbsp; Examples &nbsp;·&nbsp; Paper &nbsp;·&nbsp; Blog &nbsp;·&nbsp; Security NOCA is an experimental tool…",
-        "en": "Run AI agents across multiple desktops from one terminal. Docs &nbsp;·&nbsp; Quick Start &nbsp;·&nbsp; CLI Reference &nbsp;·&nbsp; Examples &nbsp;·&nbsp; Paper &nbsp;·&nbsp; Blog &nbsp;·&nbsp; Security NOCA is an experimental tool…"
+        "zh": "The Open Source AI Engineering Platform for Agents, LLMs & Models MLflow is the largest open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimi…",
+        "en": "The Open Source AI Engineering Platform for Agents, LLMs & Models MLflow is the largest open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimi…"
       },
       "innovations": {
-        "zh": "…y the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes. NOCA provides the agent and tools to configure, run, and inspect experiments. NVIDIA OpenShell provides the sandbox the agent…",
-        "en": "…y the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes. NOCA provides the agent and tools to configure, run, and inspect experiments. NVIDIA OpenShell provides the sandbox the agent…"
+        "zh": "…ely on MLflow each day to ship AI to production with confidence. Because MLflow is fully open source, you can also self-host the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastr…",
+        "en": "…ely on MLflow each day to ship AI to production with confidence. Because MLflow is fully open source, you can also self-host the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastr…"
       },
-      "purpose_zh": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "purpose_en": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "strengths_zh": "Run AI agents across multiple desktops from one terminal. Docs &nbsp;·&nbsp; Quick Start &nbsp;·&nbsp; CLI Reference &nbsp;·&nbsp; Examples &nbsp;·&nbsp; Paper &nbsp;·&nbsp; Blog &nbsp;·&nbsp; Security NOCA is an experimental tool…",
-      "strengths_en": "Run AI agents across multiple desktops from one terminal. Docs &nbsp;·&nbsp; Quick Start &nbsp;·&nbsp; CLI Reference &nbsp;·&nbsp; Examples &nbsp;·&nbsp; Paper &nbsp;·&nbsp; Blog &nbsp;·&nbsp; Security NOCA is an experimental tool…",
-      "innovations_zh": "…y the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes. NOCA provides the agent and tools to configure, run, and inspect experiments. NVIDIA OpenShell provides the sandbox the agent…",
-      "innovations_en": "…y the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes. NOCA provides the agent and tools to configure, run, and inspect experiments. NVIDIA OpenShell provides the sandbox the agent…",
+      "purpose_zh": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "purpose_en": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "strengths_zh": "The Open Source AI Engineering Platform for Agents, LLMs & Models MLflow is the largest open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimi…",
+      "strengths_en": "The Open Source AI Engineering Platform for Agents, LLMs & Models MLflow is the largest open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimi…",
+      "innovations_zh": "…ely on MLflow each day to ship AI to production with confidence. Because MLflow is fully open source, you can also self-host the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastr…",
+      "innovations_en": "…ely on MLflow each day to ship AI to production with confidence. Because MLflow is fully open source, you can also self-host the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastr…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 2,
-      "full_name": "google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "full_name": "pydantic/pydantic",
+      "description": "Data validation using Python type hints",
       "language": "Python",
       "topics": [
-        "3dmm",
-        "digital-human",
-        "gnm",
-        "parametric-model"
+        "hints",
+        "json-schema",
+        "parsing",
+        "pydantic",
+        "python",
+        "python310",
+        "python311",
+        "python312",
+        "python313",
+        "python314",
+        "validation"
       ],
-      "stars": 8955,
-      "stars_delta": 204,
-      "forks": 802,
-      "forks_delta": 15,
-      "html_url": "https://github.com/google/GNM",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
+      "stars": 30288,
+      "stars_delta": 34,
+      "forks": 3411,
+      "forks_delta": 0,
+      "html_url": "https://github.com/pydantic/pydantic",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
       "purpose": {
-        "zh": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-        "en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+        "zh": "Data validation using Python type hints",
+        "en": "Data validation using Python type hints"
       },
       "strengths": {
-        "zh": "GNM: Generative aNthropometric Model and Ecosystem [ 🌐 Project Webpage ] Welcome to the GNM Ecosystem repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and co…",
-        "en": "GNM: Generative aNthropometric Model and Ecosystem [ 🌐 Project Webpage ] Welcome to the GNM Ecosystem repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and co…"
+        "zh": "Pydantic Validation Data validation using Python type hints. Fast and extensible, Pydantic plays nicely with your linters/IDE/brain. Define how data should be in pure, canonical Python 1+; validate it with Pydantic. Pydantic Logfi…",
+        "en": "Pydantic Validation Data validation using Python type hints. Fast and extensible, Pydantic plays nicely with your linters/IDE/brain. Define how data should be in pure, canonical Python 1+; validate it with Pydantic. Pydantic Logfi…"
       },
       "innovations": {
-        "zh": "…and appearance. GNM introduces a state-of-the-art family of parametric statistical human models and its associated perception stack. Our roadmap includes releasing a comprehensive suite of statistical models complemented by perce…",
-        "en": "…and appearance. GNM introduces a state-of-the-art family of parametric statistical human models and its associated perception stack. Our roadmap includes releasing a comprehensive suite of statistical models complemented by perce…"
+        "zh": "…actions through an integrated AI gateway. Explore Logfire’s AI observability and evaluation platform. Pydantic V1.10 vs. V2 Pydantic V2 is a ground-up rewrite that offers many new features, performance improvements, and some break…",
+        "en": "…actions through an integrated AI gateway. Explore Logfire’s AI observability and evaluation platform. Pydantic V1.10 vs. V2 Pydantic V2 is a ground-up rewrite that offers many new features, performance improvements, and some break…"
       },
-      "purpose_zh": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "purpose_en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "strengths_zh": "GNM: Generative aNthropometric Model and Ecosystem [ 🌐 Project Webpage ] Welcome to the GNM Ecosystem repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and co…",
-      "strengths_en": "GNM: Generative aNthropometric Model and Ecosystem [ 🌐 Project Webpage ] Welcome to the GNM Ecosystem repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and co…",
-      "innovations_zh": "…and appearance. GNM introduces a state-of-the-art family of parametric statistical human models and its associated perception stack. Our roadmap includes releasing a comprehensive suite of statistical models complemented by perce…",
-      "innovations_en": "…and appearance. GNM introduces a state-of-the-art family of parametric statistical human models and its associated perception stack. Our roadmap includes releasing a comprehensive suite of statistical models complemented by perce…",
+      "purpose_zh": "Data validation using Python type hints",
+      "purpose_en": "Data validation using Python type hints",
+      "strengths_zh": "Pydantic Validation Data validation using Python type hints. Fast and extensible, Pydantic plays nicely with your linters/IDE/brain. Define how data should be in pure, canonical Python 1+; validate it with Pydantic. Pydantic Logfi…",
+      "strengths_en": "Pydantic Validation Data validation using Python type hints. Fast and extensible, Pydantic plays nicely with your linters/IDE/brain. Define how data should be in pure, canonical Python 1+; validate it with Pydantic. Pydantic Logfi…",
+      "innovations_zh": "…actions through an integrated AI gateway. Explore Logfire’s AI observability and evaluation platform. Pydantic V1.10 vs. V2 Pydantic V2 is a ground-up rewrite that offers many new features, performance improvements, and some break…",
+      "innovations_en": "…actions through an integrated AI gateway. Explore Logfire’s AI observability and evaluation platform. Pydantic V1.10 vs. V2 Pydantic V2 is a ground-up rewrite that offers many new features, performance improvements, and some break…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 3,
-      "full_name": "deepseek-ai/3FS",
-      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "language": "C++",
+      "full_name": "apache/kafka",
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "language": "Java",
       "topics": [
-        "ai-infra",
-        "distributed-file-system",
-        "erasure-coding",
-        "kvcache",
-        "rdma"
+        "java",
+        "kafka",
+        "scala",
+        "streaming"
       ],
-      "stars": 12537,
-      "stars_delta": 126,
-      "forks": 1316,
-      "forks_delta": 11,
-      "html_url": "https://github.com/deepseek-ai/3FS",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
+      "stars": 34496,
+      "stars_delta": 17,
+      "forks": 15793,
+      "forks_delta": 0,
+      "html_url": "https://github.com/apache/kafka",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
       "purpose": {
-        "zh": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-        "en": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. "
+        "zh": "Apache Kafka - A distributed event streaming platform",
+        "en": "Apache Kafka - A distributed event streaming platform"
       },
       "strengths": {
-        "zh": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…",
-        "en": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…"
+        "zh": "Apache Kafka is an open-source distributed event streaming platform used by thousands of companies for high-performance data pipelines, streaming analytics, data integration, and mission-critical applications. You need to have Jav…",
+        "en": "Apache Kafka is an open-source distributed event streaming platform used by thousands of companies for high-performance data pipelines, streaming analytics, data integration, and mission-critical applications. You need to have Jav…"
       },
       "innovations": {
-        "zh": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…",
-        "en": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…"
+        "zh": "…rest, ensuring compatibility with their respective minimum Java versions. Similarly, the release parameter in scalac is set to 11 for the streams modules and 17 for the rest. Scala 2.13 is the only supported version in Apache Kafk…",
+        "en": "…rest, ensuring compatibility with their respective minimum Java versions. Similarly, the release parameter in scalac is set to 11 for the streams modules and 17 for the rest. Scala 2.13 is the only supported version in Apache Kafk…"
       },
-      "purpose_zh": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "purpose_en": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "strengths_zh": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…",
-      "strengths_en": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…",
-      "innovations_zh": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…",
-      "innovations_en": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…",
+      "purpose_zh": "Apache Kafka - A distributed event streaming platform",
+      "purpose_en": "Apache Kafka - A distributed event streaming platform",
+      "strengths_zh": "Apache Kafka is an open-source distributed event streaming platform used by thousands of companies for high-performance data pipelines, streaming analytics, data integration, and mission-critical applications. You need to have Jav…",
+      "strengths_en": "Apache Kafka is an open-source distributed event streaming platform used by thousands of companies for high-performance data pipelines, streaming analytics, data integration, and mission-critical applications. You need to have Jav…",
+      "innovations_zh": "…rest, ensuring compatibility with their respective minimum Java versions. Similarly, the release parameter in scalac is set to 11 for the streams modules and 17 for the rest. Scala 2.13 is the only supported version in Apache Kafk…",
+      "innovations_en": "…rest, ensuring compatibility with their respective minimum Java versions. Similarly, the release parameter in scalac is set to 11 for the streams modules and 17 for the rest. Scala 2.13 is the only supported version in Apache Kafk…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 4,
-      "full_name": "kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "topics": [],
-      "stars": 8531,
-      "stars_delta": 851,
-      "forks": 849,
+      "full_name": "solidjs/solid",
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "language": "TypeScript",
+      "topics": [
+        "declarative",
+        "fine-grained",
+        "javascript",
+        "jsx",
+        "performance",
+        "proxies",
+        "reactive",
+        "solid"
+      ],
+      "stars": 37237,
+      "stars_delta": 1,
+      "forks": 1265,
       "forks_delta": 0,
-      "html_url": "https://github.com/kalil0321/reverse-api-engineer",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
+      "html_url": "https://github.com/solidjs/solid",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
       "purpose": {
-        "zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+        "zh": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+        "en": "A declarative, efficient, and flexible JavaScript library for building user interfaces."
       },
       "strengths": {
-        "zh": "Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode --- How it works 1. You give it a website and a goal (\"fetch all App…",
-        "en": "Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode --- How it works 1. You give it a website and a goal (\"fetch all App…"
+        "zh": "Website • Docs • Tutorial • Playground • Discord Solid is a declarative JavaScript library for building user interfaces. Instead of a Virtual DOM, it compiles templates to real DOM nodes and updates them with fine-grained reactivi…",
+        "en": "Website • Docs • Tutorial • Playground • Discord Solid is a declarative JavaScript library for building user interfaces. Instead of a Virtual DOM, it compiles templates to real DOM nodes and updates them with fine-grained reactivi…"
       },
       "innovations": {
-        "zh": "…and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE De…",
-        "en": "…and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE De…"
+        "zh": "…lain this! Solid compiles your JSX to real DOM operations at build time. The component function runs once on mount; reactivity is per-expression, not per-render. The {doubled()} expression compiles to a tracked update that only to…",
+        "en": "…lain this! Solid compiles your JSX to real DOM operations at build time. The component function runs once on mount; reactivity is per-expression, not per-render. The {doubled()} expression compiles to a tracked update that only to…"
       },
-      "purpose_zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "purpose_en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "strengths_zh": "Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode --- How it works 1. You give it a website and a goal (\"fetch all App…",
-      "strengths_en": "Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode --- How it works 1. You give it a website and a goal (\"fetch all App…",
-      "innovations_zh": "…and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE De…",
-      "innovations_en": "…and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE De…",
+      "purpose_zh": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "purpose_en": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "strengths_zh": "Website • Docs • Tutorial • Playground • Discord Solid is a declarative JavaScript library for building user interfaces. Instead of a Virtual DOM, it compiles templates to real DOM nodes and updates them with fine-grained reactivi…",
+      "strengths_en": "Website • Docs • Tutorial • Playground • Discord Solid is a declarative JavaScript library for building user interfaces. Instead of a Virtual DOM, it compiles templates to real DOM nodes and updates them with fine-grained reactivi…",
+      "innovations_zh": "…lain this! Solid compiles your JSX to real DOM operations at build time. The component function runs once on mount; reactivity is per-expression, not per-render. The {doubled()} expression compiles to a tracked update that only to…",
+      "innovations_en": "…lain this! Solid compiles your JSX to real DOM operations at build time. The component function runs once on mount; reactivity is per-expression, not per-render. The {doubled()} expression compiles to a tracked update that only to…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 5,
-      "full_name": "google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "language": "Python",
+      "full_name": "sveltejs/svelte",
+      "description": "web development for the rest of us",
+      "language": "JavaScript",
       "topics": [
-        "google",
-        "googlecloud",
-        "skills"
+        "compiler",
+        "template",
+        "ui"
       ],
-      "stars": 27152,
-      "stars_delta": 154,
-      "forks": 2257,
-      "forks_delta": 8,
-      "html_url": "https://github.com/google/skills",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
+      "stars": 90278,
+      "stars_delta": 24,
+      "forks": 5442,
+      "forks_delta": 0,
+      "html_url": "https://github.com/sveltejs/svelte",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
       "purpose": {
-        "zh": "Agent Skills for Google products and technologies",
-        "en": "Agent Skills for Google products and technologies"
+        "zh": "web development for the rest of us",
+        "en": "web development for the rest of us"
       },
       "strengths": {
-        "zh": "Agent Skills This repository contains Agent Skills for Google products and technologies, including Google Cloud. Installation When prompted, select specific skills or all skills, the target agents to configure, and the installatio…",
-        "en": "Agent Skills This repository contains Agent Skills for Google products and technologies, including Google Cloud. Installation When prompted, select specific skills or all skills, the target agents to configure, and the installatio…"
+        "zh": "What is Svelte? Svelte is a new way to build web applications. It's a compiler that takes your declarative components and converts them into efficient JavaScript that surgically updates the DOM. Learn more at the Svelte website, o…",
+        "en": "What is Svelte? Svelte is a new way to build web applications. It's a compiler that takes your declarative components and converts them into efficient JavaScript that surgically updates the DOM. Learn more at the Svelte website, o…"
       },
       "innovations": {
-        "zh": "…ls to the latest versions, run the following command. This command gives you an option to also remove obsolete skills. Available Skills - Getting started with Google Cloud - Authenticating and Authorizing to Google Cloud (IAM) - G…",
-        "en": "…ls to the latest versions, run the following command. This command gives you an option to also remove obsolete skills. Available Skills - Getting started with Google Cloud - Authenticating and Authorizing to Google Cloud (IAM) - G…"
+        "zh": "…s. If you'd like to support their efforts, please consider: - Becoming a backer on Open Collective. Funds donated via Open Collective will be used for compensating expenses related to Svelte's development such as hosting costs. If…",
+        "en": "…s. If you'd like to support their efforts, please consider: - Becoming a backer on Open Collective. Funds donated via Open Collective will be used for compensating expenses related to Svelte's development such as hosting costs. If…"
       },
-      "purpose_zh": "Agent Skills for Google products and technologies",
-      "purpose_en": "Agent Skills for Google products and technologies",
-      "strengths_zh": "Agent Skills This repository contains Agent Skills for Google products and technologies, including Google Cloud. Installation When prompted, select specific skills or all skills, the target agents to configure, and the installatio…",
-      "strengths_en": "Agent Skills This repository contains Agent Skills for Google products and technologies, including Google Cloud. Installation When prompted, select specific skills or all skills, the target agents to configure, and the installatio…",
-      "innovations_zh": "…ls to the latest versions, run the following command. This command gives you an option to also remove obsolete skills. Available Skills - Getting started with Google Cloud - Authenticating and Authorizing to Google Cloud (IAM) - G…",
-      "innovations_en": "…ls to the latest versions, run the following command. This command gives you an option to also remove obsolete skills. Available Skills - Getting started with Google Cloud - Authenticating and Authorizing to Google Cloud (IAM) - G…",
+      "purpose_zh": "web development for the rest of us",
+      "purpose_en": "web development for the rest of us",
+      "strengths_zh": "What is Svelte? Svelte is a new way to build web applications. It's a compiler that takes your declarative components and converts them into efficient JavaScript that surgically updates the DOM. Learn more at the Svelte website, o…",
+      "strengths_en": "What is Svelte? Svelte is a new way to build web applications. It's a compiler that takes your declarative components and converts them into efficient JavaScript that surgically updates the DOM. Learn more at the Svelte website, o…",
+      "innovations_zh": "…s. If you'd like to support their efforts, please consider: - Becoming a backer on Open Collective. Funds donated via Open Collective will be used for compensating expenses related to Svelte's development such as hosting costs. If…",
+      "innovations_en": "…s. If you'd like to support their efforts, please consider: - Becoming a backer on Open Collective. Funds donated via Open Collective will be used for compensating expenses related to Svelte's development such as hosting costs. If…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 6,
-      "full_name": "sickn33/agentic-awesome-skills",
-      "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
+      "full_name": "golang/go",
+      "description": "The Go programming language",
+      "language": "Go",
       "topics": [
-        "agent-skills",
-        "agentic-skills",
-        "ai-agent-skills",
-        "ai-agents",
-        "ai-coding",
-        "ai-workflows",
-        "antigravity",
-        "antigravity-skills",
-        "claude-code",
-        "claude-code-skills",
-        "codex-cli",
-        "codex-skills",
-        "cursor",
-        "cursor-skills",
-        "developer-tools",
-        "gemini-cli",
-        "gemini-skills",
-        "kiro",
-        "mcp",
-        "skill-library"
+        "go",
+        "golang",
+        "language",
+        "programming-language"
       ],
-      "stars": 54683,
-      "stars_delta": 123,
-      "forks": 7815,
-      "forks_delta": 15,
-      "html_url": "https://github.com/sickn33/agentic-awesome-skills",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
+      "stars": 138445,
+      "stars_delta": 45,
+      "forks": 19595,
+      "forks_delta": 0,
+      "html_url": "https://github.com/golang/go",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
       "purpose": {
-        "zh": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-        "en": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+        "zh": "The Go programming language",
+        "en": "The Go programming language"
       },
       "strengths": {
-        "zh": "Agentic Awesome Skills AI Skills & AAS Core &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; Agentic Awesome Skills is a library of 3,913+ installable skills for AI coding agents. Each SKILL.md file gives yo…",
-        "en": "Agentic Awesome Skills AI Skills & AAS Core &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; Agentic Awesome Skills is a library of 3,913+ installable skills for AI coding agents. Each SKILL.md file gives yo…"
+        "zh": "The Go Programming Language Go is an open source programming language that makes it easy to build simple, reliable, and efficient software. Gopher image by [Renee French][rf], licensed under [Creative Commons 4.0 Attribution licen…",
+        "en": "The Go Programming Language Go is an open source programming language that makes it easy to build simple, reliable, and efficient software. Gopher image by [Renee French][rf], licensed under [Creative Commons 4.0 Attribution licen…"
       },
       "innovations": {
-        "zh": "…ompare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?” - Browse the catalog by topic or explore the full index on GitHub. - Install individual skills with GitHub CLI and p…",
-        "en": "…ompare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?” - Browse the catalog by topic or explore the full index on GitHub. - Install individual skills with GitHub CLI and p…"
+        "zh": "…ise noted, the Go source files are distributed under the BSD-style license found in the LICENSE file. Download and Install Binary Distributions Official binary distributions are available at https://go.dev/dl/. After downloading a…",
+        "en": "…ise noted, the Go source files are distributed under the BSD-style license found in the LICENSE file. Download and Install Binary Distributions Official binary distributions are available at https://go.dev/dl/. After downloading a…"
       },
-      "purpose_zh": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "purpose_en": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "strengths_zh": "Agentic Awesome Skills AI Skills & AAS Core &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; Agentic Awesome Skills is a library of 3,913+ installable skills for AI coding agents. Each SKILL.md file gives yo…",
-      "strengths_en": "Agentic Awesome Skills AI Skills & AAS Core &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; Agentic Awesome Skills is a library of 3,913+ installable skills for AI coding agents. Each SKILL.md file gives yo…",
-      "innovations_zh": "…ompare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?” - Browse the catalog by topic or explore the full index on GitHub. - Install individual skills with GitHub CLI and p…",
-      "innovations_en": "…ompare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?” - Browse the catalog by topic or explore the full index on GitHub. - Install individual skills with GitHub CLI and p…",
+      "purpose_zh": "The Go programming language",
+      "purpose_en": "The Go programming language",
+      "strengths_zh": "The Go Programming Language Go is an open source programming language that makes it easy to build simple, reliable, and efficient software. Gopher image by [Renee French][rf], licensed under [Creative Commons 4.0 Attribution licen…",
+      "strengths_en": "The Go Programming Language Go is an open source programming language that makes it easy to build simple, reliable, and efficient software. Gopher image by [Renee French][rf], licensed under [Creative Commons 4.0 Attribution licen…",
+      "innovations_zh": "…ise noted, the Go source files are distributed under the BSD-style license found in the LICENSE file. Download and Install Binary Distributions Official binary distributions are available at https://go.dev/dl/. After downloading a…",
+      "innovations_en": "…ise noted, the Go source files are distributed under the BSD-style license found in the LICENSE file. Download and Install Binary Distributions Official binary distributions are available at https://go.dev/dl/. After downloading a…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 7,
-      "full_name": "HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "language": "Python",
+      "full_name": "dmlc/xgboost",
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "language": "C++",
       "topics": [
-        "ai-agent",
-        "algorithmic-trading",
-        "backtesting",
-        "fintech",
-        "llm",
-        "mcp",
-        "multi-agent",
-        "python",
-        "quantitative-finance",
-        "trading"
+        "distributed-systems",
+        "gbdt",
+        "gbm",
+        "gbrt",
+        "machine-learning",
+        "xgboost"
       ],
-      "stars": 43124,
-      "stars_delta": 255,
-      "forks": 6797,
-      "forks_delta": 17,
-      "html_url": "https://github.com/HKUDS/Vibe-Trading",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
+      "stars": 29204,
+      "stars_delta": 5,
+      "forks": 9049,
+      "forks_delta": 0,
+      "html_url": "https://github.com/dmlc/xgboost",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
       "purpose": {
-        "zh": "\"Vibe-Trading: Your Personal Trading Agent\"",
-        "en": "\"Vibe-Trading: Your Personal Trading Agent\""
+        "zh": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+        "en": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow"
       },
       "strengths": {
-        "zh": "English 中文 日本語 한국어 العربية Español Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report &nbsp; GitHub topic rankings by s…",
-        "en": "English 中文 日本語 한국어 العربية Español Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report &nbsp; GitHub topic rankings by s…"
+        "zh": "eXtreme Gradient Boosting =========== Blog Documentation Resources Contributors Release Notes XGBoost is an optimized distributed gradient boosting library designed to be highly efficient, flexible and portable. It implements mach…",
+        "en": "eXtreme Gradient Boosting =========== Blog Documentation Resources Contributors Release Notes XGBoost is an optimized distributed gradient boosting library designed to be highly efficient, flexible and portable. It implements mach…"
       },
       "innovations": {
-        "zh": "…nbsp;&middot;&nbsp; Features &nbsp;&middot;&nbsp; Shadow Account &nbsp;&middot;&nbsp; Demo &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Examples &nbsp;&middot;&nbsp; API / MCP &nbsp;&middot;&nbsp; Roadmap &nbsp;&middot;&n…",
-        "en": "…nbsp;&middot;&nbsp; Features &nbsp;&middot;&nbsp; Shadow Account &nbsp;&middot;&nbsp; Demo &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Examples &nbsp;&middot;&nbsp; API / MCP &nbsp;&middot;&nbsp; Roadmap &nbsp;&middot;&n…"
+        "zh": "…n a fast and accurate way. The same code runs on major distributed environment (Kubernetes, Hadoop, SGE, Dask, Spark, PySpark) and can solve problems beyond billions of examples. License ------- © Contributors, 2021. Licensed unde…",
+        "en": "…n a fast and accurate way. The same code runs on major distributed environment (Kubernetes, Hadoop, SGE, Dask, Spark, PySpark) and can solve problems beyond billions of examples. License ------- © Contributors, 2021. Licensed unde…"
       },
-      "purpose_zh": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "purpose_en": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "strengths_zh": "English 中文 日本語 한국어 العربية Español Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report &nbsp; GitHub topic rankings by s…",
-      "strengths_en": "English 中文 日本語 한국어 العربية Español Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report &nbsp; GitHub topic rankings by s…",
-      "innovations_zh": "…nbsp;&middot;&nbsp; Features &nbsp;&middot;&nbsp; Shadow Account &nbsp;&middot;&nbsp; Demo &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Examples &nbsp;&middot;&nbsp; API / MCP &nbsp;&middot;&nbsp; Roadmap &nbsp;&middot;&n…",
-      "innovations_en": "…nbsp;&middot;&nbsp; Features &nbsp;&middot;&nbsp; Shadow Account &nbsp;&middot;&nbsp; Demo &nbsp;&middot;&nbsp; Quick Start &nbsp;&middot;&nbsp; Examples &nbsp;&middot;&nbsp; API / MCP &nbsp;&middot;&nbsp; Roadmap &nbsp;&middot;&n…",
+      "purpose_zh": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "purpose_en": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "strengths_zh": "eXtreme Gradient Boosting =========== Blog Documentation Resources Contributors Release Notes XGBoost is an optimized distributed gradient boosting library designed to be highly efficient, flexible and portable. It implements mach…",
+      "strengths_en": "eXtreme Gradient Boosting =========== Blog Documentation Resources Contributors Release Notes XGBoost is an optimized distributed gradient boosting library designed to be highly efficient, flexible and portable. It implements mach…",
+      "innovations_zh": "…n a fast and accurate way. The same code runs on major distributed environment (Kubernetes, Hadoop, SGE, Dask, Spark, PySpark) and can solve problems beyond billions of examples. License ------- © Contributors, 2021. Licensed unde…",
+      "innovations_en": "…n a fast and accurate way. The same code runs on major distributed environment (Kubernetes, Hadoop, SGE, Dask, Spark, PySpark) and can solve problems beyond billions of examples. License ------- © Contributors, 2021. Licensed unde…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 8,
-      "full_name": "NVIDIA/garak",
-      "description": "the LLM vulnerability scanner",
+      "full_name": "vllm-project/vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "language": "Python",
       "topics": [
-        "ai",
-        "llm-evaluation",
-        "llm-security",
-        "security-scanners",
-        "vulnerability-assessment"
+        "amd",
+        "blackwell",
+        "cuda",
+        "deepseek",
+        "deepseek-v3",
+        "gpt",
+        "gpt-oss",
+        "inference",
+        "kimi",
+        "llama",
+        "llm",
+        "llm-serving",
+        "model-serving",
+        "moe",
+        "openai",
+        "pytorch",
+        "qwen",
+        "qwen3",
+        "tpu",
+        "transformer"
       ],
-      "stars": 12909,
-      "stars_delta": 136,
-      "forks": 1901,
-      "forks_delta": 9,
-      "html_url": "https://github.com/NVIDIA/garak",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
+      "stars": 99463,
+      "stars_delta": 55,
+      "forks": 26733,
+      "forks_delta": 0,
+      "html_url": "https://github.com/vllm-project/vllm",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
       "purpose": {
-        "zh": "the LLM vulnerability scanner",
-        "en": "the LLM vulnerability scanner"
+        "zh": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+        "en": "A high-throughput and memory-efficient inference and serving engine for LLMs"
       },
       "strengths": {
-        "zh": "garak, LLM vulnerability scanner Generative AI Red-teaming & Assessment Kit garak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, dat…",
-        "en": "garak, LLM vulnerability scanner Generative AI Red-teaming & Assessment Kit garak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, dat…"
+        "zh": "Easy, fast, and cheap LLM serving for everyone Documentation Blog Paper Twitter/X User Forum Developer Slack 🔥 We have built a vLLM website to help you get started with vLLM. Please visit vllm.ai to learn more. For events, please…",
+        "en": "Easy, fast, and cheap LLM serving for everyone Documentation Blog Paper Twitter/X User Forum Developer Slack 🔥 We have built a vLLM website to help you get started with vLLM. Please visit vllm.ai to learn more. For events, please…"
       },
       "innovations": {
-        "zh": "…at similar things. garak works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes. garak's a free tool. We love developing it and are always…",
-        "en": "…at similar things. garak works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes. garak's a free tool. We love developing it and are always…"
+        "zh": "…eley, vLLM has grown into one of the most active open-source AI projects built and maintained by a diverse community of many dozens of academic institutions and companies from over 2000 contributors. vLLM is fast with: - State-of-…",
+        "en": "…eley, vLLM has grown into one of the most active open-source AI projects built and maintained by a diverse community of many dozens of academic institutions and companies from over 2000 contributors. vLLM is fast with: - State-of-…"
       },
-      "purpose_zh": "the LLM vulnerability scanner",
-      "purpose_en": "the LLM vulnerability scanner",
-      "strengths_zh": "garak, LLM vulnerability scanner Generative AI Red-teaming & Assessment Kit garak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, dat…",
-      "strengths_en": "garak, LLM vulnerability scanner Generative AI Red-teaming & Assessment Kit garak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, dat…",
-      "innovations_zh": "…at similar things. garak works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes. garak's a free tool. We love developing it and are always…",
-      "innovations_en": "…at similar things. garak works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes. garak's a free tool. We love developing it and are always…",
+      "purpose_zh": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "purpose_en": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "strengths_zh": "Easy, fast, and cheap LLM serving for everyone Documentation Blog Paper Twitter/X User Forum Developer Slack 🔥 We have built a vLLM website to help you get started with vLLM. Please visit vllm.ai to learn more. For events, please…",
+      "strengths_en": "Easy, fast, and cheap LLM serving for everyone Documentation Blog Paper Twitter/X User Forum Developer Slack 🔥 We have built a vLLM website to help you get started with vLLM. Please visit vllm.ai to learn more. For events, please…",
+      "innovations_zh": "…eley, vLLM has grown into one of the most active open-source AI projects built and maintained by a diverse community of many dozens of academic institutions and companies from over 2000 contributors. vLLM is fast with: - State-of-…",
+      "innovations_en": "…eley, vLLM has grown into one of the most active open-source AI projects built and maintained by a diverse community of many dozens of academic institutions and companies from over 2000 contributors. vLLM is fast with: - State-of-…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 9,
-      "full_name": "google-research/harness2",
-      "description": "",
-      "language": "Python",
-      "topics": [],
-      "stars": 33035,
-      "stars_delta": 204,
-      "forks": 3240,
-      "forks_delta": 13,
-      "html_url": "https://github.com/google-research/harness2",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
+      "full_name": "n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "apis",
+        "automation",
+        "cli",
+        "data-flow",
+        "development",
+        "integration-framework",
+        "integrations",
+        "ipaas",
+        "low-code",
+        "low-code-platform",
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "n8n",
+        "no-code",
+        "self-hosted",
+        "typescript",
+        "workflow",
+        "workflow-automation"
+      ],
+      "stars": 215243,
+      "stars_delta": 139,
+      "forks": 61973,
+      "forks_delta": 0,
+      "html_url": "https://github.com/n8n-io/n8n",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
       "purpose": {
-        "zh": "",
-        "en": ""
+        "zh": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+        "en": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
       },
       "strengths": {
-        "zh": "Recursive Agent Harnessing for an Open World A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system.…",
-        "en": "Recursive Agent Harnessing for an Open World A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system.…"
+        "zh": "n8n – The Platform for AI Agents and Workflow Automation Fair-code platform to build and deploy AI agents and workflows. Combine a visual canvas with custom code, run it self-hosted or in the cloud, and connect to 1500+ integratio…",
+        "en": "n8n – The Platform for AI Agents and Workflow Automation Fair-code platform to build and deploy AI agents and workflows. Combine a visual canvas with custom code, run it self-hosted or in the cloud, and connect to 1500+ integratio…"
       },
       "innovations": {
-        "zh": "…f recursion while keeping model weights fixed: Task-level recursion refines the execution harness for the current task through a contrastive Propose–Probe–Compose step: propose edits, probe their effects on the same task, and comp…",
-        "en": "…f recursion while keeping model weights fixed: Task-level recursion refines the execution harness for the current task through a contrastive Propose–Probe–Compose step: propose edits, probe their effects on the same task, and comp…"
+        "zh": "…multi-step agents using your own data, models, and tools - Model Flexibility, No Lock-In: Connect to OpenAI, Anthropic, Google, or open-source models and switch providers without changing your architecture - From Prototype to Prod…",
+        "en": "…multi-step agents using your own data, models, and tools - Model Flexibility, No Lock-In: Connect to OpenAI, Anthropic, Google, or open-source models and switch providers without changing your architecture - From Prototype to Prod…"
       },
-      "purpose_zh": "",
-      "purpose_en": "",
-      "strengths_zh": "Recursive Agent Harnessing for an Open World A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system.…",
-      "strengths_en": "Recursive Agent Harnessing for an Open World A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system.…",
-      "innovations_zh": "…f recursion while keeping model weights fixed: Task-level recursion refines the execution harness for the current task through a contrastive Propose–Probe–Compose step: propose edits, probe their effects on the same task, and comp…",
-      "innovations_en": "…f recursion while keeping model weights fixed: Task-level recursion refines the execution harness for the current task through a contrastive Propose–Probe–Compose step: propose edits, probe their effects on the same task, and comp…",
+      "purpose_zh": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "purpose_en": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "strengths_zh": "n8n – The Platform for AI Agents and Workflow Automation Fair-code platform to build and deploy AI agents and workflows. Combine a visual canvas with custom code, run it self-hosted or in the cloud, and connect to 1500+ integratio…",
+      "strengths_en": "n8n – The Platform for AI Agents and Workflow Automation Fair-code platform to build and deploy AI agents and workflows. Combine a visual canvas with custom code, run it self-hosted or in the cloud, and connect to 1500+ integratio…",
+      "innovations_zh": "…multi-step agents using your own data, models, and tools - Model Flexibility, No Lock-In: Connect to OpenAI, Anthropic, Google, or open-source models and switch providers without changing your architecture - From Prototype to Prod…",
+      "innovations_en": "…multi-step agents using your own data, models, and tools - Model Flexibility, No Lock-In: Connect to OpenAI, Anthropic, Google, or open-source models and switch providers without changing your architecture - From Prototype to Prod…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 10,
-      "full_name": "alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
+      "full_name": "electron/electron",
+      "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "language": "C++",
       "topics": [
-        "agent",
-        "agent-skills",
-        "code-review",
-        "code-review-assistant",
-        "harness",
-        "repository-level-context"
+        "c-plus-plus",
+        "chrome",
+        "css",
+        "electron",
+        "html",
+        "javascript",
+        "nodejs",
+        "v8",
+        "works-with-codespaces"
       ],
-      "stars": 60337,
-      "stars_delta": 105,
-      "forks": 4676,
-      "forks_delta": 6,
-      "html_url": "https://github.com/alibaba/open-code-review",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
+      "stars": 124567,
+      "stars_delta": 17,
+      "forks": 18011,
+      "forks_delta": 0,
+      "html_url": "https://github.com/electron/electron",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
       "purpose": {
-        "zh": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-        "en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+        "zh": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+        "en": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS"
       },
       "strengths": {
-        "zh": "OpenCodeReview English 简体中文 日本語 한국어 Русский Türkçe Français Tiếng Việt Bahasa Indonesia Português (Brasil) --- What is Open Code Review? Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's inte…",
-        "en": "OpenCodeReview English 简体中文 日本語 한국어 Русский Türkçe Français Tiếng Việt Bahasa Indonesia Português (Brasil) --- What is Open Code Review? Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's inte…"
+        "zh": ":memo: Available Translations: 🇨🇳 🇧🇷 🇪🇸 🇯🇵 🇷🇺 🇫🇷 🇺🇸 🇩🇪. View these docs in other languages on our Crowdin project. The Electron framework lets you write cross-platform desktop applications using JavaScript, HTML an…",
+        "en": ":memo: Available Translations: 🇨🇳 🇧🇷 🇪🇸 🇯🇵 🇷🇺 🇫🇷 🇺🇸 🇩🇪. View these docs in other languages on our Crowdin project. The Electron framework lets you write cross-platform desktop applications using JavaScript, HTML an…"
       },
       "innovations": {
-        "zh": "…lidation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started. It reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use c…",
-        "en": "…lidation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started. It reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use c…"
+        "zh": "…ect adheres to the Contributor Covenant code of conduct. By participating, you are expected to uphold this code. Please report unacceptable behavior to coc@electronjs.org. Installation To install prebuilt Electron binaries, use np…",
+        "en": "…ect adheres to the Contributor Covenant code of conduct. By participating, you are expected to uphold this code. Please report unacceptable behavior to coc@electronjs.org. Installation To install prebuilt Electron binaries, use np…"
       },
-      "purpose_zh": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "purpose_en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "strengths_zh": "OpenCodeReview English 简体中文 日本語 한국어 Русский Türkçe Français Tiếng Việt Bahasa Indonesia Português (Brasil) --- What is Open Code Review? Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's inte…",
-      "strengths_en": "OpenCodeReview English 简体中文 日本語 한국어 Русский Türkçe Français Tiếng Việt Bahasa Indonesia Português (Brasil) --- What is Open Code Review? Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's inte…",
-      "innovations_zh": "…lidation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started. It reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use c…",
-      "innovations_en": "…lidation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started. It reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use c…",
+      "purpose_zh": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "purpose_en": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "strengths_zh": ":memo: Available Translations: 🇨🇳 🇧🇷 🇪🇸 🇯🇵 🇷🇺 🇫🇷 🇺🇸 🇩🇪. View these docs in other languages on our Crowdin project. The Electron framework lets you write cross-platform desktop applications using JavaScript, HTML an…",
+      "strengths_en": ":memo: Available Translations: 🇨🇳 🇧🇷 🇪🇸 🇯🇵 🇷🇺 🇫🇷 🇺🇸 🇩🇪. View these docs in other languages on our Crowdin project. The Electron framework lets you write cross-platform desktop applications using JavaScript, HTML an…",
+      "innovations_zh": "…ect adheres to the Contributor Covenant code of conduct. By participating, you are expected to uphold this code. Please report unacceptable behavior to coc@electronjs.org. Installation To install prebuilt Electron binaries, use np…",
+      "innovations_en": "…ect adheres to the Contributor Covenant code of conduct. By participating, you are expected to uphold this code. Please report unacceptable behavior to coc@electronjs.org. Installation To install prebuilt Electron binaries, use np…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 11,
-      "full_name": "openhackai/OpenHack",
-      "description": "The #1 Open Source Pentest Harness",
-      "language": "TypeScript",
+      "full_name": "eslint/eslint",
+      "description": "Find and fix problems in your JavaScript code.",
+      "language": "JavaScript",
       "topics": [
-        "agents",
-        "ai",
-        "cybersecurity",
-        "hacking",
-        "llm",
-        "pentest",
-        "sast",
-        "security"
+        "ecmascript",
+        "eslint",
+        "javascript",
+        "linter",
+        "static-code-analysis"
       ],
-      "stars": 5744,
-      "stars_delta": 277,
-      "forks": 853,
-      "forks_delta": 20,
-      "html_url": "https://github.com/openhackai/OpenHack",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
+      "stars": 27795,
+      "stars_delta": 4,
+      "forks": 5241,
+      "forks_delta": 0,
+      "html_url": "https://github.com/eslint/eslint",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
       "purpose": {
-        "zh": "The #1 Open Source Pentest Harness",
-        "en": "The #1 Open Source Pentest Harness"
+        "zh": "Find and fix problems in your JavaScript code.",
+        "en": "Find and fix problems in your JavaScript code."
       },
       "strengths": {
-        "zh": "OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboar…",
-        "en": "OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboar…"
+        "zh": "ESLint Website Configure ESLint Rules Contribute to ESLint Report Bugs Code of Conduct X Discord Mastodon Bluesky ESLint is a tool for identifying and reporting on patterns found in ECMAScript/JavaScript code. In many ways, it is…",
+        "en": "ESLint Website Configure ESLint Rules Contribute to ESLint Report Bugs Code of Conduct X Discord Mastodon Bluesky ESLint is a tool for identifying and reporting on patterns found in ECMAScript/JavaScript code. In many ways, it is…"
       },
       "innovations": {
-        "zh": "…confirmed finding comes with a proof of concept to run yourself. - Pentests test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See…",
-        "en": "…confirmed finding comes with a proof of concept to run yourself. - Pentests test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See…"
+        "zh": "…pluggable, every single rule is a plugin and you can add more at runtime. Table of Contents 1. Installation and Usage 1. Configuration 1. Version Support 1. Code of Conduct 1. Filing Issues 1. Frequently Asked Questions 1. Releas…",
+        "en": "…pluggable, every single rule is a plugin and you can add more at runtime. Table of Contents 1. Installation and Usage 1. Configuration 1. Version Support 1. Code of Conduct 1. Filing Issues 1. Frequently Asked Questions 1. Releas…"
       },
-      "purpose_zh": "The #1 Open Source Pentest Harness",
-      "purpose_en": "The #1 Open Source Pentest Harness",
-      "strengths_zh": "OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboar…",
-      "strengths_en": "OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboar…",
-      "innovations_zh": "…confirmed finding comes with a proof of concept to run yourself. - Pentests test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See…",
-      "innovations_en": "…confirmed finding comes with a proof of concept to run yourself. - Pentests test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See…",
+      "purpose_zh": "Find and fix problems in your JavaScript code.",
+      "purpose_en": "Find and fix problems in your JavaScript code.",
+      "strengths_zh": "ESLint Website Configure ESLint Rules Contribute to ESLint Report Bugs Code of Conduct X Discord Mastodon Bluesky ESLint is a tool for identifying and reporting on patterns found in ECMAScript/JavaScript code. In many ways, it is…",
+      "strengths_en": "ESLint Website Configure ESLint Rules Contribute to ESLint Report Bugs Code of Conduct X Discord Mastodon Bluesky ESLint is a tool for identifying and reporting on patterns found in ECMAScript/JavaScript code. In many ways, it is…",
+      "innovations_zh": "…pluggable, every single rule is a plugin and you can add more at runtime. Table of Contents 1. Installation and Usage 1. Configuration 1. Version Support 1. Code of Conduct 1. Filing Issues 1. Frequently Asked Questions 1. Releas…",
+      "innovations_en": "…pluggable, every single rule is a plugin and you can add more at runtime. Table of Contents 1. Installation and Usage 1. Configuration 1. Version Support 1. Code of Conduct 1. Filing Issues 1. Frequently Asked Questions 1. Releas…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 12,
-      "full_name": "MengTo/Skills",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "language": "HTML",
-      "topics": [],
-      "stars": 13650,
-      "stars_delta": 192,
-      "forks": 1421,
-      "forks_delta": 14,
-      "html_url": "https://github.com/MengTo/Skills",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
+      "full_name": "ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "topics": [
+        "claude",
+        "claude-code",
+        "esp32",
+        "firmware",
+        "home-assistant",
+        "home-automation",
+        "iot",
+        "mcp",
+        "monitoring",
+        "networking",
+        "pose-estimation",
+        "react",
+        "rf",
+        "self-learning",
+        "spatial-intelligence",
+        "typescript",
+        "webassembly",
+        "wifi",
+        "wifi-security"
+      ],
+      "stars": 110202,
+      "stars_delta": 649,
+      "forks": 14188,
+      "forks_delta": 0,
+      "html_url": "https://github.com/ruvnet/RuView",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
       "purpose": {
-        "zh": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
-        "en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents"
+        "zh": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+        "en": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video."
       },
       "strengths": {
-        "zh": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…",
-        "en": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…"
+        "zh": "π RuView Start here Hardware Models AI toolkit Smart home Cognitum Seed See through walls with WiFi ## Turn ordinary WiFi into a spatial intelligence / sensing system. Detect people, measure breathing and heart rate, track movemen…",
+        "en": "π RuView Start here Hardware Models AI toolkit Smart home Cognitum Seed See through walls with WiFi ## Turn ordinary WiFi into a spatial intelligence / sensing system. Detect people, measure breathing and heart rate, track movemen…"
       },
       "innovations": {
-        "zh": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…",
-        "en": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…"
+        "zh": "…a the HA-DISCO MQTT publisher, Apple Home & HomePod as a discoverable HAP-1.1 bridge, Google Home + Amazon Alexa via the same HA bridge or a Matter endpoint. Siri, Google Assistant, and Alexa can voice presence and vitals by room…",
+        "en": "…a the HA-DISCO MQTT publisher, Apple Home & HomePod as a discoverable HAP-1.1 bridge, Google Home + Amazon Alexa via the same HA bridge or a Matter endpoint. Siri, Google Assistant, and Alexa can voice presence and vitals by room…"
       },
-      "purpose_zh": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
-      "purpose_en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
-      "strengths_zh": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…",
-      "strengths_en": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…",
-      "innovations_zh": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…",
-      "innovations_en": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…",
+      "purpose_zh": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "purpose_en": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "strengths_zh": "π RuView Start here Hardware Models AI toolkit Smart home Cognitum Seed See through walls with WiFi ## Turn ordinary WiFi into a spatial intelligence / sensing system. Detect people, measure breathing and heart rate, track movemen…",
+      "strengths_en": "π RuView Start here Hardware Models AI toolkit Smart home Cognitum Seed See through walls with WiFi ## Turn ordinary WiFi into a spatial intelligence / sensing system. Detect people, measure breathing and heart rate, track movemen…",
+      "innovations_zh": "…a the HA-DISCO MQTT publisher, Apple Home & HomePod as a discoverable HAP-1.1 bridge, Google Home + Amazon Alexa via the same HA bridge or a Matter endpoint. Siri, Google Assistant, and Alexa can voice presence and vitals by room…",
+      "innovations_en": "…a the HA-DISCO MQTT publisher, Apple Home & HomePod as a discoverable HAP-1.1 bridge, Google Home + Amazon Alexa via the same HA bridge or a Matter endpoint. Siri, Google Assistant, and Alexa can voice presence and vitals by room…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 13,
-      "full_name": "1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "language": "Rust",
+      "full_name": "gohugoio/hugo",
+      "description": "The world’s fastest framework for building websites.",
+      "language": "Go",
       "topics": [
-        "ai",
-        "ai-agent",
-        "ai-coding-agent",
-        "claude",
-        "cli",
-        "coding-agent",
-        "llm",
-        "mcp",
-        "openai",
-        "rust",
-        "terminal",
-        "tui"
+        "blog-engine",
+        "cms",
+        "content-management-system",
+        "documentation-tool",
+        "go",
+        "hugo",
+        "static-site-generator"
       ],
-      "stars": 23955,
-      "stars_delta": 83,
-      "forks": 2790,
-      "forks_delta": 7,
-      "html_url": "https://github.com/1jehuang/jcode",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
+      "stars": 90965,
+      "stars_delta": 14,
+      "forks": 8493,
+      "forks_delta": 0,
+      "html_url": "https://github.com/gohugoio/hugo",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
       "purpose": {
-        "zh": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-        "en": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
+        "zh": "The world’s fastest framework for building websites.",
+        "en": "The world’s fastest framework for building websites."
       },
       "strengths": {
-        "zh": "jcode High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration (1x speed) Installation Windows: Open PowerShell (not Git Bash) and run: The installer picks x64 or A…",
-        "en": "jcode High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration (1x speed) Installation Windows: Open PowerShell (not Git Bash) and run: The installer picks x64 or A…"
+        "zh": "[Git]: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git [Go]: https://go.dev/doc/install [bep]: https://github.com/bep [bugs]: https://github.com/gohugoio/hugo/issues?q=is%3Aopen+is%3Aissue+label%3ABug [contributing]:…",
+        "en": "[Git]: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git [Go]: https://go.dev/doc/install [bep]: https://github.com/bep [bugs]: https://github.com/gohugoio/hugo/issues?q=is%3Aopen+is%3Aissue+label%3ABug [contributing]:…"
       },
       "innovations": {
-        "zh": "…update running sessions? Run: Already on a recent build? You can also run jcode update --prerelease (or /update prerelease inside jcode), and switch back anytime with jcode update --stable (or /update stable). See Update channels…",
-        "en": "…update running sessions? Run: Already on a recent build? You can also run jcode update --prerelease (or /update prerelease inside jcode), and switch back anytime with jcode update --stable (or /update stable). See Update channels…"
+        "zh": "…ost-and-deploy/deploy-with-hugo/ [documentation repository]: https://github.com/gohugoio/hugoDocs [documentation]: https://gohugo.io/documentation/ [dragonfly bsd, freebsd, netbsd, and openbsd]: https://gohugo.io/installation/bsd/…",
+        "en": "…ost-and-deploy/deploy-with-hugo/ [documentation repository]: https://github.com/gohugoio/hugoDocs [documentation]: https://gohugo.io/documentation/ [dragonfly bsd, freebsd, netbsd, and openbsd]: https://gohugo.io/installation/bsd/…"
       },
-      "purpose_zh": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "purpose_en": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "strengths_zh": "jcode High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration (1x speed) Installation Windows: Open PowerShell (not Git Bash) and run: The installer picks x64 or A…",
-      "strengths_en": "jcode High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration (1x speed) Installation Windows: Open PowerShell (not Git Bash) and run: The installer picks x64 or A…",
-      "innovations_zh": "…update running sessions? Run: Already on a recent build? You can also run jcode update --prerelease (or /update prerelease inside jcode), and switch back anytime with jcode update --stable (or /update stable). See Update channels…",
-      "innovations_en": "…update running sessions? Run: Already on a recent build? You can also run jcode update --prerelease (or /update prerelease inside jcode), and switch back anytime with jcode update --stable (or /update stable). See Update channels…",
+      "purpose_zh": "The world’s fastest framework for building websites.",
+      "purpose_en": "The world’s fastest framework for building websites.",
+      "strengths_zh": "[Git]: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git [Go]: https://go.dev/doc/install [bep]: https://github.com/bep [bugs]: https://github.com/gohugoio/hugo/issues?q=is%3Aopen+is%3Aissue+label%3ABug [contributing]:…",
+      "strengths_en": "[Git]: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git [Go]: https://go.dev/doc/install [bep]: https://github.com/bep [bugs]: https://github.com/gohugoio/hugo/issues?q=is%3Aopen+is%3Aissue+label%3ABug [contributing]:…",
+      "innovations_zh": "…ost-and-deploy/deploy-with-hugo/ [documentation repository]: https://github.com/gohugoio/hugoDocs [documentation]: https://gohugo.io/documentation/ [dragonfly bsd, freebsd, netbsd, and openbsd]: https://gohugo.io/installation/bsd/…",
+      "innovations_en": "…ost-and-deploy/deploy-with-hugo/ [documentation repository]: https://github.com/gohugoio/hugoDocs [documentation]: https://gohugo.io/documentation/ [dragonfly bsd, freebsd, netbsd, and openbsd]: https://gohugo.io/installation/bsd/…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 14,
-      "full_name": "twbs/bootstrap",
-      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-      "language": "JavaScript",
-      "topics": [
-        "bootstrap",
-        "css",
-        "css-framework",
-        "html",
-        "javascript",
-        "sass",
-        "scss"
-      ],
-      "stars": 175654,
-      "stars_delta": 100,
-      "forks": 78596,
-      "forks_delta": 4,
-      "html_url": "https://github.com/twbs/bootstrap",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
-      "purpose": {
-        "zh": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-        "en": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web."
-      },
-      "strengths": {
-        "zh": "Bootstrap Sleek, intuitive, and powerful front-end framework for faster and easier web development. Explore Bootstrap docs » Report bug · Request feature · Blog Bootstrap 6 Our default branch is for development of our Bootstrap 6…",
-        "en": "Bootstrap Sleek, intuitive, and powerful front-end framework for faster and easier web development. Explore Bootstrap docs » Report bug · Request feature · Blog Bootstrap 6 Our default branch is for development of our Bootstrap 6…"
-      },
-      "innovations": {
-        "zh": "…nd feature requests - Documentation - Contributing - Community - Versioning - Creators - Thanks - Copyright and license Quick start Several quick start options are available: - Download the latest release - Clone the repo: git clo…",
-        "en": "…nd feature requests - Documentation - Contributing - Community - Versioning - Creators - Thanks - Copyright and license Quick start Several quick start options are available: - Download the latest release - Clone the repo: git clo…"
-      },
-      "purpose_zh": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-      "purpose_en": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-      "strengths_zh": "Bootstrap Sleek, intuitive, and powerful front-end framework for faster and easier web development. Explore Bootstrap docs » Report bug · Request feature · Blog Bootstrap 6 Our default branch is for development of our Bootstrap 6…",
-      "strengths_en": "Bootstrap Sleek, intuitive, and powerful front-end framework for faster and easier web development. Explore Bootstrap docs » Report bug · Request feature · Blog Bootstrap 6 Our default branch is for development of our Bootstrap 6…",
-      "innovations_zh": "…nd feature requests - Documentation - Contributing - Community - Versioning - Creators - Thanks - Copyright and license Quick start Several quick start options are available: - Download the latest release - Clone the repo: git clo…",
-      "innovations_en": "…nd feature requests - Documentation - Contributing - Community - Versioning - Creators - Thanks - Copyright and license Quick start Several quick start options are available: - Download the latest release - Clone the repo: git clo…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 15,
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
@@ -580,12 +607,12 @@
         "uikit",
         "windsurf-ai"
       ],
-      "stars": 168476,
-      "stars_delta": 440,
-      "forks": 17598,
-      "forks_delta": 33,
+      "stars": 168841,
+      "stars_delta": 365,
+      "forks": 17624,
+      "forks_delta": 26,
       "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
       "purpose": {
         "zh": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "en": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
@@ -607,63 +634,154 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 16,
-      "full_name": "fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
+      "rank": 15,
+      "full_name": "mongodb/mongo",
+      "description": "The MongoDB Database",
+      "language": "C++",
       "topics": [
-        "ai-notetaker",
-        "byok",
-        "gpui",
-        "local-first",
-        "mcp",
-        "meeting-notes",
-        "notetaking",
-        "open-source",
-        "privacy",
-        "rust",
-        "sqlite",
-        "typescript",
-        "whisper"
+        "c-plus-plus",
+        "database",
+        "mongodb",
+        "nosql"
       ],
-      "stars": 13806,
-      "stars_delta": 211,
-      "forks": 1031,
-      "forks_delta": 9,
-      "html_url": "https://github.com/fastrepl/anarlog",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
+      "stars": 28820,
+      "stars_delta": 7,
+      "forks": 5872,
+      "forks_delta": 0,
+      "html_url": "https://github.com/mongodb/mongo",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
       "purpose": {
-        "zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-        "en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+        "zh": "The MongoDB Database",
+        "en": "The MongoDB Database"
       },
       "strengths": {
-        "zh": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlo…",
-        "en": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlo…"
+        "zh": "MongoDB README Welcome to MongoDB! Components - mongod - The database server. - mongos - Sharding router. Download MongoDB - https://www.mongodb.com/try/download/community - Using homebrew brew tap mongodb/brew - Using docker imag…",
+        "en": "MongoDB README Welcome to MongoDB! Components - mongod - The database server. - mongos - Sharding router. Download MongoDB - https://www.mongodb.com/try/download/community - Using homebrew brew tap mongodb/brew - Using docker imag…"
       },
       "innovations": {
-        "zh": "…ribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install Platform How to inst…",
-        "en": "…ribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install Platform How to inst…"
+        "zh": "…Building MongoDB. Running For command line options invoke: To run a single server database: Installing Compass You can install compass using the installcompass script packaged with MongoDB: This will download the appropriate Mongo…",
+        "en": "…Building MongoDB. Running For command line options invoke: To run a single server database: Installing Compass You can install compass using the installcompass script packaged with MongoDB: This will download the appropriate Mongo…"
       },
-      "purpose_zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "purpose_en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "strengths_zh": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlo…",
-      "strengths_en": "anarlog The local-first, open-source AI notepad for meetings. Website &nbsp;•&nbsp; Download &nbsp;•&nbsp; Docs &nbsp;•&nbsp; EU &amp; GDPR &nbsp;•&nbsp; Security &nbsp;•&nbsp; Discord &nbsp;•&nbsp; r/anarlog &nbsp;•&nbsp; @anarlo…",
-      "innovations_zh": "…ribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install Platform How to inst…",
-      "innovations_en": "…ribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: Windows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install. Install Platform How to inst…",
+      "purpose_zh": "The MongoDB Database",
+      "purpose_en": "The MongoDB Database",
+      "strengths_zh": "MongoDB README Welcome to MongoDB! Components - mongod - The database server. - mongos - Sharding router. Download MongoDB - https://www.mongodb.com/try/download/community - Using homebrew brew tap mongodb/brew - Using docker imag…",
+      "strengths_en": "MongoDB README Welcome to MongoDB! Components - mongod - The database server. - mongos - Sharding router. Download MongoDB - https://www.mongodb.com/try/download/community - Using homebrew brew tap mongodb/brew - Using docker imag…",
+      "innovations_zh": "…Building MongoDB. Running For command line options invoke: To run a single server database: Installing Compass You can install compass using the installcompass script packaged with MongoDB: This will download the appropriate Mongo…",
+      "innovations_en": "…Building MongoDB. Running For command line options invoke: To run a single server database: Installing Compass You can install compass using the installcompass script packaged with MongoDB: This will download the appropriate Mongo…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 16,
+      "full_name": "keycloak/keycloak",
+      "description": "Open Source Identity and Access Management For Modern Applications and Services",
+      "language": "Java",
+      "topics": [
+        "keycloak",
+        "oidc",
+        "saml"
+      ],
+      "stars": 38662,
+      "stars_delta": 23,
+      "forks": 9422,
+      "forks_delta": 0,
+      "html_url": "https://github.com/keycloak/keycloak",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
+      "purpose": {
+        "zh": "Open Source Identity and Access Management For Modern Applications and Services",
+        "en": "Open Source Identity and Access Management For Modern Applications and Services"
+      },
+      "strengths": {
+        "zh": "Open Source Identity and Access Management Add authentication to applications and secure services with minimum effort. No need to deal with storing users or authenticating users. Keycloak provides user federation, strong authentic…",
+        "en": "Open Source Identity and Access Management Add authentication to applications and secure services with minimum effort. No need to deal with storing users or authenticating users. Keycloak provides user federation, strong authentic…"
+      },
+      "innovations": {
+        "zh": "…eycloak Join #keycloak for general questions, or #keycloak-dev on Slack for design and development discussions, by creating an account at https://slack.cncf.io/. Reporting Security Vulnerabilities If you have found a security vuln…",
+        "en": "…eycloak Join #keycloak for general questions, or #keycloak-dev on Slack for design and development discussions, by creating an account at https://slack.cncf.io/. Reporting Security Vulnerabilities If you have found a security vuln…"
+      },
+      "purpose_zh": "Open Source Identity and Access Management For Modern Applications and Services",
+      "purpose_en": "Open Source Identity and Access Management For Modern Applications and Services",
+      "strengths_zh": "Open Source Identity and Access Management Add authentication to applications and secure services with minimum effort. No need to deal with storing users or authenticating users. Keycloak provides user federation, strong authentic…",
+      "strengths_en": "Open Source Identity and Access Management Add authentication to applications and secure services with minimum effort. No need to deal with storing users or authenticating users. Keycloak provides user federation, strong authentic…",
+      "innovations_zh": "…eycloak Join #keycloak for general questions, or #keycloak-dev on Slack for design and development discussions, by creating an account at https://slack.cncf.io/. Reporting Security Vulnerabilities If you have found a security vuln…",
+      "innovations_en": "…eycloak Join #keycloak for general questions, or #keycloak-dev on Slack for design and development discussions, by creating an account at https://slack.cncf.io/. Reporting Security Vulnerabilities If you have found a security vuln…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 17,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "topics": [],
+      "stars": 8939,
+      "stars_delta": 408,
+      "forks": 875,
+      "forks_delta": 26,
+      "html_url": "https://github.com/kalil0321/reverse-api-engineer",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
+      "purpose": {
+        "zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+      },
+      "strengths": {
+        "zh": "Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode --- How it works 1. You give it a website and a goal (\"fetch all App…",
+        "en": "Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode --- How it works 1. You give it a website and a goal (\"fetch all App…"
+      },
+      "innovations": {
+        "zh": "…and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE De…",
+        "en": "…and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE De…"
+      },
+      "purpose_zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "purpose_en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "strengths_zh": "Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode --- How it works 1. You give it a website and a goal (\"fetch all App…",
+      "strengths_en": "Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode --- How it works 1. You give it a website and a goal (\"fetch all App…",
+      "innovations_zh": "…and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE De…",
+      "innovations_en": "…and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell. No more manually opening DevTools, copying cURL commands, and gluing together a client. RAE Desktop preview Watch RAE De…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 18,
+      "full_name": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "topics": [],
+      "stars": 11430,
+      "stars_delta": 326,
+      "forks": 944,
+      "forks_delta": 25,
+      "html_url": "https://github.com/NVIDIA/NOCA",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
+      "purpose": {
+        "zh": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "en": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+      },
+      "strengths": {
+        "zh": "Run AI agents across multiple desktops from one terminal. Docs &nbsp;·&nbsp; Quick Start &nbsp;·&nbsp; CLI Reference &nbsp;·&nbsp; Examples &nbsp;·&nbsp; Paper &nbsp;·&nbsp; Blog &nbsp;·&nbsp; Security NOCA is an experimental tool…",
+        "en": "Run AI agents across multiple desktops from one terminal. Docs &nbsp;·&nbsp; Quick Start &nbsp;·&nbsp; CLI Reference &nbsp;·&nbsp; Examples &nbsp;·&nbsp; Paper &nbsp;·&nbsp; Blog &nbsp;·&nbsp; Security NOCA is an experimental tool…"
+      },
+      "innovations": {
+        "zh": "…y the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes. NOCA provides the agent and tools to configure, run, and inspect experiments. NVIDIA OpenShell provides the sandbox the agent…",
+        "en": "…y the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes. NOCA provides the agent and tools to configure, run, and inspect experiments. NVIDIA OpenShell provides the sandbox the agent…"
+      },
+      "purpose_zh": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "purpose_en": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "strengths_zh": "Run AI agents across multiple desktops from one terminal. Docs &nbsp;·&nbsp; Quick Start &nbsp;·&nbsp; CLI Reference &nbsp;·&nbsp; Examples &nbsp;·&nbsp; Paper &nbsp;·&nbsp; Blog &nbsp;·&nbsp; Security NOCA is an experimental tool…",
+      "strengths_en": "Run AI agents across multiple desktops from one terminal. Docs &nbsp;·&nbsp; Quick Start &nbsp;·&nbsp; CLI Reference &nbsp;·&nbsp; Examples &nbsp;·&nbsp; Paper &nbsp;·&nbsp; Blog &nbsp;·&nbsp; Security NOCA is an experimental tool…",
+      "innovations_zh": "…y the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes. NOCA provides the agent and tools to configure, run, and inspect experiments. NVIDIA OpenShell provides the sandbox the agent…",
+      "innovations_en": "…y the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes. NOCA provides the agent and tools to configure, run, and inspect experiments. NVIDIA OpenShell provides the sandbox the agent…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 19,
       "full_name": "earendil-works/pi",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "topics": [],
-      "stars": 128949,
-      "stars_delta": 128,
-      "forks": 16760,
-      "forks_delta": 14,
+      "stars": 129079,
+      "stars_delta": 130,
+      "forks": 16776,
+      "forks_delta": 16,
       "html_url": "https://github.com/earendil-works/pi",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
       "purpose": {
         "zh": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
         "en": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
@@ -685,172 +803,184 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 18,
-      "full_name": "Jakubantalik/transitions.dev",
-      "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-      "language": "HTML",
-      "topics": [
-        "design",
-        "motion",
-        "motionskill",
-        "product",
-        "skill",
-        "ui-design",
-        "ux",
-        "ux-design"
-      ],
-      "stars": 7893,
-      "stars_delta": 156,
-      "forks": 370,
-      "forks_delta": 8,
-      "html_url": "https://github.com/Jakubantalik/transitions.dev",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
-      "purpose": {
-        "zh": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-        "en": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow."
-      },
-      "strengths": {
-        "zh": "Transitions.dev Transitions.dev is an interactive collection of reusable CSS transitions. Each card on the index page demonstrates a different interaction pattern and ships a copy-ready, portable CSS snippet for each. Live site: h…",
-        "en": "Transitions.dev Transitions.dev is an interactive collection of reusable CSS transitions. Each card on the index page demonstrates a different interaction pattern and ships a copy-ready, portable CSS snippet for each. Live site: h…"
-      },
-      "innovations": {
-        "zh": "…agger. 3 Notification badge Diagonal slide with spring pop-in. 4 Text states swap Text swap transition with blur. 5 Menu dropdown Origin-aware open / close transition. 6 Modal open / close Modal transition with scale. 7 Panel reve…",
-        "en": "…agger. 3 Notification badge Diagonal slide with spring pop-in. 4 Text states swap Text swap transition with blur. 5 Menu dropdown Origin-aware open / close transition. 6 Modal open / close Modal transition with scale. 7 Panel reve…"
-      },
-      "purpose_zh": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-      "purpose_en": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-      "strengths_zh": "Transitions.dev Transitions.dev is an interactive collection of reusable CSS transitions. Each card on the index page demonstrates a different interaction pattern and ships a copy-ready, portable CSS snippet for each. Live site: h…",
-      "strengths_en": "Transitions.dev Transitions.dev is an interactive collection of reusable CSS transitions. Each card on the index page demonstrates a different interaction pattern and ships a copy-ready, portable CSS snippet for each. Live site: h…",
-      "innovations_zh": "…agger. 3 Notification badge Diagonal slide with spring pop-in. 4 Text states swap Text swap transition with blur. 5 Menu dropdown Origin-aware open / close transition. 6 Modal open / close Modal transition with scale. 7 Panel reve…",
-      "innovations_en": "…agger. 3 Notification badge Diagonal slide with spring pop-in. 4 Text states swap Text swap transition with blur. 5 Menu dropdown Origin-aware open / close transition. 6 Modal open / close Modal transition with scale. 7 Panel reve…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 19,
-      "full_name": "vitejs/vite",
-      "description": "Next generation frontend tooling. It's fast!",
-      "language": "TypeScript",
-      "topics": [
-        "build-tool",
-        "dev-server",
-        "frontend",
-        "hmr",
-        "vite"
-      ],
-      "stars": 85032,
-      "stars_delta": 88,
-      "forks": 9354,
-      "forks_delta": 9,
-      "html_url": "https://github.com/vitejs/vite",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
-      "purpose": {
-        "zh": "Next generation frontend tooling. It's fast!",
-        "en": "Next generation frontend tooling. It's fast!"
-      },
-      "strengths": {
-        "zh": "Vite ⚡ Next Generation Frontend Tooling - 💡 Instant Server Start - ⚡️ Lightning Fast HMR - 🛠️ Rich Features - 📦 Optimized Build - 🔩 Universal Plugin Interface - 🔑 Fully Typed APIs Vite (French word for \"quick\", pronounced /vi…",
-        "en": "Vite ⚡ Next Generation Frontend Tooling - 💡 Instant Server Start - ⚡️ Lightning Fast HMR - 🛠️ Rich Features - 📦 Optimized Build - 🔩 Universal Plugin Interface - 🔑 Fully Typed APIs Vite (French word for \"quick\", pronounced /vi…"
-      },
-      "innovations": {
-        "zh": "…that provides rich feature enhancements over native ES modules, for example extremely fast Hot Module Replacement (HMR). - A build command that bundles your code with Rolldown, pre-configured to output highly optimized static asse…",
-        "en": "…that provides rich feature enhancements over native ES modules, for example extremely fast Hot Module Replacement (HMR). - A build command that bundles your code with Rolldown, pre-configured to output highly optimized static asse…"
-      },
-      "purpose_zh": "Next generation frontend tooling. It's fast!",
-      "purpose_en": "Next generation frontend tooling. It's fast!",
-      "strengths_zh": "Vite ⚡ Next Generation Frontend Tooling - 💡 Instant Server Start - ⚡️ Lightning Fast HMR - 🛠️ Rich Features - 📦 Optimized Build - 🔩 Universal Plugin Interface - 🔑 Fully Typed APIs Vite (French word for \"quick\", pronounced /vi…",
-      "strengths_en": "Vite ⚡ Next Generation Frontend Tooling - 💡 Instant Server Start - ⚡️ Lightning Fast HMR - 🛠️ Rich Features - 📦 Optimized Build - 🔩 Universal Plugin Interface - 🔑 Fully Typed APIs Vite (French word for \"quick\", pronounced /vi…",
-      "innovations_zh": "…that provides rich feature enhancements over native ES modules, for example extremely fast Hot Module Replacement (HMR). - A build command that bundles your code with Rolldown, pre-configured to output highly optimized static asse…",
-      "innovations_en": "…that provides rich feature enhancements over native ES modules, for example extremely fast Hot Module Replacement (HMR). - A build command that bundles your code with Rolldown, pre-configured to output highly optimized static asse…",
-      "insights_source": "readme-excerpt"
-    },
-    {
       "rank": 20,
-      "full_name": "Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "full_name": "appwrite/appwrite",
+      "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
       "language": "TypeScript",
       "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-skills",
-        "launch-video",
-        "motion-design",
-        "remotion"
+        "android",
+        "appwrite",
+        "backend",
+        "backend-as-a-service",
+        "docker",
+        "firebase",
+        "firewall",
+        "flutter",
+        "hosting",
+        "ios",
+        "javascript",
+        "nextjs",
+        "react",
+        "react-native",
+        "reactnative",
+        "self-hosted",
+        "selfhosted",
+        "supabase",
+        "swift",
+        "web"
       ],
-      "stars": 11559,
-      "stars_delta": 407,
-      "forks": 716,
-      "forks_delta": 30,
-      "html_url": "https://github.com/Leonxlnx/cinetic",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
+      "stars": 59289,
+      "stars_delta": 34,
+      "forks": 5942,
+      "forks_delta": 0,
+      "html_url": "https://github.com/appwrite/appwrite",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
       "purpose": {
-        "zh": "Cinematic launch films and motion design from code, directed by your coding agent.",
-        "en": "Cinematic launch films and motion design from code, directed by your coding agent."
+        "zh": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+        "en": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more"
       },
       "strengths": {
-        "zh": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it wr…",
-        "en": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it wr…"
+        "zh": "Appwrite The open-source cloud for agents and developers. Appwrite is an MCP and agent-first platform for building and scaling apps. Give your agents Auth, Databases, Storage, Functions, Messaging, Realtime, and Hosting, all in on…",
+        "en": "Appwrite The open-source cloud for agents and developers. Appwrite is an MCP and agent-first platform for building and scaling apps. Give your agents Auth, Databases, Storage, Functions, Messaging, Realtime, and Hosting, all in on…"
       },
       "innovations": {
-        "zh": "…ps are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio i…",
-        "en": "…ps are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio i…"
+        "zh": "…rite project. Appwrite is available as a managed cloud platform and can also be self-hosted on infrastructure you control. It is designed for the AI agents in your workflow as well as for developers. Connect Cursor, Claude Code, C…",
+        "en": "…rite project. Appwrite is available as a managed cloud platform and can also be self-hosted on infrastructure you control. It is designed for the AI agents in your workflow as well as for developers. Connect Cursor, Claude Code, C…"
       },
-      "purpose_zh": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "purpose_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "strengths_zh": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it wr…",
-      "strengths_en": "Watch with sound · 60 seconds · 1080p60 · Captions · Credits Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it wr…",
-      "innovations_zh": "…ps are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio i…",
-      "innovations_en": "…ps are examples of films you can make. Install Studio · Try the edit · Study the cut · Field guide Install Studio Choose one installation method. For the standalone skill, run this in your terminal. Or copy skills/cinetic-studio i…",
+      "purpose_zh": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "purpose_en": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "strengths_zh": "Appwrite The open-source cloud for agents and developers. Appwrite is an MCP and agent-first platform for building and scaling apps. Give your agents Auth, Databases, Storage, Functions, Messaging, Realtime, and Hosting, all in on…",
+      "strengths_en": "Appwrite The open-source cloud for agents and developers. Appwrite is an MCP and agent-first platform for building and scaling apps. Give your agents Auth, Databases, Storage, Functions, Messaging, Realtime, and Hosting, all in on…",
+      "innovations_zh": "…rite project. Appwrite is available as a managed cloud platform and can also be self-hosted on infrastructure you control. It is designed for the AI agents in your workflow as well as for developers. Connect Cursor, Claude Code, C…",
+      "innovations_en": "…rite project. Appwrite is available as a managed cloud platform and can also be self-hosted on infrastructure you control. It is designed for the AI agents in your workflow as well as for developers. Connect Cursor, Claude Code, C…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 21,
-      "full_name": "hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
-      "language": "Python",
+      "full_name": "alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
       "topics": [
-        "ai",
-        "ai-deep-fake",
-        "ai-face",
-        "ai-webcam",
-        "artificial-intelligence",
-        "deep-fake",
-        "deepfake",
-        "deepfake-webcam",
-        "faceswap",
-        "fake-webcam",
-        "gan",
-        "real-time-deepfake",
-        "realtime",
-        "realtime-deepfake",
-        "realtime-face-changer",
-        "video-deepfake",
-        "webcam",
-        "webcamera"
+        "agent",
+        "agent-skills",
+        "code-review",
+        "code-review-assistant",
+        "harness",
+        "repository-level-context"
       ],
-      "stars": 101477,
-      "stars_delta": 239,
-      "forks": 14810,
-      "forks_delta": 18,
-      "html_url": "https://github.com/hacksider/Deep-Live-Cam",
-      "snapshot_at": "2026-12-23T23:14:26.497Z",
+      "stars": 60524,
+      "stars_delta": 187,
+      "forks": 4683,
+      "forks_delta": 7,
+      "html_url": "https://github.com/alibaba/open-code-review",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
       "purpose": {
-        "zh": "real time face swap and one-click video deepfake with only a single image",
-        "en": "real time face swap and one-click video deepfake with only a single image"
+        "zh": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
       },
       "strengths": {
-        "zh": "Deep-Live-Cam 2.2 Real-time face swap and video deepfake with a single click and only a single image. Disclaimer This deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists…",
-        "en": "Deep-Live-Cam 2.2 Real-time face swap and video deepfake with a single click and only a single image. Disclaimer This deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists…"
+        "zh": "OpenCodeReview English 简体中文 日本語 한국어 Русский Türkçe Français Tiếng Việt Bahasa Indonesia Português (Brasil) --- What is Open Code Review? Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's inte…",
+        "en": "OpenCodeReview English 简体中文 日本語 한국어 Русский Türkçe Français Tiếng Việt Bahasa Indonesia Português (Brasil) --- What is Open Code Review? Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's inte…"
       },
       "innovations": {
-        "zh": "…mmitted to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly…",
-        "en": "…mmitted to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly…"
+        "zh": "…lidation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started. It reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use c…",
+        "en": "…lidation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started. It reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use c…"
       },
-      "purpose_zh": "real time face swap and one-click video deepfake with only a single image",
-      "purpose_en": "real time face swap and one-click video deepfake with only a single image",
-      "strengths_zh": "Deep-Live-Cam 2.2 Real-time face swap and video deepfake with a single click and only a single image. Disclaimer This deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists…",
-      "strengths_en": "Deep-Live-Cam 2.2 Real-time face swap and video deepfake with a single click and only a single image. Disclaimer This deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists…",
-      "innovations_zh": "…mmitted to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly…",
-      "innovations_en": "…mmitted to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly…",
+      "purpose_zh": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "purpose_en": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "strengths_zh": "OpenCodeReview English 简体中文 日本語 한국어 Русский Türkçe Français Tiếng Việt Bahasa Indonesia Português (Brasil) --- What is Open Code Review? Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's inte…",
+      "strengths_en": "OpenCodeReview English 简体中文 日本語 한국어 Русский Türkçe Français Tiếng Việt Bahasa Indonesia Português (Brasil) --- What is Open Code Review? Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's inte…",
+      "innovations_zh": "…lidation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started. It reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use c…",
+      "innovations_en": "…lidation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started. It reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use c…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 22,
+      "full_name": "mrdoob/three.js",
+      "description": "JavaScript 3D Library.",
+      "language": "JavaScript",
+      "topics": [
+        "3d",
+        "augmented-reality",
+        "canvas",
+        "html5",
+        "javascript",
+        "svg",
+        "virtual-reality",
+        "webaudio",
+        "webgl",
+        "webgl2",
+        "webgpu",
+        "webxr"
+      ],
+      "stars": 122399,
+      "stars_delta": 150,
+      "forks": 37471,
+      "forks_delta": 0,
+      "html_url": "https://github.com/mrdoob/three.js",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
+      "purpose": {
+        "zh": "JavaScript 3D Library.",
+        "en": "JavaScript 3D Library."
+      },
+      "strengths": {
+        "zh": "three.js [![NPM Package][npm]][npm-url] [![Build Size][build-size]][build-size-url] [![NPM Downloads][npm-downloads]][npmtrends-url] [![jsDelivr Downloads][jsdelivr-downloads]][jsdelivr-url] [![Discord][discord]][discord-url] Java…",
+        "en": "three.js [![NPM Package][npm]][npm-url] [![Build Size][build-size]][build-size-url] [![NPM Downloads][npm-downloads]][npmtrends-url] [![jsDelivr Downloads][jsdelivr-downloads]][jsdelivr-url] [![Discord][discord]][discord-url] Java…"
+      },
+      "innovations": {
+        "zh": "…bGPU renderers but SVG and CSS3D renderers are also available as addons. Examples &mdash; Docs &mdash; Manual &mdash; Wiki &mdash; Migrating &mdash; Questions &mdash; Forum &mdash; Discord Usage This code creates a scene, a camera…",
+        "en": "…bGPU renderers but SVG and CSS3D renderers are also available as addons. Examples &mdash; Docs &mdash; Manual &mdash; Wiki &mdash; Migrating &mdash; Questions &mdash; Forum &mdash; Discord Usage This code creates a scene, a camera…"
+      },
+      "purpose_zh": "JavaScript 3D Library.",
+      "purpose_en": "JavaScript 3D Library.",
+      "strengths_zh": "three.js [![NPM Package][npm]][npm-url] [![Build Size][build-size]][build-size-url] [![NPM Downloads][npm-downloads]][npmtrends-url] [![jsDelivr Downloads][jsdelivr-downloads]][jsdelivr-url] [![Discord][discord]][discord-url] Java…",
+      "strengths_en": "three.js [![NPM Package][npm]][npm-url] [![Build Size][build-size]][build-size-url] [![NPM Downloads][npm-downloads]][npmtrends-url] [![jsDelivr Downloads][jsdelivr-downloads]][jsdelivr-url] [![Discord][discord]][discord-url] Java…",
+      "innovations_zh": "…bGPU renderers but SVG and CSS3D renderers are also available as addons. Examples &mdash; Docs &mdash; Manual &mdash; Wiki &mdash; Migrating &mdash; Questions &mdash; Forum &mdash; Discord Usage This code creates a scene, a camera…",
+      "innovations_en": "…bGPU renderers but SVG and CSS3D renderers are also available as addons. Examples &mdash; Docs &mdash; Manual &mdash; Wiki &mdash; Migrating &mdash; Questions &mdash; Forum &mdash; Discord Usage This code creates a scene, a camera…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 23,
+      "full_name": "evanw/esbuild",
+      "description": "An extremely fast bundler for the web",
+      "language": "Go",
+      "topics": [
+        "bundler",
+        "commonjs",
+        "compiler",
+        "css",
+        "esm",
+        "javascript",
+        "jsx",
+        "minifier",
+        "react",
+        "tsx",
+        "typescript"
+      ],
+      "stars": 40359,
+      "stars_delta": 4,
+      "forks": 1448,
+      "forks_delta": 0,
+      "html_url": "https://github.com/evanw/esbuild",
+      "snapshot_at": "2026-12-24T06:23:33.600Z",
+      "purpose": {
+        "zh": "An extremely fast bundler for the web",
+        "en": "An extremely fast bundler for the web"
+      },
+      "strengths": {
+        "zh": "Website Getting started Documentation Plugins FAQ Why? Our current build tools for the web are 10-100x slower than they could be: The main goal of the esbuild bundler project is to bring about a new era of build tool performance,…",
+        "en": "Website Getting started Documentation Plugins FAQ Why? Our current build tools for the web are 10-100x slower than they could be: The main goal of the esbuild bundler project is to bring about a new era of build tool performance,…"
+      },
+      "innovations": {
+        "zh": "…htforward API for CLI, JS, and Go - Bundles ESM and CommonJS modules - Bundles CSS including CSS modules - Tree shaking, minification, and source maps - Local server, watch mode, and plugins Check out the getting started instructi…",
+        "en": "…htforward API for CLI, JS, and Go - Bundles ESM and CommonJS modules - Bundles CSS including CSS modules - Tree shaking, minification, and source maps - Local server, watch mode, and plugins Check out the getting started instructi…"
+      },
+      "purpose_zh": "An extremely fast bundler for the web",
+      "purpose_en": "An extremely fast bundler for the web",
+      "strengths_zh": "Website Getting started Documentation Plugins FAQ Why? Our current build tools for the web are 10-100x slower than they could be: The main goal of the esbuild bundler project is to bring about a new era of build tool performance,…",
+      "strengths_en": "Website Getting started Documentation Plugins FAQ Why? Our current build tools for the web are 10-100x slower than they could be: The main goal of the esbuild bundler project is to bring about a new era of build tool performance,…",
+      "innovations_zh": "…htforward API for CLI, JS, and Go - Bundles ESM and CommonJS modules - Bundles CSS including CSS modules - Tree shaking, minification, and source maps - Local server, watch mode, and plugins Check out the getting started instructi…",
+      "innovations_en": "…htforward API for CLI, JS, and Go - Bundles ESM and CommonJS modules - Bundles CSS including CSS modules - Tree shaking, minification, and source maps - Local server, watch mode, and plugins Check out the getting started instructi…",
       "insights_source": "readme-excerpt"
     }
   ]
