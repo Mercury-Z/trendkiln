@@ -43,12 +43,12 @@
         "sqlite",
         "typescript"
       ],
-      "stars": 51866,
-      "stars_delta": 376,
-      "forks": 18709,
-      "forks_delta": 122,
+      "stars": 52549,
+      "stars_delta": 683,
+      "forks": 18937,
+      "forks_delta": 228,
       "html_url": "https://github.com/BaaRai/ARTEX",
-      "snapshot_at": "2026-12-25T06:26:43.591Z",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
       "purpose": {
         "zh": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
@@ -71,6 +71,45 @@
     },
     {
       "rank": 2,
+      "full_name": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "topics": [
+        "blackwell",
+        "cuda",
+        "llm-inference",
+        "local-llm",
+        "moe",
+        "nvidia"
+      ],
+      "stars": 9970,
+      "stars_delta": 7833,
+      "forks": 1731,
+      "forks_delta": 0,
+      "html_url": "https://github.com/jesdga95/basalt",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
+      "purpose": {
+        "zh": "Local inference engine optimized for NVIDIA Blackwell",
+        "en": "Local inference engine optimized for NVIDIA Blackwell"
+      },
+      "strengths": {
+        "zh": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B (opt-in), Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4, GLM-5.3-Flash, Mistr…",
+        "en": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B (opt-in), Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4, GLM-5.3-Flash, Mistr…"
+      },
+      "innovations": {
+        "zh": "…rm64, sm121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basaltllm.com. Help wanted: spare Black…",
+        "en": "…rm64, sm121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basaltllm.com. Help wanted: spare Black…"
+      },
+      "purpose_zh": "Local inference engine optimized for NVIDIA Blackwell",
+      "purpose_en": "Local inference engine optimized for NVIDIA Blackwell",
+      "strengths_zh": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B (opt-in), Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4, GLM-5.3-Flash, Mistr…",
+      "strengths_en": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B (opt-in), Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4, GLM-5.3-Flash, Mistr…",
+      "innovations_zh": "…rm64, sm121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basaltllm.com. Help wanted: spare Black…",
+      "innovations_en": "…rm64, sm121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basaltllm.com. Help wanted: spare Black…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 3,
       "full_name": "p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
@@ -83,12 +122,12 @@
         "llm",
         "transformer"
       ],
-      "stars": 49862,
-      "stars_delta": 39,
-      "forks": 11349,
-      "forks_delta": 23,
+      "stars": 49907,
+      "stars_delta": 45,
+      "forks": 11379,
+      "forks_delta": 30,
       "html_url": "https://github.com/p-e-w/heretic",
-      "snapshot_at": "2026-12-25T06:26:43.591Z",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
       "purpose": {
         "zh": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
@@ -110,17 +149,17 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "full_name": "openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "topics": [],
-      "stars": 13096,
-      "stars_delta": 43,
-      "forks": 1519,
-      "forks_delta": 2,
+      "stars": 13157,
+      "stars_delta": 61,
+      "forks": 1531,
+      "forks_delta": 12,
       "html_url": "https://github.com/openai/plugins",
-      "snapshot_at": "2026-12-25T06:26:43.591Z",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
       "purpose": {
         "zh": "OpenAI Plugins",
         "en": "OpenAI Plugins"
@@ -142,7 +181,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "full_name": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
@@ -168,12 +207,12 @@
         "worktrees",
         "yc-backed"
       ],
-      "stars": 211698,
-      "stars_delta": 1252,
-      "forks": 13753,
-      "forks_delta": 92,
+      "stars": 213120,
+      "stars_delta": 1422,
+      "forks": 13858,
+      "forks_delta": 105,
       "html_url": "https://github.com/stablyai/orca",
-      "snapshot_at": "2026-12-25T06:26:43.591Z",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
       "purpose": {
         "zh": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
@@ -195,7 +234,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "full_name": "langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
@@ -221,12 +260,12 @@
         "telegram",
         "wechat"
       ],
-      "stars": 26977,
-      "stars_delta": 75,
-      "forks": 2546,
-      "forks_delta": 5,
+      "stars": 27086,
+      "stars_delta": 109,
+      "forks": 2556,
+      "forks_delta": 10,
       "html_url": "https://github.com/langbot-app/LangBot",
-      "snapshot_at": "2026-12-25T06:26:43.591Z",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
       "purpose": {
         "zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
@@ -248,197 +287,17 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 6,
-      "full_name": "mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-agent",
-        "artificial-intelligence",
-        "automation",
-        "claude-code-plugin",
-        "claude-code-skills",
-        "claude-skills",
-        "codex",
-        "cursor",
-        "dsh-plugin",
-        "instagram",
-        "llms",
-        "mcp-server",
-        "openclaw",
-        "osint",
-        "python3",
-        "reddit",
-        "tiktok",
-        "twitter",
-        "youtube"
-      ],
-      "stars": 87431,
-      "stars_delta": 107,
-      "forks": 7780,
-      "forks_delta": 16,
-      "html_url": "https://github.com/mvanhorn/last30days-skill",
-      "snapshot_at": "2026-12-25T06:26:43.591Z",
-      "purpose": {
-        "zh": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-        "en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
-      },
-      "strengths": {
-        "zh": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…",
-        "en": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…"
-      },
-      "innovations": {
-        "zh": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…",
-        "en": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…"
-      },
-      "purpose_zh": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "purpose_en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "strengths_zh": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…",
-      "strengths_en": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…",
-      "innovations_zh": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…",
-      "innovations_en": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…",
-      "insights_source": "readme-excerpt"
-    },
-    {
       "rank": 7,
-      "full_name": "VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": "",
-      "topics": [
-        "awesome-list",
-        "design-md",
-        "design-system",
-        "design-tokens",
-        "figma",
-        "landing-page",
-        "vibe-coding",
-        "vibe-design",
-        "vibecoding"
-      ],
-      "stars": 145941,
-      "stars_delta": 260,
-      "forks": 15612,
-      "forks_delta": 19,
-      "html_url": "https://github.com/VoltAgent/awesome-design-md",
-      "snapshot_at": "2026-12-25T06:26:43.591Z",
-      "purpose": {
-        "zh": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-        "en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
-      },
-      "strengths": {
-        "zh": "Curated collection of DESIGN.md analysis by developer focused websites. Awesome DESIGN.md Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visua…",
-        "en": "Curated collection of DESIGN.md analysis by developer focused websites. Awesome DESIGN.md Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visua…"
-      },
-      "innovations": {
-        "zh": "…outputs. What is DESIGN.md? DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your proje…",
-        "en": "…outputs. What is DESIGN.md? DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your proje…"
-      },
-      "purpose_zh": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "purpose_en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "strengths_zh": "Curated collection of DESIGN.md analysis by developer focused websites. Awesome DESIGN.md Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visua…",
-      "strengths_en": "Curated collection of DESIGN.md analysis by developer focused websites. Awesome DESIGN.md Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visua…",
-      "innovations_zh": "…outputs. What is DESIGN.md? DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your proje…",
-      "innovations_en": "…outputs. What is DESIGN.md? DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your proje…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 8,
-      "full_name": "google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "language": "Python",
-      "topics": [
-        "gemini",
-        "gemini-api",
-        "skills"
-      ],
-      "stars": 8091,
-      "stars_delta": 63,
-      "forks": 799,
-      "forks_delta": 6,
-      "html_url": "https://github.com/google-gemini/gemini-skills",
-      "snapshot_at": "2026-12-25T06:26:43.591Z",
-      "purpose": {
-        "zh": "Skills for the Gemini API, SDK and model/agent interactions",
-        "en": "Skills for the Gemini API, SDK and model/agent interactions"
-      },
-      "strengths": {
-        "zh": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
-        "en": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…"
-      },
-      "innovations": {
-        "zh": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
-        "en": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…"
-      },
-      "purpose_zh": "Skills for the Gemini API, SDK and model/agent interactions",
-      "purpose_en": "Skills for the Gemini API, SDK and model/agent interactions",
-      "strengths_zh": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
-      "strengths_en": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
-      "innovations_zh": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
-      "innovations_en": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 9,
-      "full_name": "elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "language": "Python",
-      "topics": [
-        "ai-security",
-        "anthropic",
-        "application-security",
-        "bug-bounty",
-        "bugbounty",
-        "bugcrowd",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "ethical-hacking",
-        "hackerone",
-        "offensive-security",
-        "pentesting",
-        "red-team",
-        "security-tools",
-        "web-security"
-      ],
-      "stars": 40802,
-      "stars_delta": 64,
-      "forks": 3533,
-      "forks_delta": 6,
-      "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "snapshot_at": "2026-12-25T06:26:43.591Z",
-      "purpose": {
-        "zh": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
-      },
-      "strengths": {
-        "zh": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability…",
-        "en": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability…"
-      },
-      "innovations": {
-        "zh": "…hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --- Wh…",
-        "en": "…hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --- Wh…"
-      },
-      "purpose_zh": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "purpose_en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "strengths_zh": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability…",
-      "strengths_en": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability…",
-      "innovations_zh": "…hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --- Wh…",
-      "innovations_en": "…hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --- Wh…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 10,
       "full_name": "MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
       "topics": [],
-      "stars": 13941,
-      "stars_delta": 66,
-      "forks": 1448,
-      "forks_delta": 6,
+      "stars": 14017,
+      "stars_delta": 76,
+      "forks": 1456,
+      "forks_delta": 8,
       "html_url": "https://github.com/MengTo/Skills",
-      "snapshot_at": "2026-12-25T06:26:43.591Z",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
       "purpose": {
         "zh": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
         "en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents"
@@ -460,7 +319,85 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 11,
+      "rank": 8,
+      "full_name": "VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "",
+      "topics": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "landing-page",
+        "vibe-coding",
+        "vibe-design",
+        "vibecoding"
+      ],
+      "stars": 146217,
+      "stars_delta": 276,
+      "forks": 15627,
+      "forks_delta": 15,
+      "html_url": "https://github.com/VoltAgent/awesome-design-md",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
+      "purpose": {
+        "zh": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+      },
+      "strengths": {
+        "zh": "Curated collection of DESIGN.md analysis by developer focused websites. Awesome DESIGN.md Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visua…",
+        "en": "Curated collection of DESIGN.md analysis by developer focused websites. Awesome DESIGN.md Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visua…"
+      },
+      "innovations": {
+        "zh": "…outputs. What is DESIGN.md? DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your proje…",
+        "en": "…outputs. What is DESIGN.md? DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your proje…"
+      },
+      "purpose_zh": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "purpose_en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "strengths_zh": "Curated collection of DESIGN.md analysis by developer focused websites. Awesome DESIGN.md Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visua…",
+      "strengths_en": "Curated collection of DESIGN.md analysis by developer focused websites. Awesome DESIGN.md Copy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visua…",
+      "innovations_zh": "…outputs. What is DESIGN.md? DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your proje…",
+      "innovations_en": "…outputs. What is DESIGN.md? DESIGN.md is a plain-text design system document that AI agents read to generate consistent UI. It's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your proje…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 9,
+      "full_name": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "topics": [
+        "gemini",
+        "gemini-api",
+        "skills"
+      ],
+      "stars": 8183,
+      "stars_delta": 92,
+      "forks": 807,
+      "forks_delta": 8,
+      "html_url": "https://github.com/google-gemini/gemini-skills",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
+      "purpose": {
+        "zh": "Skills for the Gemini API, SDK and model/agent interactions",
+        "en": "Skills for the Gemini API, SDK and model/agent interactions"
+      },
+      "strengths": {
+        "zh": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
+        "en": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…"
+      },
+      "innovations": {
+        "zh": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
+        "en": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…"
+      },
+      "purpose_zh": "Skills for the Gemini API, SDK and model/agent interactions",
+      "purpose_en": "Skills for the Gemini API, SDK and model/agent interactions",
+      "strengths_zh": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
+      "strengths_en": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
+      "innovations_zh": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
+      "innovations_en": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 10,
       "full_name": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
@@ -486,12 +423,12 @@
         "skills",
         "zed-extension"
       ],
-      "stars": 44375,
-      "stars_delta": 72,
-      "forks": 2923,
-      "forks_delta": 4,
+      "stars": 44463,
+      "stars_delta": 88,
+      "forks": 2926,
+      "forks_delta": 3,
       "html_url": "https://github.com/mksglu/context-mode",
-      "snapshot_at": "2026-12-25T06:26:43.591Z",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
       "purpose": {
         "zh": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
@@ -513,17 +450,163 @@
       "insights_source": "readme-excerpt"
     },
     {
+      "rank": 11,
+      "full_name": "mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "artificial-intelligence",
+        "automation",
+        "claude-code-plugin",
+        "claude-code-skills",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "dsh-plugin",
+        "instagram",
+        "llms",
+        "mcp-server",
+        "openclaw",
+        "osint",
+        "python3",
+        "reddit",
+        "tiktok",
+        "twitter",
+        "youtube"
+      ],
+      "stars": 87555,
+      "stars_delta": 124,
+      "forks": 7790,
+      "forks_delta": 10,
+      "html_url": "https://github.com/mvanhorn/last30days-skill",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
+      "purpose": {
+        "zh": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+        "en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
+      },
+      "strengths": {
+        "zh": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…",
+        "en": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…"
+      },
+      "innovations": {
+        "zh": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…",
+        "en": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…"
+      },
+      "purpose_zh": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "purpose_en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "strengths_zh": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…",
+      "strengths_en": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…",
+      "innovations_zh": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…",
+      "innovations_en": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…",
+      "insights_source": "readme-excerpt"
+    },
+    {
       "rank": 12,
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "topics": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "ethical-hacking",
+        "hackerone",
+        "offensive-security",
+        "pentesting",
+        "red-team",
+        "security-tools",
+        "web-security"
+      ],
+      "stars": 40886,
+      "stars_delta": 84,
+      "forks": 3542,
+      "forks_delta": 9,
+      "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
+      "purpose": {
+        "zh": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
+      },
+      "strengths": {
+        "zh": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability…",
+        "en": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability…"
+      },
+      "innovations": {
+        "zh": "…hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --- Wh…",
+        "en": "…hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --- Wh…"
+      },
+      "purpose_zh": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "purpose_en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "strengths_zh": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability…",
+      "strengths_en": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability…",
+      "innovations_zh": "…hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --- Wh…",
+      "innovations_en": "…hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --- Wh…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 13,
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "stars": 77361,
+      "stars_delta": 46586,
+      "forks": 3212,
+      "forks_delta": 0,
+      "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
+      "purpose": {
+        "zh": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+        "en": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
+      },
+      "strengths": {
+        "zh": "English · 简体中文 · 日本語 · Русский · 한국어 · Español A community client for DeepSeek Harness and other coding agents, on Android · iOS · HarmonyOS · Windows · macOS · Linux ( user guide · architecture ). &emsp; &emsp; Android arm64 APK…",
+        "en": "English · 简体中文 · 日本語 · Русский · 한국어 · Español A community client for DeepSeek Harness and other coding agents, on Android · iOS · HarmonyOS · Windows · macOS · Linux ( user guide · architecture ). &emsp; &emsp; Android arm64 APK…"
+      },
+      "innovations": {
+        "zh": "…other agents, in one app Chat with DSH natively on your phone, or switch to Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Code, Goose, Pi, and custom ACP agents in the same UI. Enter an API key once under Model Chan…",
+        "en": "…other agents, in one app Chat with DSH natively on your phone, or switch to Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Code, Goose, Pi, and custom ACP agents in the same UI. Enter an API key once under Model Chan…"
+      },
+      "purpose_zh": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "purpose_en": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "strengths_zh": "English · 简体中文 · 日本語 · Русский · 한국어 · Español A community client for DeepSeek Harness and other coding agents, on Android · iOS · HarmonyOS · Windows · macOS · Linux ( user guide · architecture ). &emsp; &emsp; Android arm64 APK…",
+      "strengths_en": "English · 简体中文 · 日本語 · Русский · 한국어 · Español A community client for DeepSeek Harness and other coding agents, on Android · iOS · HarmonyOS · Windows · macOS · Linux ( user guide · architecture ). &emsp; &emsp; Android arm64 APK…",
+      "innovations_zh": "…other agents, in one app Chat with DSH natively on your phone, or switch to Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Code, Goose, Pi, and custom ACP agents in the same UI. Enter an API key once under Model Chan…",
+      "innovations_en": "…other agents, in one app Chat with DSH natively on your phone, or switch to Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Code, Goose, Pi, and custom ACP agents in the same UI. Enter an API key once under Model Chan…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 14,
       "full_name": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "topics": [],
-      "stars": 27628,
-      "stars_delta": 70,
-      "forks": 3033,
-      "forks_delta": 14,
+      "stars": 27732,
+      "stars_delta": 104,
+      "forks": 3045,
+      "forks_delta": 12,
       "html_url": "https://github.com/cursor/plugins",
-      "snapshot_at": "2026-12-25T06:26:43.591Z",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
       "purpose": {
         "zh": "Cursor plugin specification and official plugins",
         "en": "Cursor plugin specification and official plugins"
@@ -545,7 +628,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 13,
+      "rank": 15,
       "full_name": "thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
@@ -561,12 +644,12 @@
         "mastra",
         "react"
       ],
-      "stars": 25368,
-      "stars_delta": 129,
-      "forks": 1671,
-      "forks_delta": 9,
+      "stars": 25799,
+      "stars_delta": 431,
+      "forks": 1697,
+      "forks_delta": 26,
       "html_url": "https://github.com/thesysdev/openui",
-      "snapshot_at": "2026-12-25T06:26:43.591Z",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
       "purpose": {
         "zh": "The Open Standard for Generative UI",
         "en": "The Open Standard for Generative UI"
@@ -588,7 +671,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 14,
+      "rank": 16,
       "full_name": "wondelai/skills",
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
@@ -613,12 +696,12 @@
         "skillsmp",
         "ux"
       ],
-      "stars": 3885,
-      "stars_delta": 54,
-      "forks": 382,
-      "forks_delta": 2,
+      "stars": 3964,
+      "stars_delta": 79,
+      "forks": 388,
+      "forks_delta": 6,
       "html_url": "https://github.com/wondelai/skills",
-      "snapshot_at": "2026-12-25T06:26:43.591Z",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
       "purpose": {
         "zh": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
         "en": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents."
@@ -640,58 +723,17 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 15,
-      "full_name": "pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "language": "TypeScript",
-      "topics": [
-        "agent-orchestration",
-        "agents",
-        "ai",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "code",
-        "vibe-coding"
-      ],
-      "stars": 111295,
-      "stars_delta": 562,
-      "forks": 18392,
-      "forks_delta": 70,
-      "html_url": "https://github.com/pingdotgg/t3code",
-      "snapshot_at": "2026-12-25T06:26:43.591Z",
-      "purpose": {
-        "zh": "",
-        "en": ""
-      },
-      "strengths": {
-        "zh": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…",
-        "en": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…"
-      },
-      "innovations": {
-        "zh": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…",
-        "en": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…"
-      },
-      "purpose_zh": "",
-      "purpose_en": "",
-      "strengths_zh": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…",
-      "strengths_en": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…",
-      "innovations_zh": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…",
-      "innovations_en": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 16,
+      "rank": 17,
       "full_name": "google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 18947,
-      "stars_delta": 24,
-      "forks": 1657,
+      "stars": 18984,
+      "stars_delta": 37,
+      "forks": 1661,
       "forks_delta": 4,
       "html_url": "https://github.com/google-labs-code/stitch-skills",
-      "snapshot_at": "2026-12-25T06:26:43.591Z",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
       "purpose": {
         "zh": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
@@ -713,90 +755,136 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 17,
-      "full_name": "anthropics/skills",
-      "description": "Public repository for Agent Skills",
+      "rank": 18,
+      "full_name": "unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "topics": [
-        "agent-skills"
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "image-generation",
+        "llama",
+        "llm",
+        "llms",
+        "openai",
+        "python",
+        "qwen",
+        "reinforcement-learning",
+        "self-hosted",
+        "stable-diffusion",
+        "text-to-speech",
+        "tts",
+        "ui",
+        "unsloth"
       ],
-      "stars": 212018,
-      "stars_delta": 271,
-      "forks": 24714,
-      "forks_delta": 22,
-      "html_url": "https://github.com/anthropics/skills",
-      "snapshot_at": "2026-12-25T06:26:43.591Z",
+      "stars": 85196,
+      "stars_delta": 5215,
+      "forks": 7996,
+      "forks_delta": 0,
+      "html_url": "https://github.com/unslothai/unsloth",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
       "purpose": {
-        "zh": "Public repository for Agent Skills",
-        "en": "Public repository for Agent Skills"
+        "zh": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+        "en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
       },
       "strengths": {
-        "zh": "Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io. Skills Skills are folders of instructions, scripts, and resources that Claude loa…",
-        "en": "Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io. Skills Skills are folders of instructions, scripts, and resources that Claude loa…"
+        "zh": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…",
+        "en": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…"
       },
       "innovations": {
-        "zh": "…your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks. For more information, check out: - What are skills? - Using skills in Claude - How to create custom skill…",
-        "en": "…your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks. For more information, check out: - What are skills? - Using skills in Claude - How to create custom skill…"
+        "zh": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…",
+        "en": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…"
       },
-      "purpose_zh": "Public repository for Agent Skills",
-      "purpose_en": "Public repository for Agent Skills",
-      "strengths_zh": "Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io. Skills Skills are folders of instructions, scripts, and resources that Claude loa…",
-      "strengths_en": "Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io. Skills Skills are folders of instructions, scripts, and resources that Claude loa…",
-      "innovations_zh": "…your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks. For more information, check out: - What are skills? - Using skills in Claude - How to create custom skill…",
-      "innovations_en": "…your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks. For more information, check out: - What are skills? - Using skills in Claude - How to create custom skill…",
+      "purpose_zh": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "purpose_en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "strengths_zh": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…",
+      "strengths_en": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…",
+      "innovations_zh": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…",
+      "innovations_en": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 18,
-      "full_name": "lemomo-ai/lemo-opuscar",
-      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "language": "JavaScript",
+      "rank": 19,
+      "full_name": "pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
       "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-short-film",
-        "ai-video",
-        "animation",
-        "canvas",
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
         "claude",
         "claude-code",
-        "claude-code-plugin",
-        "claude-code-skill",
-        "creative-coding",
-        "ffmpeg",
-        "filmmaking",
-        "motion-graphics",
-        "opus-5-5",
-        "prompt-library",
-        "text-to-speech",
-        "threejs",
-        "video-production",
-        "webgl"
+        "code",
+        "vibe-coding"
       ],
-      "stars": 33089,
-      "stars_delta": 173,
-      "forks": 4382,
-      "forks_delta": 13,
-      "html_url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "snapshot_at": "2026-12-25T06:26:43.591Z",
+      "stars": 111985,
+      "stars_delta": 690,
+      "forks": 18463,
+      "forks_delta": 71,
+      "html_url": "https://github.com/pingdotgg/t3code",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
       "purpose": {
-        "zh": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-        "en": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的"
+        "zh": "",
+        "en": ""
       },
       "strengths": {
-        "zh": "Lemo-Opuscar 99 film styles for your coding agent. Pick one, bring your story, and the agent makes the film, entirely in code. 99 种影片风格，每种都配一支完全用代码做出来的短片 · 🇨🇳 中文用户请看 简体中文说明 ▶ Open the gallery · 中文画廊 Official repo: github.com/lem…",
-        "en": "Lemo-Opuscar 99 film styles for your coding agent. Pick one, bring your story, and the agent makes the film, entirely in code. 99 种影片风格，每种都配一支完全用代码做出来的短片 · 🇨🇳 中文用户请看 简体中文说明 ▶ Open the gallery · 中文画廊 Official repo: github.com/lem…"
+        "zh": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…",
+        "en": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…"
       },
       "innovations": {
-        "zh": "…work; set effort to high (in Claude Code, type /effort high). Other models may not reproduce the styles well, so use them with care. 🆕 New - 2026-11-26 · 20,000 stars, thank you! A new thank-you film, Twenty Thousand Dominoes: on…",
-        "en": "…work; set effort to high (in Claude Code, type /effort high). Other models may not reproduce the styles well, so use them with care. 🆕 New - 2026-11-26 · 20,000 stars, thank you! A new thank-you film, Twenty Thousand Dominoes: on…"
+        "zh": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…",
+        "en": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…"
       },
-      "purpose_zh": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "purpose_en": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "strengths_zh": "Lemo-Opuscar 99 film styles for your coding agent. Pick one, bring your story, and the agent makes the film, entirely in code. 99 种影片风格，每种都配一支完全用代码做出来的短片 · 🇨🇳 中文用户请看 简体中文说明 ▶ Open the gallery · 中文画廊 Official repo: github.com/lem…",
-      "strengths_en": "Lemo-Opuscar 99 film styles for your coding agent. Pick one, bring your story, and the agent makes the film, entirely in code. 99 种影片风格，每种都配一支完全用代码做出来的短片 · 🇨🇳 中文用户请看 简体中文说明 ▶ Open the gallery · 中文画廊 Official repo: github.com/lem…",
-      "innovations_zh": "…work; set effort to high (in Claude Code, type /effort high). Other models may not reproduce the styles well, so use them with care. 🆕 New - 2026-11-26 · 20,000 stars, thank you! A new thank-you film, Twenty Thousand Dominoes: on…",
-      "innovations_en": "…work; set effort to high (in Claude Code, type /effort high). Other models may not reproduce the styles well, so use them with care. 🆕 New - 2026-11-26 · 20,000 stars, thank you! A new thank-you film, Twenty Thousand Dominoes: on…",
+      "purpose_zh": "",
+      "purpose_en": "",
+      "strengths_zh": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…",
+      "strengths_en": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…",
+      "innovations_zh": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…",
+      "innovations_en": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 20,
+      "full_name": "jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "topics": [
+        "apple-silicon",
+        "inference-server",
+        "llm",
+        "macos",
+        "mlx",
+        "openai-api"
+      ],
+      "stars": 26298,
+      "stars_delta": 2411,
+      "forks": 2540,
+      "forks_delta": 0,
+      "html_url": "https://github.com/jundot/omlx",
+      "snapshot_at": "2026-12-25T18:50:37.183Z",
+      "purpose": {
+        "zh": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+        "en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
+      },
+      "strengths": {
+        "zh": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…",
+        "en": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…"
+      },
+      "innovations": {
+        "zh": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
+        "en": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…"
+      },
+      "purpose_zh": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "purpose_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "strengths_zh": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…",
+      "strengths_en": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…",
+      "innovations_zh": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
+      "innovations_en": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
       "insights_source": "readme-excerpt"
     }
   ]
