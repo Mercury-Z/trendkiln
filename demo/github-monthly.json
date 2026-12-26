@@ -43,12 +43,12 @@
         "sqlite",
         "typescript"
       ],
-      "stars": 53041,
-      "stars_delta": 492,
-      "forks": 19078,
-      "forks_delta": 141,
+      "stars": 53327,
+      "stars_delta": 286,
+      "forks": 19184,
+      "forks_delta": 106,
       "html_url": "https://github.com/BaaRai/ARTEX",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
       "purpose": {
         "zh": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
@@ -82,12 +82,12 @@
         "moe",
         "nvidia"
       ],
-      "stars": 10069,
-      "stars_delta": 99,
-      "forks": 1743,
-      "forks_delta": 12,
+      "stars": 10143,
+      "stars_delta": 74,
+      "forks": 1757,
+      "forks_delta": 14,
       "html_url": "https://github.com/jesdga95/basalt",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
       "purpose": {
         "zh": "Local inference engine optimized for NVIDIA Blackwell",
         "en": "Local inference engine optimized for NVIDIA Blackwell"
@@ -122,12 +122,12 @@
         "llm",
         "transformer"
       ],
-      "stars": 49945,
-      "stars_delta": 38,
-      "forks": 11397,
-      "forks_delta": 18,
+      "stars": 49974,
+      "stars_delta": 29,
+      "forks": 11412,
+      "forks_delta": 15,
       "html_url": "https://github.com/p-e-w/heretic",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
       "purpose": {
         "zh": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
@@ -150,91 +150,6 @@
     },
     {
       "rank": 4,
-      "full_name": "openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 13203,
-      "stars_delta": 46,
-      "forks": 1534,
-      "forks_delta": 3,
-      "html_url": "https://github.com/openai/plugins",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
-      "purpose": {
-        "zh": "OpenAI Plugins",
-        "en": "OpenAI Plugins"
-      },
-      "strengths": {
-        "zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
-        "en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…"
-      },
-      "innovations": {
-        "zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
-        "en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…"
-      },
-      "purpose_zh": "OpenAI Plugins",
-      "purpose_en": "OpenAI Plugins",
-      "strengths_zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
-      "strengths_en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
-      "innovations_zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
-      "innovations_en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 5,
-      "full_name": "stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "topics": [
-        "ade",
-        "agent-ide",
-        "ai-agents",
-        "automation",
-        "bot",
-        "claude-code",
-        "codex",
-        "ghostty",
-        "grok-bot",
-        "hermes-agent",
-        "mobile-app",
-        "openclaw",
-        "opencode",
-        "orchestration",
-        "pi",
-        "runtime",
-        "swarm",
-        "terminal",
-        "worktrees",
-        "yc-backed"
-      ],
-      "stars": 213845,
-      "stars_delta": 725,
-      "forks": 13922,
-      "forks_delta": 64,
-      "html_url": "https://github.com/stablyai/orca",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
-      "purpose": {
-        "zh": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
-      },
-      "strengths": {
-        "zh": "Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский Bots inside your agent IDE. Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or yo…",
-        "en": "Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский Bots inside your agent IDE. Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or yo…"
-      },
-      "innovations": {
-        "zh": "…back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversa…",
-        "en": "…back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversa…"
-      },
-      "purpose_zh": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "purpose_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "strengths_zh": "Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский Bots inside your agent IDE. Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or yo…",
-      "strengths_en": "Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский Bots inside your agent IDE. Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or yo…",
-      "innovations_zh": "…back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversa…",
-      "innovations_en": "…back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversa…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 6,
       "full_name": "langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
@@ -260,12 +175,12 @@
         "telegram",
         "wechat"
       ],
-      "stars": 27173,
-      "stars_delta": 87,
-      "forks": 2561,
-      "forks_delta": 5,
+      "stars": 27218,
+      "stars_delta": 45,
+      "forks": 2569,
+      "forks_delta": 8,
       "html_url": "https://github.com/langbot-app/LangBot",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
       "purpose": {
         "zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
@@ -287,39 +202,92 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 7,
-      "full_name": "MengTo/Skills",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "language": "HTML",
+      "rank": 5,
+      "full_name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
       "topics": [],
-      "stars": 14079,
-      "stars_delta": 62,
-      "forks": 1462,
-      "forks_delta": 6,
-      "html_url": "https://github.com/MengTo/Skills",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
+      "stars": 13224,
+      "stars_delta": 21,
+      "forks": 1537,
+      "forks_delta": 3,
+      "html_url": "https://github.com/openai/plugins",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
       "purpose": {
-        "zh": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
-        "en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents"
+        "zh": "OpenAI Plugins",
+        "en": "OpenAI Plugins"
       },
       "strengths": {
-        "zh": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…",
-        "en": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…"
+        "zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
+        "en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…"
       },
       "innovations": {
-        "zh": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…",
-        "en": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…"
+        "zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
+        "en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…"
       },
-      "purpose_zh": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
-      "purpose_en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
-      "strengths_zh": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…",
-      "strengths_en": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…",
-      "innovations_zh": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…",
-      "innovations_en": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…",
+      "purpose_zh": "OpenAI Plugins",
+      "purpose_en": "OpenAI Plugins",
+      "strengths_zh": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
+      "strengths_en": "Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp…",
+      "innovations_zh": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
+      "innovations_en": "…he standard plugins/ directory. API key login users have a separate marketplace at .agents/plugins/apimarketplace.json. Highlighted richer examples in this repo include: - plugins/figma for usefigma, Code to Canvas, Code Connect,…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "full_name": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "topics": [
+        "ade",
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty",
+        "grok-bot",
+        "hermes-agent",
+        "mobile-app",
+        "openclaw",
+        "opencode",
+        "orchestration",
+        "pi",
+        "runtime",
+        "swarm",
+        "terminal",
+        "worktrees",
+        "yc-backed"
+      ],
+      "stars": 214563,
+      "stars_delta": 718,
+      "forks": 13975,
+      "forks_delta": 53,
+      "html_url": "https://github.com/stablyai/orca",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
+      "purpose": {
+        "zh": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+      },
+      "strengths": {
+        "zh": "Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский Bots inside your agent IDE. Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or yo…",
+        "en": "Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский Bots inside your agent IDE. Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or yo…"
+      },
+      "innovations": {
+        "zh": "…back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversa…",
+        "en": "…back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversa…"
+      },
+      "purpose_zh": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "purpose_en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "strengths_zh": "Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский Bots inside your agent IDE. Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or yo…",
+      "strengths_en": "Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский Bots inside your agent IDE. Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or yo…",
+      "innovations_zh": "…back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversa…",
+      "innovations_en": "…back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in. Overview · Security · Docs → Chat or Terminal Run any agent in Chat UI or as the raw CLI, and move a conversa…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 7,
       "full_name": "VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
@@ -334,12 +302,12 @@
         "vibe-design",
         "vibecoding"
       ],
-      "stars": 146427,
-      "stars_delta": 210,
-      "forks": 15629,
-      "forks_delta": 2,
+      "stars": 146585,
+      "stars_delta": 158,
+      "forks": 15636,
+      "forks_delta": 7,
       "html_url": "https://github.com/VoltAgent/awesome-design-md",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
       "purpose": {
         "zh": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
@@ -361,7 +329,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "full_name": "google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
@@ -370,12 +338,12 @@
         "gemini-api",
         "skills"
       ],
-      "stars": 8242,
-      "stars_delta": 59,
-      "forks": 812,
-      "forks_delta": 5,
+      "stars": 8262,
+      "stars_delta": 20,
+      "forks": 813,
+      "forks_delta": 1,
       "html_url": "https://github.com/google-gemini/gemini-skills",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
       "purpose": {
         "zh": "Skills for the Gemini API, SDK and model/agent interactions",
         "en": "Skills for the Gemini API, SDK and model/agent interactions"
@@ -397,7 +365,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "full_name": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
@@ -423,12 +391,12 @@
         "skills",
         "zed-extension"
       ],
-      "stars": 44529,
-      "stars_delta": 66,
-      "forks": 2929,
-      "forks_delta": 3,
+      "stars": 44611,
+      "stars_delta": 82,
+      "forks": 2938,
+      "forks_delta": 9,
       "html_url": "https://github.com/mksglu/context-mode",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
       "purpose": {
         "zh": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
@@ -447,6 +415,38 @@
       "strengths_en": "Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 35K GitHub stars · 1.1M npm downloads (read 2026…",
       "innovations_zh": "…text Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what…",
       "innovations_en": "…text Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 10,
+      "full_name": "MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "topics": [],
+      "stars": 14121,
+      "stars_delta": 42,
+      "forks": 1463,
+      "forks_delta": 1,
+      "html_url": "https://github.com/MengTo/Skills",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
+      "purpose": {
+        "zh": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+        "en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents"
+      },
+      "strengths": {
+        "zh": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…",
+        "en": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…"
+      },
+      "innovations": {
+        "zh": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…",
+        "en": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…"
+      },
+      "purpose_zh": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+      "purpose_en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+      "strengths_zh": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…",
+      "strengths_en": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…",
+      "innovations_zh": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…",
+      "innovations_en": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…",
       "insights_source": "readme-excerpt"
     },
     {
@@ -476,12 +476,12 @@
         "twitter",
         "youtube"
       ],
-      "stars": 87670,
-      "stars_delta": 115,
-      "forks": 7794,
-      "forks_delta": 4,
+      "stars": 87745,
+      "stars_delta": 75,
+      "forks": 7803,
+      "forks_delta": 9,
       "html_url": "https://github.com/mvanhorn/last30days-skill",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
       "purpose": {
         "zh": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
         "en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
@@ -504,55 +504,6 @@
     },
     {
       "rank": 12,
-      "full_name": "elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "language": "Python",
-      "topics": [
-        "ai-security",
-        "anthropic",
-        "application-security",
-        "bug-bounty",
-        "bugbounty",
-        "bugcrowd",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "ethical-hacking",
-        "hackerone",
-        "offensive-security",
-        "pentesting",
-        "red-team",
-        "security-tools",
-        "web-security"
-      ],
-      "stars": 40976,
-      "stars_delta": 90,
-      "forks": 3541,
-      "forks_delta": 0,
-      "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
-      "purpose": {
-        "zh": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
-      },
-      "strengths": {
-        "zh": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability…",
-        "en": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability…"
-      },
-      "innovations": {
-        "zh": "…hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --- Wh…",
-        "en": "…hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --- Wh…"
-      },
-      "purpose_zh": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "purpose_en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "strengths_zh": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability…",
-      "strengths_en": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability…",
-      "innovations_zh": "…hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --- Wh…",
-      "innovations_en": "…hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --- Wh…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 13,
       "full_name": "ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
@@ -569,12 +520,12 @@
         "flutter",
         "llm"
       ],
-      "stars": 78273,
-      "stars_delta": 912,
-      "forks": 3259,
-      "forks_delta": 47,
+      "stars": 79183,
+      "stars_delta": 910,
+      "forks": 3291,
+      "forks_delta": 32,
       "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
       "purpose": {
         "zh": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
         "en": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
@@ -596,17 +547,17 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "full_name": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "topics": [],
-      "stars": 27809,
-      "stars_delta": 77,
-      "forks": 3040,
-      "forks_delta": 0,
+      "stars": 27873,
+      "stars_delta": 64,
+      "forks": 3049,
+      "forks_delta": 9,
       "html_url": "https://github.com/cursor/plugins",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
       "purpose": {
         "zh": "Cursor plugin specification and official plugins",
         "en": "Cursor plugin specification and official plugins"
@@ -628,7 +579,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "full_name": "thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
@@ -644,12 +595,12 @@
         "mastra",
         "react"
       ],
-      "stars": 26199,
-      "stars_delta": 400,
-      "forks": 1720,
-      "forks_delta": 23,
+      "stars": 26420,
+      "stars_delta": 221,
+      "forks": 1736,
+      "forks_delta": 16,
       "html_url": "https://github.com/thesysdev/openui",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
       "purpose": {
         "zh": "The Open Standard for Generative UI",
         "en": "The Open Standard for Generative UI"
@@ -671,7 +622,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "full_name": "wondelai/skills",
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
@@ -696,12 +647,12 @@
         "skillsmp",
         "ux"
       ],
-      "stars": 4034,
-      "stars_delta": 70,
-      "forks": 393,
-      "forks_delta": 5,
+      "stars": 4064,
+      "stars_delta": 30,
+      "forks": 396,
+      "forks_delta": 3,
       "html_url": "https://github.com/wondelai/skills",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
       "purpose": {
         "zh": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
         "en": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents."
@@ -723,39 +674,56 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 17,
-      "full_name": "google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 19009,
-      "stars_delta": 25,
-      "forks": 1656,
+      "rank": 16,
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "topics": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "ethical-hacking",
+        "hackerone",
+        "offensive-security",
+        "pentesting",
+        "red-team",
+        "security-tools",
+        "web-security"
+      ],
+      "stars": 41003,
+      "stars_delta": 27,
+      "forks": 3541,
       "forks_delta": 0,
-      "html_url": "https://github.com/google-labs-code/stitch-skills",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
+      "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
       "purpose": {
-        "zh": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-        "en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
+        "zh": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
       },
       "strengths": {
-        "zh": "Stitch Design Skills A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard. Compatible with coding agents such as Codex, Antigravity, Gemini CLI, Claude Code, Cursor, and OpenCode (ma…",
-        "en": "Stitch Design Skills A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard. Compatible with coding agents such as Codex, Antigravity, Gemini CLI, Claude Code, Cursor, and OpenCode (ma…"
+        "zh": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability…",
+        "en": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability…"
       },
       "innovations": {
-        "zh": "…install the plugins you need. Via CLI (recommended) [!TIP] The --sparse flags are optional — they limit the checkout to only the listed paths for a faster clone. Omit them to pull the entire repository. Via the Codex UI Navigate…",
-        "en": "…install the plugins you need. Via CLI (recommended) [!TIP] The --sparse flags are optional — they limit the checkout to only the listed paths for a faster clone. Omit them to pull the entire repository. Via the Codex UI Navigate…"
+        "zh": "…hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --- Wh…",
+        "en": "…hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --- Wh…"
       },
-      "purpose_zh": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "purpose_en": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "strengths_zh": "Stitch Design Skills A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard. Compatible with coding agents such as Codex, Antigravity, Gemini CLI, Claude Code, Cursor, and OpenCode (ma…",
-      "strengths_en": "Stitch Design Skills A collection of agent skills and plugins for Google Stitch, following the Agent Skills open standard. Compatible with coding agents such as Codex, Antigravity, Gemini CLI, Claude Code, Cursor, and OpenCode (ma…",
-      "innovations_zh": "…install the plugins you need. Via CLI (recommended) [!TIP] The --sparse flags are optional — they limit the checkout to only the listed paths for a faster clone. Omit them to pull the entire repository. Via the Codex UI Navigate…",
-      "innovations_en": "…install the plugins you need. Via CLI (recommended) [!TIP] The --sparse flags are optional — they limit the checkout to only the listed paths for a faster clone. Omit them to pull the entire repository. Via the Codex UI Navigate…",
+      "purpose_zh": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "purpose_en": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "strengths_zh": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability…",
+      "strengths_en": "claude-bughunter A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability…",
+      "innovations_zh": "…hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --- Wh…",
+      "innovations_en": "…hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com). Built by Sachin Sharma — Bug Hunting & GenAI Security Research. SPONSORED BY &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; --- Wh…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "full_name": "unslothai/unsloth",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
@@ -781,12 +749,12 @@
         "ui",
         "unsloth"
       ],
-      "stars": 85250,
-      "stars_delta": 54,
-      "forks": 7999,
-      "forks_delta": 3,
+      "stars": 85286,
+      "stars_delta": 36,
+      "forks": 8005,
+      "forks_delta": 6,
       "html_url": "https://github.com/unslothai/unsloth",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
       "purpose": {
         "zh": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
         "en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
@@ -808,48 +776,60 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 19,
-      "full_name": "pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "language": "TypeScript",
+      "rank": 18,
+      "full_name": "zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
       "topics": [
-        "agent-orchestration",
-        "agents",
-        "ai",
-        "chatgpt",
-        "claude",
+        "ai-agent",
+        "ai-video-editor",
         "claude-code",
-        "code",
-        "vibe-coding"
+        "content-repurposing",
+        "desktop-app",
+        "douyin",
+        "instagram-reels",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "opusclip-alternative",
+        "podcast",
+        "subtitles",
+        "tiktok",
+        "video-clipping",
+        "video-editing-software",
+        "whisper",
+        "xiaohongshu",
+        "youtube-shorts"
       ],
-      "stars": 112512,
-      "stars_delta": 527,
-      "forks": 18530,
-      "forks_delta": 67,
-      "html_url": "https://github.com/pingdotgg/t3code",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
+      "stars": 25147,
+      "stars_delta": 8714,
+      "forks": 3095,
+      "forks_delta": 0,
+      "html_url": "https://github.com/zhouxiaoka/autoclip",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
       "purpose": {
-        "zh": "",
-        "en": ""
+        "zh": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+        "en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
       },
       "strengths": {
-        "zh": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…",
-        "en": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…"
+        "zh": "AutoClip Turn any video, link, or live stream into ready-to-post clips. The open-source OpusClip alternative — local-first AI clipping for podcasts, interviews, and gaming streams with smart reframing, captions, covers, titles, an…",
+        "en": "AutoClip Turn any video, link, or live stream into ready-to-post clips. The open-source OpusClip alternative — local-first AI clipping for podcasts, interviews, and gaming streams with smart reframing, captions, covers, titles, an…"
       },
       "innovations": {
-        "zh": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…",
-        "en": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…"
+        "zh": "…· 100+ Free Styles · Quick start · Docs · Releases English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Português · Русский · Français · Bahasa Indonesia · Türkçe · Tiếng Việt · Deutsch · Italiano · Polski · ไทย · Nederlands · Українськ…",
+        "en": "…· 100+ Free Styles · Quick start · Docs · Releases English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Português · Русский · Français · Bahasa Indonesia · Türkçe · Tiếng Việt · Deutsch · Italiano · Polski · ไทย · Nederlands · Українськ…"
       },
-      "purpose_zh": "",
-      "purpose_en": "",
-      "strengths_zh": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…",
-      "strengths_en": "T3 Code T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop app. Works with your subscriptions on Claud…",
-      "innovations_zh": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…",
-      "innovations_en": "…g. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar. We wa…",
+      "purpose_zh": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "purpose_en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "strengths_zh": "AutoClip Turn any video, link, or live stream into ready-to-post clips. The open-source OpusClip alternative — local-first AI clipping for podcasts, interviews, and gaming streams with smart reframing, captions, covers, titles, an…",
+      "strengths_en": "AutoClip Turn any video, link, or live stream into ready-to-post clips. The open-source OpusClip alternative — local-first AI clipping for podcasts, interviews, and gaming streams with smart reframing, captions, covers, titles, an…",
+      "innovations_zh": "…· 100+ Free Styles · Quick start · Docs · Releases English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Português · Русский · Français · Bahasa Indonesia · Türkçe · Tiếng Việt · Deutsch · Italiano · Polski · ไทย · Nederlands · Українськ…",
+      "innovations_en": "…· 100+ Free Styles · Quick start · Docs · Releases English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Português · Русский · Français · Bahasa Indonesia · Türkçe · Tiếng Việt · Deutsch · Italiano · Polski · ไทย · Nederlands · Українськ…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "full_name": "jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
@@ -861,12 +841,12 @@
         "mlx",
         "openai-api"
       ],
-      "stars": 26328,
-      "stars_delta": 30,
-      "forks": 2541,
+      "stars": 26341,
+      "stars_delta": 13,
+      "forks": 2542,
       "forks_delta": 1,
       "html_url": "https://github.com/jundot/omlx",
-      "snapshot_at": "2026-12-26T06:13:59.572Z",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
       "purpose": {
         "zh": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
         "en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
@@ -885,6 +865,59 @@
       "strengths_en": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…",
       "innovations_zh": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
       "innovations_en": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 20,
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "topics": [
+        "agentic-ai",
+        "agentic-coding",
+        "agentic-engineering",
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "best-practices",
+        "boris",
+        "claude",
+        "claude-ai",
+        "claude-code",
+        "claude-code-agents",
+        "claude-code-best-practices",
+        "claude-code-commands",
+        "claude-code-skills",
+        "context-engineering",
+        "pakistan",
+        "pakistani-developer",
+        "vibe-coding"
+      ],
+      "stars": 76024,
+      "stars_delta": 6725,
+      "forks": 7345,
+      "forks_delta": 0,
+      "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "snapshot_at": "2026-12-26T13:26:49.030Z",
+      "purpose": {
+        "zh": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "en": "from vibe coding to agentic engineering - practice makes claude perfect"
+      },
+      "strengths": {
+        "zh": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) [!TIP] Visit the How to…",
+        "en": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) [!TIP] Visit the How to…"
+      },
+      "innovations": {
+        "zh": "…/commands/ .md Skills .claude/skills/ /SKILL.md Official Skills · Skills for Mono-repos Workflows .claude/commands/weather-orchestrator.md Hooks .claude/hooks/ Guide MCP Servers .claude/settings.json, .mcp.json Plugins distributab…",
+        "en": "…/commands/ .md Skills .claude/skills/ /SKILL.md Official Skills · Skills for Mono-repos Workflows .claude/commands/weather-orchestrator.md Hooks .claude/hooks/ Guide MCP Servers .claude/settings.json, .mcp.json Plugins distributab…"
+      },
+      "purpose_zh": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "purpose_en": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "strengths_zh": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) [!TIP] Visit the How to…",
+      "strengths_en": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) [!TIP] Visit the How to…",
+      "innovations_zh": "…/commands/ .md Skills .claude/skills/ /SKILL.md Official Skills · Skills for Mono-repos Workflows .claude/commands/weather-orchestrator.md Hooks .claude/hooks/ Guide MCP Servers .claude/settings.json, .mcp.json Plugins distributab…",
+      "innovations_en": "…/commands/ .md Skills .claude/skills/ /SKILL.md Official Skills · Skills for Mono-repos Workflows .claude/commands/weather-orchestrator.md Hooks .claude/hooks/ Guide MCP Servers .claude/settings.json, .mcp.json Plugins distributab…",
       "insights_source": "readme-excerpt"
     }
   ]

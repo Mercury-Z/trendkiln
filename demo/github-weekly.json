@@ -18,6 +18,43 @@
   "items": [
     {
       "rank": 1,
+      "full_name": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "topics": [
+        "3dmm",
+        "digital-human",
+        "gnm",
+        "parametric-model"
+      ],
+      "stars": 10033,
+      "stars_delta": 7767,
+      "forks": 924,
+      "forks_delta": 0,
+      "html_url": "https://github.com/google/GNM",
+      "snapshot_at": "2026-12-26T13:26:46.222Z",
+      "purpose": {
+        "zh": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+      },
+      "strengths": {
+        "zh": "GNM: Generative aNthropometric Model and Ecosystem [ 🌐 Project Webpage ] Welcome to the GNM Ecosystem repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and co…",
+        "en": "GNM: Generative aNthropometric Model and Ecosystem [ 🌐 Project Webpage ] Welcome to the GNM Ecosystem repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and co…"
+      },
+      "innovations": {
+        "zh": "…and appearance. GNM introduces a state-of-the-art family of parametric statistical human models and its associated perception stack. Our roadmap includes releasing a comprehensive suite of statistical models complemented by perce…",
+        "en": "…and appearance. GNM introduces a state-of-the-art family of parametric statistical human models and its associated perception stack. Our roadmap includes releasing a comprehensive suite of statistical models complemented by perce…"
+      },
+      "purpose_zh": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "purpose_en": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "strengths_zh": "GNM: Generative aNthropometric Model and Ecosystem [ 🌐 Project Webpage ] Welcome to the GNM Ecosystem repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and co…",
+      "strengths_en": "GNM: Generative aNthropometric Model and Ecosystem [ 🌐 Project Webpage ] Welcome to the GNM Ecosystem repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and co…",
+      "innovations_zh": "…and appearance. GNM introduces a state-of-the-art family of parametric statistical human models and its associated perception stack. Our roadmap includes releasing a comprehensive suite of statistical models complemented by perce…",
+      "innovations_en": "…and appearance. GNM introduces a state-of-the-art family of parametric statistical human models and its associated perception stack. Our roadmap includes releasing a comprehensive suite of statistical models complemented by perce…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 2,
       "full_name": "Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
@@ -29,12 +66,12 @@
         "motion-design",
         "remotion"
       ],
-      "stars": 13122,
-      "stars_delta": 337,
-      "forks": 815,
-      "forks_delta": 20,
+      "stars": 13398,
+      "stars_delta": 276,
+      "forks": 833,
+      "forks_delta": 18,
       "html_url": "https://github.com/Leonxlnx/cinetic",
-      "snapshot_at": "2026-12-26T06:13:57.211Z",
+      "snapshot_at": "2026-12-26T13:26:46.222Z",
       "purpose": {
         "zh": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "en": "Cinematic launch films and motion design from code, directed by your coding agent."
@@ -56,55 +93,17 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 2,
-      "full_name": "deepseek-ai/3FS",
-      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "language": "C++",
-      "topics": [
-        "ai-infra",
-        "distributed-file-system",
-        "erasure-coding",
-        "kvcache",
-        "rdma"
-      ],
-      "stars": 12826,
-      "stars_delta": 38,
-      "forks": 1344,
-      "forks_delta": 3,
-      "html_url": "https://github.com/deepseek-ai/3FS",
-      "snapshot_at": "2026-12-26T06:13:57.211Z",
-      "purpose": {
-        "zh": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-        "en": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. "
-      },
-      "strengths": {
-        "zh": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…",
-        "en": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…"
-      },
-      "innovations": {
-        "zh": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…",
-        "en": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…"
-      },
-      "purpose_zh": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "purpose_en": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "strengths_zh": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…",
-      "strengths_en": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…",
-      "innovations_zh": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…",
-      "innovations_en": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…",
-      "insights_source": "readme-excerpt"
-    },
-    {
       "rank": 3,
       "full_name": "kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "topics": [],
-      "stars": 11835,
-      "stars_delta": 602,
-      "forks": 1094,
-      "forks_delta": 46,
+      "stars": 12234,
+      "stars_delta": 399,
+      "forks": 1126,
+      "forks_delta": 32,
       "html_url": "https://github.com/kalil0321/reverse-api-engineer",
-      "snapshot_at": "2026-12-26T06:13:57.211Z",
+      "snapshot_at": "2026-12-26T13:26:46.222Z",
       "purpose": {
         "zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "en": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
@@ -127,6 +126,44 @@
     },
     {
       "rank": 4,
+      "full_name": "deepseek-ai/3FS",
+      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "language": "C++",
+      "topics": [
+        "ai-infra",
+        "distributed-file-system",
+        "erasure-coding",
+        "kvcache",
+        "rdma"
+      ],
+      "stars": 12849,
+      "stars_delta": 23,
+      "forks": 1347,
+      "forks_delta": 3,
+      "html_url": "https://github.com/deepseek-ai/3FS",
+      "snapshot_at": "2026-12-26T13:26:46.222Z",
+      "purpose": {
+        "zh": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+        "en": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. "
+      },
+      "strengths": {
+        "zh": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…",
+        "en": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…"
+      },
+      "innovations": {
+        "zh": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…",
+        "en": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…"
+      },
+      "purpose_zh": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "purpose_en": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "strengths_zh": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…",
+      "strengths_en": "Fire-Flyer File System (3FS) [!NOTE] Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storag…",
+      "innovations_zh": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…",
+      "innovations_en": "…inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include: - Performance and Usability - Di…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 5,
       "full_name": "fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
@@ -145,12 +182,12 @@
         "typescript",
         "whisper"
       ],
-      "stars": 14517,
-      "stars_delta": 84,
-      "forks": 1068,
-      "forks_delta": 8,
+      "stars": 14589,
+      "stars_delta": 72,
+      "forks": 1072,
+      "forks_delta": 4,
       "html_url": "https://github.com/fastrepl/anarlog",
-      "snapshot_at": "2026-12-26T06:13:57.211Z",
+      "snapshot_at": "2026-12-26T13:26:46.222Z",
       "purpose": {
         "zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "en": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
@@ -172,59 +209,6 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 5,
-      "full_name": "shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "topics": [
-        "agentic-ai",
-        "agentic-coding",
-        "agentic-engineering",
-        "agentic-workflow",
-        "ai",
-        "ai-agents",
-        "anthropic",
-        "best-practices",
-        "boris",
-        "claude",
-        "claude-ai",
-        "claude-code",
-        "claude-code-agents",
-        "claude-code-best-practices",
-        "claude-code-commands",
-        "claude-code-skills",
-        "context-engineering",
-        "pakistan",
-        "pakistani-developer",
-        "vibe-coding"
-      ],
-      "stars": 75954,
-      "stars_delta": 102,
-      "forks": 7339,
-      "forks_delta": 5,
-      "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "snapshot_at": "2026-12-26T06:13:57.211Z",
-      "purpose": {
-        "zh": "from vibe coding to agentic engineering - practice makes claude perfect",
-        "en": "from vibe coding to agentic engineering - practice makes claude perfect"
-      },
-      "strengths": {
-        "zh": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) [!TIP] Visit the How to…",
-        "en": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) [!TIP] Visit the How to…"
-      },
-      "innovations": {
-        "zh": "…/commands/ .md Skills .claude/skills/ /SKILL.md Official Skills · Skills for Mono-repos Workflows .claude/commands/weather-orchestrator.md Hooks .claude/hooks/ Guide MCP Servers .claude/settings.json, .mcp.json Plugins distributab…",
-        "en": "…/commands/ .md Skills .claude/skills/ /SKILL.md Official Skills · Skills for Mono-repos Workflows .claude/commands/weather-orchestrator.md Hooks .claude/hooks/ Guide MCP Servers .claude/settings.json, .mcp.json Plugins distributab…"
-      },
-      "purpose_zh": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "purpose_en": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "strengths_zh": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) [!TIP] Visit the How to…",
-      "strengths_en": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) [!TIP] Visit the How to…",
-      "innovations_zh": "…/commands/ .md Skills .claude/skills/ /SKILL.md Official Skills · Skills for Mono-repos Workflows .claude/commands/weather-orchestrator.md Hooks .claude/hooks/ Guide MCP Servers .claude/settings.json, .mcp.json Plugins distributab…",
-      "innovations_en": "…/commands/ .md Skills .claude/skills/ /SKILL.md Official Skills · Skills for Mono-repos Workflows .claude/commands/weather-orchestrator.md Hooks .claude/hooks/ Guide MCP Servers .claude/settings.json, .mcp.json Plugins distributab…",
-      "insights_source": "readme-excerpt"
-    },
-    {
       "rank": 6,
       "full_name": "NVIDIA/garak",
       "description": "the LLM vulnerability scanner",
@@ -236,12 +220,12 @@
         "security-scanners",
         "vulnerability-assessment"
       ],
-      "stars": 13276,
-      "stars_delta": 80,
-      "forks": 1945,
-      "forks_delta": 4,
+      "stars": 13304,
+      "stars_delta": 28,
+      "forks": 1950,
+      "forks_delta": 5,
       "html_url": "https://github.com/NVIDIA/garak",
-      "snapshot_at": "2026-12-26T06:13:57.211Z",
+      "snapshot_at": "2026-12-26T13:26:46.222Z",
       "purpose": {
         "zh": "the LLM vulnerability scanner",
         "en": "the LLM vulnerability scanner"
@@ -279,12 +263,12 @@
         "quantitative-finance",
         "trading"
       ],
-      "stars": 43774,
-      "stars_delta": 78,
-      "forks": 6872,
-      "forks_delta": 9,
+      "stars": 43838,
+      "stars_delta": 64,
+      "forks": 6886,
+      "forks_delta": 14,
       "html_url": "https://github.com/HKUDS/Vibe-Trading",
-      "snapshot_at": "2026-12-26T06:13:57.211Z",
+      "snapshot_at": "2026-12-26T13:26:46.222Z",
       "purpose": {
         "zh": "\"Vibe-Trading: Your Personal Trading Agent\"",
         "en": "\"Vibe-Trading: Your Personal Trading Agent\""
@@ -332,12 +316,12 @@
         "mcp",
         "skill-library"
       ],
-      "stars": 55088,
-      "stars_delta": 42,
-      "forks": 7886,
-      "forks_delta": 10,
+      "stars": 55144,
+      "stars_delta": 56,
+      "forks": 7892,
+      "forks_delta": 6,
       "html_url": "https://github.com/sickn33/agentic-awesome-skills",
-      "snapshot_at": "2026-12-26T06:13:57.211Z",
+      "snapshot_at": "2026-12-26T13:26:46.222Z",
       "purpose": {
         "zh": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "en": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
@@ -360,42 +344,44 @@
     },
     {
       "rank": 9,
-      "full_name": "Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "language": "Rust",
+      "full_name": "Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
       "topics": [
-        "gpui",
-        "process-manager",
-        "rust",
-        "system-monitor",
-        "task-manager",
-        "windows",
-        "windows-11"
+        "aggregator",
+        "feishu-bot",
+        "llm",
+        "mcp",
+        "news",
+        "openclaw",
+        "personal-assistant",
+        "python",
+        "webhook"
       ],
-      "stars": 37652,
-      "stars_delta": 483,
-      "forks": 1227,
-      "forks_delta": 17,
-      "html_url": "https://github.com/Ray-lea/Argus",
-      "snapshot_at": "2026-12-26T06:13:57.211Z",
+      "stars": 18873,
+      "stars_delta": 2685,
+      "forks": 2652,
+      "forks_delta": 0,
+      "html_url": "https://github.com/Thysrael/Horizon",
+      "snapshot_at": "2026-12-26T13:26:46.222Z",
       "purpose": {
-        "zh": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-        "en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
+        "zh": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+        "en": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
       },
       "strengths": {
-        "zh": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…",
-        "en": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…"
+        "zh": "🌅 Horizon Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Group English…",
+        "en": "🌅 Horizon Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Group English…"
       },
       "innovations": {
-        "zh": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…",
-        "en": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…"
+        "zh": "…ry What's New - v2.0.0: Custom Profiles All releases → · Changelog Why Horizon? Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then b…",
+        "en": "…ry What's New - v2.0.0: Custom Profiles All releases → · Changelog Why Horizon? Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then b…"
       },
-      "purpose_zh": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "purpose_en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "strengths_zh": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…",
-      "strengths_en": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…",
-      "innovations_zh": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…",
-      "innovations_en": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…",
+      "purpose_zh": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "purpose_en": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "strengths_zh": "🌅 Horizon Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Group English…",
+      "strengths_en": "🌅 Horizon Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Group English…",
+      "innovations_zh": "…ry What's New - v2.0.0: Custom Profiles All releases → · Changelog Why Horizon? Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then b…",
+      "innovations_en": "…ry What's New - v2.0.0: Custom Profiles All releases → · Changelog Why Horizon? Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then b…",
       "insights_source": "readme-excerpt"
     },
     {
@@ -421,12 +407,12 @@
         "typescript",
         "videos"
       ],
-      "stars": 124147,
-      "stars_delta": 96,
-      "forks": 8094,
-      "forks_delta": 6,
+      "stars": 124204,
+      "stars_delta": 57,
+      "forks": 8096,
+      "forks_delta": 2,
       "html_url": "https://github.com/immich-app/immich",
-      "snapshot_at": "2026-12-26T06:13:57.211Z",
+      "snapshot_at": "2026-12-26T13:26:46.222Z",
       "purpose": {
         "zh": "High performance self-hosted photo and video management solution.",
         "en": "High performance self-hosted photo and video management solution."
@@ -449,168 +435,199 @@
     },
     {
       "rank": 11,
-      "full_name": "anomalyco/rune",
-      "description": "Rune: Native UI framework",
-      "language": "Rust",
-      "topics": [],
-      "stars": 14720,
-      "stars_delta": 92,
-      "forks": 685,
-      "forks_delta": 10,
-      "html_url": "https://github.com/anomalyco/rune",
-      "snapshot_at": "2026-12-26T06:13:57.211Z",
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "topics": [
+        "agentic-ai",
+        "agentic-coding",
+        "agentic-engineering",
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "best-practices",
+        "boris",
+        "claude",
+        "claude-ai",
+        "claude-code",
+        "claude-code-agents",
+        "claude-code-best-practices",
+        "claude-code-commands",
+        "claude-code-skills",
+        "context-engineering",
+        "pakistan",
+        "pakistani-developer",
+        "vibe-coding"
+      ],
+      "stars": 76024,
+      "stars_delta": 70,
+      "forks": 7345,
+      "forks_delta": 6,
+      "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "snapshot_at": "2026-12-26T13:26:46.222Z",
       "purpose": {
-        "zh": "Rune: Native UI framework",
-        "en": "Rune: Native UI framework"
+        "zh": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "en": "from vibe coding to agentic engineering - practice makes claude perfect"
       },
       "strengths": {
-        "zh": "Rune A native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs. Every app can run headless, so an agent can render to PNG, dump the element tree an…",
-        "en": "Rune A native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs. Every app can run headless, so an agent can render to PNG, dump the element tree an…"
+        "zh": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) [!TIP] Visit the How to…",
+        "en": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) [!TIP] Visit the How to…"
       },
       "innovations": {
-        "zh": "…then check its own work headlessly by rendering PNGs and inspecting the element tree. Build me a with Rune (github.com/anomalyco/rune). Start from examples/hello and check your work headlessly. Add it Rune is pre-release. Pin a r…",
-        "en": "…then check its own work headlessly by rendering PNGs and inspecting the element tree. Build me a with Rune (github.com/anomalyco/rune). Start from examples/hello and check your work headlessly. Add it Rune is pre-release. Pin a r…"
+        "zh": "…/commands/ .md Skills .claude/skills/ /SKILL.md Official Skills · Skills for Mono-repos Workflows .claude/commands/weather-orchestrator.md Hooks .claude/hooks/ Guide MCP Servers .claude/settings.json, .mcp.json Plugins distributab…",
+        "en": "…/commands/ .md Skills .claude/skills/ /SKILL.md Official Skills · Skills for Mono-repos Workflows .claude/commands/weather-orchestrator.md Hooks .claude/hooks/ Guide MCP Servers .claude/settings.json, .mcp.json Plugins distributab…"
       },
-      "purpose_zh": "Rune: Native UI framework",
-      "purpose_en": "Rune: Native UI framework",
-      "strengths_zh": "Rune A native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs. Every app can run headless, so an agent can render to PNG, dump the element tree an…",
-      "strengths_en": "Rune A native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs. Every app can run headless, so an agent can render to PNG, dump the element tree an…",
-      "innovations_zh": "…then check its own work headlessly by rendering PNGs and inspecting the element tree. Build me a with Rune (github.com/anomalyco/rune). Start from examples/hello and check your work headlessly. Add it Rune is pre-release. Pin a r…",
-      "innovations_en": "…then check its own work headlessly by rendering PNGs and inspecting the element tree. Build me a with Rune (github.com/anomalyco/rune). Start from examples/hello and check your work headlessly. Add it Rune is pre-release. Pin a r…",
+      "purpose_zh": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "purpose_en": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "strengths_zh": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) [!TIP] Visit the How to…",
+      "strengths_en": "claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills &nbsp;&nbsp; &nbsp;&nbsp; Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) [!TIP] Visit the How to…",
+      "innovations_zh": "…/commands/ .md Skills .claude/skills/ /SKILL.md Official Skills · Skills for Mono-repos Workflows .claude/commands/weather-orchestrator.md Hooks .claude/hooks/ Guide MCP Servers .claude/settings.json, .mcp.json Plugins distributab…",
+      "innovations_en": "…/commands/ .md Skills .claude/skills/ /SKILL.md Official Skills · Skills for Mono-repos Workflows .claude/commands/weather-orchestrator.md Hooks .claude/hooks/ Guide MCP Servers .claude/settings.json, .mcp.json Plugins distributab…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 12,
-      "full_name": "google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "language": "Python",
+      "full_name": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
       "topics": [
-        "gemini",
-        "gemini-api",
-        "skills"
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
       ],
-      "stars": 8242,
-      "stars_delta": 59,
-      "forks": 812,
-      "forks_delta": 5,
-      "html_url": "https://github.com/google-gemini/gemini-skills",
-      "snapshot_at": "2026-12-26T06:13:57.211Z",
+      "stars": 38151,
+      "stars_delta": 499,
+      "forks": 1242,
+      "forks_delta": 15,
+      "html_url": "https://github.com/Ray-lea/Argus",
+      "snapshot_at": "2026-12-26T13:26:46.222Z",
       "purpose": {
-        "zh": "Skills for the Gemini API, SDK and model/agent interactions",
-        "en": "Skills for the Gemini API, SDK and model/agent interactions"
+        "zh": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+        "en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
       },
       "strengths": {
-        "zh": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
-        "en": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…"
+        "zh": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…",
+        "en": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…"
       },
       "innovations": {
-        "zh": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
-        "en": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…"
+        "zh": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…",
+        "en": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…"
       },
-      "purpose_zh": "Skills for the Gemini API, SDK and model/agent interactions",
-      "purpose_en": "Skills for the Gemini API, SDK and model/agent interactions",
-      "strengths_zh": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
-      "strengths_en": "Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries ar…",
-      "innovations_zh": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
-      "innovations_en": "…emselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like thought circulation) or SDK changes. Skills are a lightweight technique for adding relevant context to your agents. This re…",
+      "purpose_zh": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "purpose_en": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "strengths_zh": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…",
+      "strengths_en": "Argus 快速、现代、信息丰富的 Windows 任务管理器 -0078D4) 赞助商 · 成为赞助商 特性 · 对比 · 下载 · 文档 · 交流与反馈 Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。 ⚡ 与系统任务管理器对比 Argus 系统任务管理器 --- --- --- 页面切换与排…",
+      "innovations_zh": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…",
+      "innovations_en": "…件句柄需借助资源监视器 表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。 ✨ 特性 进程 ：按应用、进程树或列表查看，支持搜索、排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程）并标出疑似资源泄漏。 性能 ：CPU 每核心、频率、温度与功耗，网络速率…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 13,
-      "full_name": "1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "language": "Rust",
+      "full_name": "hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
       "topics": [
         "ai",
-        "ai-agent",
-        "ai-coding-agent",
-        "claude",
-        "cli",
-        "coding-agent",
-        "llm",
-        "mcp",
-        "openai",
-        "rust",
-        "terminal",
-        "tui"
+        "ai-deep-fake",
+        "ai-face",
+        "ai-webcam",
+        "artificial-intelligence",
+        "deep-fake",
+        "deepfake",
+        "deepfake-webcam",
+        "faceswap",
+        "fake-webcam",
+        "gan",
+        "real-time-deepfake",
+        "realtime",
+        "realtime-deepfake",
+        "realtime-face-changer",
+        "video-deepfake",
+        "webcam",
+        "webcamera"
       ],
-      "stars": 24110,
-      "stars_delta": 36,
-      "forks": 2815,
-      "forks_delta": 8,
-      "html_url": "https://github.com/1jehuang/jcode",
-      "snapshot_at": "2026-12-26T06:13:57.211Z",
+      "stars": 102360,
+      "stars_delta": 2749,
+      "forks": 14875,
+      "forks_delta": 0,
+      "html_url": "https://github.com/hacksider/Deep-Live-Cam",
+      "snapshot_at": "2026-12-26T13:26:46.222Z",
       "purpose": {
-        "zh": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-        "en": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
+        "zh": "real time face swap and one-click video deepfake with only a single image",
+        "en": "real time face swap and one-click video deepfake with only a single image"
       },
       "strengths": {
-        "zh": "jcode High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration (1x speed) Installation Windows: Open PowerShell (not Git Bash) and run: The installer picks x64 or A…",
-        "en": "jcode High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration (1x speed) Installation Windows: Open PowerShell (not Git Bash) and run: The installer picks x64 or A…"
+        "zh": "Deep-Live-Cam 2.2 Real-time face swap and video deepfake with a single click and only a single image. Disclaimer This deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists…",
+        "en": "Deep-Live-Cam 2.2 Real-time face swap and video deepfake with a single click and only a single image. Disclaimer This deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists…"
       },
       "innovations": {
-        "zh": "…update running sessions? Run: Already on a recent build? You can also run jcode update --prerelease (or /update prerelease inside jcode), and switch back anytime with jcode update --stable (or /update stable). See Update channels…",
-        "en": "…update running sessions? Run: Already on a recent build? You can also run jcode update --prerelease (or /update prerelease inside jcode), and switch back anytime with jcode update --stable (or /update stable). See Update channels…"
+        "zh": "…mmitted to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly…",
+        "en": "…mmitted to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly…"
       },
-      "purpose_zh": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "purpose_en": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "strengths_zh": "jcode High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration (1x speed) Installation Windows: Open PowerShell (not Git Bash) and run: The installer picks x64 or A…",
-      "strengths_en": "jcode High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration (1x speed) Installation Windows: Open PowerShell (not Git Bash) and run: The installer picks x64 or A…",
-      "innovations_zh": "…update running sessions? Run: Already on a recent build? You can also run jcode update --prerelease (or /update prerelease inside jcode), and switch back anytime with jcode update --stable (or /update stable). See Update channels…",
-      "innovations_en": "…update running sessions? Run: Already on a recent build? You can also run jcode update --prerelease (or /update prerelease inside jcode), and switch back anytime with jcode update --stable (or /update stable). See Update channels…",
+      "purpose_zh": "real time face swap and one-click video deepfake with only a single image",
+      "purpose_en": "real time face swap and one-click video deepfake with only a single image",
+      "strengths_zh": "Deep-Live-Cam 2.2 Real-time face swap and video deepfake with a single click and only a single image. Disclaimer This deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists…",
+      "strengths_en": "Deep-Live-Cam 2.2 Real-time face swap and video deepfake with a single click and only a single image. Disclaimer This deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists…",
+      "innovations_zh": "…mmitted to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly…",
+      "innovations_en": "…mmitted to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 14,
-      "full_name": "0x4m4/hexstrike-ai",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "full_name": "mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "topics": [
-        "0x4m4",
+        "agentops",
+        "agents",
         "ai",
-        "ai-agents",
-        "ai-cybersecurity",
-        "ai-hacking",
-        "ai-penetration-testing",
-        "ai-security-tool",
-        "artificial-intelligence",
-        "ctf-tools",
-        "generative-ai",
-        "hexstrike",
-        "kali-linux",
-        "kali-tools",
-        "llm",
-        "llm-integration",
-        "mcp",
-        "mcp-server",
-        "mcp-tools",
-        "pentesting",
-        "pentesting-tools"
+        "ai-governance",
+        "apache-spark",
+        "evaluation",
+        "langchain",
+        "llm-evaluation",
+        "llm-observability",
+        "llmops",
+        "machine-learning",
+        "mlflow",
+        "mlops",
+        "model-management",
+        "observability",
+        "open-source",
+        "openai",
+        "prompt-engineering",
+        "self-hosted",
+        "tracing"
       ],
-      "stars": 16893,
-      "stars_delta": 61,
-      "forks": 3417,
-      "forks_delta": 6,
-      "html_url": "https://github.com/0x4m4/hexstrike-ai",
-      "snapshot_at": "2026-12-26T06:13:57.211Z",
+      "stars": 30472,
+      "stars_delta": 934,
+      "forks": 6859,
+      "forks_delta": 0,
+      "html_url": "https://github.com/mlflow/mlflow",
+      "snapshot_at": "2026-12-26T13:26:46.222Z",
       "purpose": {
-        "zh": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-        "en": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities."
+        "zh": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "en": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data."
       },
       "strengths": {
-        "zh": "HexStrike AI MCP Agents v6.0 AI-Powered MCP Cybersecurity Automation Platform Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents Owned & developed by OTT Cybersecurity LLC \ud83d…",
-        "en": "HexStrike AI MCP Agents v6.0 AI-Powered MCP Cybersecurity Automation Platform Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents Owned & developed by OTT Cybersecurity LLC \ud83d…"
+        "zh": "The Open Source AI Engineering Platform for Agents, LLMs & Models MLflow is the largest open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimi…",
+        "en": "The Open Source AI Engineering Platform for Agents, LLMs & Models MLflow is the largest open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimi…"
       },
       "innovations": {
-        "zh": "…exStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence. How It Works 1. AI Agent Connection - Claude, GPT, or other MCP-compatible agents con…",
-        "en": "…exStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence. How It Works 1. AI Agent Connection - Claude, GPT, or other MCP-compatible agents con…"
+        "zh": "…ely on MLflow each day to ship AI to production with confidence. Because MLflow is fully open source, you can also self-host the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastr…",
+        "en": "…ely on MLflow each day to ship AI to production with confidence. Because MLflow is fully open source, you can also self-host the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastr…"
       },
-      "purpose_zh": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "purpose_en": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "strengths_zh": "HexStrike AI MCP Agents v6.0 AI-Powered MCP Cybersecurity Automation Platform Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents Owned & developed by OTT Cybersecurity LLC \ud83d…",
-      "strengths_en": "HexStrike AI MCP Agents v6.0 AI-Powered MCP Cybersecurity Automation Platform Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents Owned & developed by OTT Cybersecurity LLC \ud83d…",
-      "innovations_zh": "…exStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence. How It Works 1. AI Agent Connection - Claude, GPT, or other MCP-compatible agents con…",
-      "innovations_en": "…exStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence. How It Works 1. AI Agent Connection - Claude, GPT, or other MCP-compatible agents con…",
+      "purpose_zh": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "purpose_en": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "strengths_zh": "The Open Source AI Engineering Platform for Agents, LLMs & Models MLflow is the largest open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimi…",
+      "strengths_en": "The Open Source AI Engineering Platform for Agents, LLMs & Models MLflow is the largest open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimi…",
+      "innovations_zh": "…ely on MLflow each day to ship AI to production with confidence. Because MLflow is fully open source, you can also self-host the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastr…",
+      "innovations_en": "…ely on MLflow each day to ship AI to production with confidence. Because MLflow is fully open source, you can also self-host the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastr…",
       "insights_source": "readme-excerpt"
     },
     {
@@ -628,12 +645,12 @@
         "ux",
         "ux-design"
       ],
-      "stars": 8080,
-      "stars_delta": 66,
-      "forks": 375,
-      "forks_delta": 1,
+      "stars": 8117,
+      "stars_delta": 37,
+      "forks": 377,
+      "forks_delta": 2,
       "html_url": "https://github.com/Jakubantalik/transitions.dev",
-      "snapshot_at": "2026-12-26T06:13:57.211Z",
+      "snapshot_at": "2026-12-26T13:26:46.222Z",
       "purpose": {
         "zh": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
         "en": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow."
