@@ -18,6 +18,91 @@
   "items": [
     {
       "rank": 1,
+      "full_name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "aof",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "stars": 28052,
+      "stars_delta": 19962,
+      "forks": 4925,
+      "forks_delta": 0,
+      "html_url": "https://github.com/BitterSecurity/Decepticon",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
+      "purpose": {
+        "zh": "Autonomous Hacking Agent for Red Team",
+        "en": "Autonomous Hacking Agent for Red Team"
+      },
+      "strengths": {
+        "zh": "Decepticon — Autonomous Red Team Agent What you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published v2.2.2 Compose uses decepticon-langgraph and langgraph dev. Live source Co…",
+        "en": "Decepticon — Autonomous Red Team Agent What you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published v2.2.2 Compose uses decepticon-langgraph and langgraph dev. Live source Co…"
+      },
+      "innovations": {
+        "zh": "…installer. Decepticon Desktop — Early Access Coming soon to macOS, Windows, and Linux. Join the waitlist to be among the first notified when early access opens. Join the Desktop waitlist → --- \"Another AI hacker? Let us guess — i…",
+        "en": "…installer. Decepticon Desktop — Early Access Coming soon to macOS, Windows, and Linux. Join the waitlist to be among the first notified when early access opens. Join the Desktop waitlist → --- \"Another AI hacker? Let us guess — i…"
+      },
+      "purpose_zh": "Autonomous Hacking Agent for Red Team",
+      "purpose_en": "Autonomous Hacking Agent for Red Team",
+      "strengths_zh": "Decepticon — Autonomous Red Team Agent What you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published v2.2.2 Compose uses decepticon-langgraph and langgraph dev. Live source Co…",
+      "strengths_en": "Decepticon — Autonomous Red Team Agent What you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published v2.2.2 Compose uses decepticon-langgraph and langgraph dev. Live source Co…",
+      "innovations_zh": "…installer. Decepticon Desktop — Early Access Coming soon to macOS, Windows, and Linux. Join the waitlist to be among the first notified when early access opens. Join the Desktop waitlist → --- \"Another AI hacker? Let us guess — i…",
+      "innovations_en": "…installer. Decepticon Desktop — Early Access Coming soon to macOS, Windows, and Linux. Join the waitlist to be among the first notified when early access opens. Join the Desktop waitlist → --- \"Another AI hacker? Let us guess — i…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 2,
+      "full_name": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "topics": [
+        "blackwell",
+        "cuda",
+        "llm-inference",
+        "local-llm",
+        "moe",
+        "nvidia"
+      ],
+      "stars": 10755,
+      "stars_delta": 188,
+      "forks": 1867,
+      "forks_delta": 35,
+      "html_url": "https://github.com/jesdga95/basalt",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
+      "purpose": {
+        "zh": "Local inference engine optimized for NVIDIA Blackwell",
+        "en": "Local inference engine optimized for NVIDIA Blackwell"
+      },
+      "strengths": {
+        "zh": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B (opt-in), Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4, GLM-5.3-Flash, Mistr…",
+        "en": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B (opt-in), Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4, GLM-5.3-Flash, Mistr…"
+      },
+      "innovations": {
+        "zh": "…rm64, sm121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basaltllm.com. Help wanted: spare Black…",
+        "en": "…rm64, sm121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basaltllm.com. Help wanted: spare Black…"
+      },
+      "purpose_zh": "Local inference engine optimized for NVIDIA Blackwell",
+      "purpose_en": "Local inference engine optimized for NVIDIA Blackwell",
+      "strengths_zh": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B (opt-in), Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4, GLM-5.3-Flash, Mistr…",
+      "strengths_en": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B (opt-in), Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4, GLM-5.3-Flash, Mistr…",
+      "innovations_zh": "…rm64, sm121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basaltllm.com. Help wanted: spare Black…",
+      "innovations_en": "…rm64, sm121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basaltllm.com. Help wanted: spare Black…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 3,
       "full_name": "BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
@@ -43,12 +128,12 @@
         "sqlite",
         "typescript"
       ],
-      "stars": 55432,
-      "stars_delta": 466,
-      "forks": 19821,
-      "forks_delta": 137,
+      "stars": 56337,
+      "stars_delta": 905,
+      "forks": 20152,
+      "forks_delta": 331,
       "html_url": "https://github.com/BaaRai/ARTEX",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
       "purpose": {
         "zh": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
@@ -70,46 +155,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 2,
-      "full_name": "jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "language": "C++",
-      "topics": [
-        "blackwell",
-        "cuda",
-        "llm-inference",
-        "local-llm",
-        "moe",
-        "nvidia"
-      ],
-      "stars": 10567,
-      "stars_delta": 102,
-      "forks": 1832,
-      "forks_delta": 23,
-      "html_url": "https://github.com/jesdga95/basalt",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
-      "purpose": {
-        "zh": "Local inference engine optimized for NVIDIA Blackwell",
-        "en": "Local inference engine optimized for NVIDIA Blackwell"
-      },
-      "strengths": {
-        "zh": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B (opt-in), Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4, GLM-5.3-Flash, Mistr…",
-        "en": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B (opt-in), Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4, GLM-5.3-Flash, Mistr…"
-      },
-      "innovations": {
-        "zh": "…rm64, sm121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basaltllm.com. Help wanted: spare Black…",
-        "en": "…rm64, sm121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basaltllm.com. Help wanted: spare Black…"
-      },
-      "purpose_zh": "Local inference engine optimized for NVIDIA Blackwell",
-      "purpose_en": "Local inference engine optimized for NVIDIA Blackwell",
-      "strengths_zh": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B (opt-in), Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4, GLM-5.3-Flash, Mistr…",
-      "strengths_en": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B (opt-in), Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4, GLM-5.3-Flash, Mistr…",
-      "innovations_zh": "…rm64, sm121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basaltllm.com. Help wanted: spare Black…",
-      "innovations_en": "…rm64, sm121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basaltllm.com. Help wanted: spare Black…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 3,
+      "rank": 4,
       "full_name": "langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
@@ -135,12 +181,12 @@
         "telegram",
         "wechat"
       ],
-      "stars": 27544,
-      "stars_delta": 101,
-      "forks": 2598,
+      "stars": 27689,
+      "stars_delta": 145,
+      "forks": 2609,
       "forks_delta": 11,
       "html_url": "https://github.com/langbot-app/LangBot",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
       "purpose": {
         "zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
@@ -159,46 +205,6 @@
       "strengths_en": "LangBot AI agents that work in your chats. Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your community, take routine work off your team and answer customer questions. Open s…",
       "innovations_zh": "…Tiếng Việt / Türkçe / Português / हिन्दी / العربية --- What LangBot Can Do - Look after your community: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new members ask where to begin…",
       "innovations_en": "…Tiếng Việt / Türkçe / Português / हिन्दी / العربية --- What LangBot Can Do - Look after your community: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new members ask where to begin…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 4,
-      "full_name": "p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "topics": [
-        "abliteration",
-        "anti-censorship",
-        "anticensorship",
-        "censorship",
-        "censorship-resistance",
-        "llm",
-        "transformer"
-      ],
-      "stars": 50128,
-      "stars_delta": 24,
-      "forks": 11462,
-      "forks_delta": 9,
-      "html_url": "https://github.com/p-e-w/heretic",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
-      "purpose": {
-        "zh": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-        "en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
-      },
-      "strengths": {
-        "zh": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…",
-        "en": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…"
-      },
-      "innovations": {
-        "zh": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…",
-        "en": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…"
-      },
-      "purpose_zh": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "purpose_en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "strengths_zh": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…",
-      "strengths_en": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…",
-      "innovations_zh": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…",
-      "innovations_en": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…",
       "insights_source": "readme-excerpt"
     },
     {
@@ -228,12 +234,12 @@
         "worktrees",
         "yc-backed"
       ],
-      "stars": 218147,
-      "stars_delta": 1203,
-      "forks": 14237,
-      "forks_delta": 66,
+      "stars": 219873,
+      "stars_delta": 1726,
+      "forks": 14332,
+      "forks_delta": 95,
       "html_url": "https://github.com/stablyai/orca",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
       "purpose": {
         "zh": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
@@ -260,12 +266,12 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "topics": [],
-      "stars": 13372,
-      "stars_delta": 26,
-      "forks": 1550,
-      "forks_delta": 3,
+      "stars": 13442,
+      "stars_delta": 70,
+      "forks": 1558,
+      "forks_delta": 8,
       "html_url": "https://github.com/openai/plugins",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
       "purpose": {
         "zh": "OpenAI Plugins",
         "en": "OpenAI Plugins"
@@ -288,6 +294,46 @@
     },
     {
       "rank": 7,
+      "full_name": "p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "topics": [
+        "abliteration",
+        "anti-censorship",
+        "anticensorship",
+        "censorship",
+        "censorship-resistance",
+        "llm",
+        "transformer"
+      ],
+      "stars": 50206,
+      "stars_delta": 78,
+      "forks": 11508,
+      "forks_delta": 46,
+      "html_url": "https://github.com/p-e-w/heretic",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
+      "purpose": {
+        "zh": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+        "en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
+      },
+      "strengths": {
+        "zh": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…",
+        "en": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…"
+      },
+      "innovations": {
+        "zh": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…",
+        "en": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…"
+      },
+      "purpose_zh": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "purpose_en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "strengths_zh": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…",
+      "strengths_en": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…",
+      "innovations_zh": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…",
+      "innovations_en": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 8,
       "full_name": "VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
@@ -302,12 +348,12 @@
         "vibe-design",
         "vibecoding"
       ],
-      "stars": 147418,
-      "stars_delta": 169,
-      "forks": 15691,
-      "forks_delta": 16,
+      "stars": 147899,
+      "stars_delta": 481,
+      "forks": 15713,
+      "forks_delta": 22,
       "html_url": "https://github.com/VoltAgent/awesome-design-md",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
       "purpose": {
         "zh": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
@@ -329,7 +375,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "full_name": "google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
@@ -338,12 +384,12 @@
         "gemini-api",
         "skills"
       ],
-      "stars": 8472,
-      "stars_delta": 67,
-      "forks": 831,
-      "forks_delta": 5,
+      "stars": 8542,
+      "stars_delta": 70,
+      "forks": 834,
+      "forks_delta": 3,
       "html_url": "https://github.com/google-gemini/gemini-skills",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
       "purpose": {
         "zh": "Skills for the Gemini API, SDK and model/agent interactions",
         "en": "Skills for the Gemini API, SDK and model/agent interactions"
@@ -365,7 +411,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "full_name": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
@@ -391,12 +437,12 @@
         "skills",
         "zed-extension"
       ],
-      "stars": 44914,
-      "stars_delta": 62,
-      "forks": 2959,
+      "stars": 45015,
+      "stars_delta": 101,
+      "forks": 2961,
       "forks_delta": 2,
       "html_url": "https://github.com/mksglu/context-mode",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
       "purpose": {
         "zh": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
@@ -418,38 +464,6 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 10,
-      "full_name": "MengTo/Skills",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "language": "HTML",
-      "topics": [],
-      "stars": 14401,
-      "stars_delta": 48,
-      "forks": 1480,
-      "forks_delta": 3,
-      "html_url": "https://github.com/MengTo/Skills",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
-      "purpose": {
-        "zh": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
-        "en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents"
-      },
-      "strengths": {
-        "zh": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…",
-        "en": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…"
-      },
-      "innovations": {
-        "zh": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…",
-        "en": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…"
-      },
-      "purpose_zh": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
-      "purpose_en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
-      "strengths_zh": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…",
-      "strengths_en": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…",
-      "innovations_zh": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…",
-      "innovations_en": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…",
-      "insights_source": "readme-excerpt"
-    },
-    {
       "rank": 11,
       "full_name": "ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
@@ -467,12 +481,12 @@
         "flutter",
         "llm"
       ],
-      "stars": 82320,
-      "stars_delta": 606,
-      "forks": 3420,
-      "forks_delta": 19,
+      "stars": 83346,
+      "stars_delta": 1026,
+      "forks": 3461,
+      "forks_delta": 41,
       "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
       "purpose": {
         "zh": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
         "en": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
@@ -495,55 +509,34 @@
     },
     {
       "rank": 12,
-      "full_name": "mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-agent",
-        "artificial-intelligence",
-        "automation",
-        "claude-code-plugin",
-        "claude-code-skills",
-        "claude-skills",
-        "codex",
-        "cursor",
-        "dsh-plugin",
-        "instagram",
-        "llms",
-        "mcp-server",
-        "openclaw",
-        "osint",
-        "python3",
-        "reddit",
-        "tiktok",
-        "twitter",
-        "youtube"
-      ],
-      "stars": 88218,
-      "stars_delta": 97,
-      "forks": 7844,
-      "forks_delta": 14,
-      "html_url": "https://github.com/mvanhorn/last30days-skill",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
+      "full_name": "MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "topics": [],
+      "stars": 14493,
+      "stars_delta": 92,
+      "forks": 1484,
+      "forks_delta": 4,
+      "html_url": "https://github.com/MengTo/Skills",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
       "purpose": {
-        "zh": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-        "en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
+        "zh": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+        "en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents"
       },
       "strengths": {
-        "zh": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…",
-        "en": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…"
+        "zh": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…",
+        "en": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…"
       },
       "innovations": {
-        "zh": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…",
-        "en": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…"
+        "zh": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…",
+        "en": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…"
       },
-      "purpose_zh": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "purpose_en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "strengths_zh": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…",
-      "strengths_en": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…",
-      "innovations_zh": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…",
-      "innovations_en": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…",
+      "purpose_zh": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+      "purpose_en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+      "strengths_zh": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…",
+      "strengths_en": "Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build. Skills from the cover Try the page How I mad…",
+      "innovations_zh": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…",
+      "innovations_en": "…ss buttons and drips off. Project Scan UI · Rain on Controls Folvra I designed the ledger with Seedream 5.0 Pro, then used Seedream 5.5 for transparent PNG layers. The layers let me animate the drawings and reveal their ink on hov…",
       "insights_source": "readme-excerpt"
     },
     {
@@ -563,12 +556,12 @@
         "mastra",
         "react"
       ],
-      "stars": 27538,
-      "stars_delta": 212,
-      "forks": 1791,
-      "forks_delta": 13,
+      "stars": 28095,
+      "stars_delta": 557,
+      "forks": 1824,
+      "forks_delta": 33,
       "html_url": "https://github.com/thesysdev/openui",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
       "purpose": {
         "zh": "The Open Standard for Generative UI",
         "en": "The Open Standard for Generative UI"
@@ -615,12 +608,12 @@
         "skillsmp",
         "ux"
       ],
-      "stars": 4346,
-      "stars_delta": 71,
-      "forks": 418,
-      "forks_delta": 4,
+      "stars": 4465,
+      "stars_delta": 119,
+      "forks": 424,
+      "forks_delta": 6,
       "html_url": "https://github.com/wondelai/skills",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
       "purpose": {
         "zh": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
         "en": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents."
@@ -643,16 +636,69 @@
     },
     {
       "rank": 15,
+      "full_name": "mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "artificial-intelligence",
+        "automation",
+        "claude-code-plugin",
+        "claude-code-skills",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "dsh-plugin",
+        "instagram",
+        "llms",
+        "mcp-server",
+        "openclaw",
+        "osint",
+        "python3",
+        "reddit",
+        "tiktok",
+        "twitter",
+        "youtube"
+      ],
+      "stars": 88458,
+      "stars_delta": 240,
+      "forks": 7855,
+      "forks_delta": 11,
+      "html_url": "https://github.com/mvanhorn/last30days-skill",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
+      "purpose": {
+        "zh": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+        "en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
+      },
+      "strengths": {
+        "zh": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…",
+        "en": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…"
+      },
+      "innovations": {
+        "zh": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…",
+        "en": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…"
+      },
+      "purpose_zh": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "purpose_en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "strengths_zh": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…",
+      "strengths_en": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…",
+      "innovations_zh": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…",
+      "innovations_en": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 16,
       "full_name": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "topics": [],
-      "stars": 28164,
-      "stars_delta": 87,
-      "forks": 3082,
-      "forks_delta": 8,
+      "stars": 28401,
+      "stars_delta": 237,
+      "forks": 3105,
+      "forks_delta": 23,
       "html_url": "https://github.com/cursor/plugins",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
       "purpose": {
         "zh": "Cursor plugin specification and official plugins",
         "en": "Cursor plugin specification and official plugins"
@@ -671,59 +717,6 @@
       "strengths_en": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…",
       "innovations_zh": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…",
       "innovations_en": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 16,
-      "full_name": "unslothai/unsloth",
-      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "ai",
-        "chatgpt",
-        "deepseek",
-        "fine-tuning",
-        "gemma",
-        "image-generation",
-        "llama",
-        "llm",
-        "llms",
-        "openai",
-        "python",
-        "qwen",
-        "reinforcement-learning",
-        "self-hosted",
-        "stable-diffusion",
-        "text-to-speech",
-        "tts",
-        "ui",
-        "unsloth"
-      ],
-      "stars": 85490,
-      "stars_delta": 34,
-      "forks": 8032,
-      "forks_delta": 2,
-      "html_url": "https://github.com/unslothai/unsloth",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
-      "purpose": {
-        "zh": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-        "en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
-      },
-      "strengths": {
-        "zh": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…",
-        "en": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…"
-      },
-      "innovations": {
-        "zh": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…",
-        "en": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…"
-      },
-      "purpose_zh": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "purpose_en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "strengths_zh": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…",
-      "strengths_en": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…",
-      "innovations_zh": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…",
-      "innovations_en": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…",
       "insights_source": "readme-excerpt"
     },
     {
@@ -753,12 +746,12 @@
         "pakistani-developer",
         "vibe-coding"
       ],
-      "stars": 76490,
-      "stars_delta": 77,
-      "forks": 7378,
-      "forks_delta": 8,
+      "stars": 76681,
+      "stars_delta": 191,
+      "forks": 7384,
+      "forks_delta": 6,
       "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
       "purpose": {
         "zh": "from vibe coding to agentic engineering - practice makes claude perfect",
         "en": "from vibe coding to agentic engineering - practice makes claude perfect"
@@ -781,47 +774,61 @@
     },
     {
       "rank": 18,
-      "full_name": "jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "full_name": "unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "topics": [
-        "apple-silicon",
-        "inference-server",
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "image-generation",
+        "llama",
         "llm",
-        "macos",
-        "mlx",
-        "openai-api"
+        "llms",
+        "openai",
+        "python",
+        "qwen",
+        "reinforcement-learning",
+        "self-hosted",
+        "stable-diffusion",
+        "text-to-speech",
+        "tts",
+        "ui",
+        "unsloth"
       ],
-      "stars": 26443,
-      "stars_delta": 25,
-      "forks": 2555,
-      "forks_delta": 0,
-      "html_url": "https://github.com/jundot/omlx",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
+      "stars": 85609,
+      "stars_delta": 119,
+      "forks": 8034,
+      "forks_delta": 2,
+      "html_url": "https://github.com/unslothai/unsloth",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
       "purpose": {
-        "zh": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-        "en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
+        "zh": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+        "en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
       },
       "strengths": {
-        "zh": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…",
-        "en": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…"
+        "zh": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…",
+        "en": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…"
       },
       "innovations": {
-        "zh": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
-        "en": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…"
+        "zh": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…",
+        "en": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…"
       },
-      "purpose_zh": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "purpose_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "strengths_zh": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…",
-      "strengths_en": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…",
-      "innovations_zh": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
-      "innovations_en": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
+      "purpose_zh": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "purpose_en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "strengths_zh": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…",
+      "strengths_en": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…",
+      "innovations_zh": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…",
+      "innovations_en": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…",
       "insights_source": "readme-excerpt"
     },
     {
       "rank": 19,
       "full_name": "sickn33/agentic-awesome-skills",
-      "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -845,12 +852,12 @@
         "mcp",
         "skill-library"
       ],
-      "stars": 55534,
-      "stars_delta": 111,
-      "forks": 7954,
-      "forks_delta": 11,
+      "stars": 55723,
+      "stars_delta": 189,
+      "forks": 7976,
+      "forks_delta": 22,
       "html_url": "https://github.com/sickn33/agentic-awesome-skills",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
       "purpose": {
         "zh": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "en": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
@@ -873,6 +880,45 @@
     },
     {
       "rank": 20,
+      "full_name": "jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "topics": [
+        "apple-silicon",
+        "inference-server",
+        "llm",
+        "macos",
+        "mlx",
+        "openai-api"
+      ],
+      "stars": 26494,
+      "stars_delta": 51,
+      "forks": 2562,
+      "forks_delta": 7,
+      "html_url": "https://github.com/jundot/omlx",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
+      "purpose": {
+        "zh": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+        "en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
+      },
+      "strengths": {
+        "zh": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…",
+        "en": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…"
+      },
+      "innovations": {
+        "zh": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
+        "en": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…"
+      },
+      "purpose_zh": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "purpose_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "strengths_zh": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…",
+      "strengths_en": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…",
+      "innovations_zh": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
+      "innovations_en": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 21,
       "full_name": "Wan-Video/Wan2.2",
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
@@ -880,12 +926,12 @@
         "aigc",
         "video-generation"
       ],
-      "stars": 21139,
-      "stars_delta": 85,
-      "forks": 3045,
-      "forks_delta": 6,
+      "stars": 21277,
+      "stars_delta": 138,
+      "forks": 3062,
+      "forks_delta": 17,
       "html_url": "https://github.com/Wan-Video/Wan2.2",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
+      "snapshot_at": "2026-12-28T22:42:42.882Z",
       "purpose": {
         "zh": "Wan: Open and Advanced Large-Scale Video Generative Models",
         "en": "Wan: Open and Advanced Large-Scale Video Generative Models"
@@ -904,51 +950,6 @@
       "strengths_en": "Wan2.2 💜 Wan &nbsp&nbsp ｜ &nbsp&nbsp 🖥️ GitHub &nbsp&nbsp &nbsp&nbsp🤗 Hugging Face &nbsp&nbsp &nbsp&nbsp🤖 ModelScope &nbsp&nbsp &nbsp&nbsp 📑 Paper &nbsp&nbsp &nbsp&nbsp 📑 Blog &nbsp&nbsp &nbsp&nbsp 💬 Discord &nbsp&nbsp 📕 使…",
       "innovations_zh": "…excited to introduce Wan2.2, a major upgrade to our foundational video models. With Wan2.2, we have focused on incorporating the following innovations: - 👍 Effective MoE Architecture: Wan2.2 introduces a Mixture-of-Experts (MoE)…",
       "innovations_en": "…excited to introduce Wan2.2, a major upgrade to our foundational video models. With Wan2.2, we have focused on incorporating the following innovations: - 👍 Effective MoE Architecture: Wan2.2 introduces a Mixture-of-Experts (MoE)…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 21,
-      "full_name": "mrdoob/three.js",
-      "description": "JavaScript 3D Library.",
-      "language": "JavaScript",
-      "topics": [
-        "3d",
-        "augmented-reality",
-        "canvas",
-        "html5",
-        "javascript",
-        "svg",
-        "virtual-reality",
-        "webaudio",
-        "webgl",
-        "webgl2",
-        "webgpu",
-        "webxr"
-      ],
-      "stars": 123112,
-      "stars_delta": 90,
-      "forks": 37572,
-      "forks_delta": 9,
-      "html_url": "https://github.com/mrdoob/three.js",
-      "snapshot_at": "2026-12-28T06:56:59.183Z",
-      "purpose": {
-        "zh": "JavaScript 3D Library.",
-        "en": "JavaScript 3D Library."
-      },
-      "strengths": {
-        "zh": "three.js [![NPM Package][npm]][npm-url] [![Build Size][build-size]][build-size-url] [![NPM Downloads][npm-downloads]][npmtrends-url] [![jsDelivr Downloads][jsdelivr-downloads]][jsdelivr-url] [![Discord][discord]][discord-url] Java…",
-        "en": "three.js [![NPM Package][npm]][npm-url] [![Build Size][build-size]][build-size-url] [![NPM Downloads][npm-downloads]][npmtrends-url] [![jsDelivr Downloads][jsdelivr-downloads]][jsdelivr-url] [![Discord][discord]][discord-url] Java…"
-      },
-      "innovations": {
-        "zh": "…bGPU renderers but SVG and CSS3D renderers are also available as addons. Examples &mdash; Docs &mdash; Manual &mdash; Wiki &mdash; Migrating &mdash; Questions &mdash; Forum &mdash; Discord Usage This code creates a scene, a camera…",
-        "en": "…bGPU renderers but SVG and CSS3D renderers are also available as addons. Examples &mdash; Docs &mdash; Manual &mdash; Wiki &mdash; Migrating &mdash; Questions &mdash; Forum &mdash; Discord Usage This code creates a scene, a camera…"
-      },
-      "purpose_zh": "JavaScript 3D Library.",
-      "purpose_en": "JavaScript 3D Library.",
-      "strengths_zh": "three.js [![NPM Package][npm]][npm-url] [![Build Size][build-size]][build-size-url] [![NPM Downloads][npm-downloads]][npmtrends-url] [![jsDelivr Downloads][jsdelivr-downloads]][jsdelivr-url] [![Discord][discord]][discord-url] Java…",
-      "strengths_en": "three.js [![NPM Package][npm]][npm-url] [![Build Size][build-size]][build-size-url] [![NPM Downloads][npm-downloads]][npmtrends-url] [![jsDelivr Downloads][jsdelivr-downloads]][jsdelivr-url] [![Discord][discord]][discord-url] Java…",
-      "innovations_zh": "…bGPU renderers but SVG and CSS3D renderers are also available as addons. Examples &mdash; Docs &mdash; Manual &mdash; Wiki &mdash; Migrating &mdash; Questions &mdash; Forum &mdash; Discord Usage This code creates a scene, a camera…",
-      "innovations_en": "…bGPU renderers but SVG and CSS3D renderers are also available as addons. Examples &mdash; Docs &mdash; Manual &mdash; Wiki &mdash; Migrating &mdash; Questions &mdash; Forum &mdash; Discord Usage This code creates a scene, a camera…",
       "insights_source": "readme-excerpt"
     }
   ]
