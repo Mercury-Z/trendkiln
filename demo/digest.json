@@ -1,7 +1,7 @@
 {
   "source": "db",
-  "digest_date": "2026-12-27",
-  "headline": "Trendkiln · 2026-12-27",
+  "digest_date": "2026-12-28",
+  "headline": "Trendkiln · 2026-12-28",
   "items": [
     {
       "id": "1",
@@ -15,18 +15,18 @@
         "en": "We're rebuilding and open-sourcing the world’s software from scratch."
       },
       "signal": {
-        "zh": "+1,024 星标",
-        "en": "+1,024 stars"
+        "zh": "+954 星标",
+        "en": "+954 stars"
       },
       "title_zh": "HeyPuter/everything 星标异动",
       "title_en": "HeyPuter/everything star surge",
       "subtitle_zh": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "subtitle_en": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "signal_zh": "+1,024 星标",
-      "signal_en": "+1,024 stars",
+      "signal_zh": "+954 星标",
+      "signal_en": "+954 stars",
       "source": "GitHub Trending",
       "url": "https://github.com/HeyPuter/everything",
-      "occurred_at": "2026-12-27T22:27:55.211Z",
+      "occurred_at": "2026-12-28T06:56:54.407Z",
       "entity_id": "repo:HeyPuter/everything"
     },
     {
@@ -67,18 +67,18 @@
         "en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
       },
       "signal": {
-        "zh": "+639 星标",
-        "en": "+639 stars"
+        "zh": "+903 星标",
+        "en": "+903 stars"
       },
       "title_zh": "Panniantong/Agent-Reach 星标异动",
       "title_en": "Panniantong/Agent-Reach star surge",
       "subtitle_zh": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "subtitle_en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "signal_zh": "+639 星标",
-      "signal_en": "+639 stars",
+      "signal_zh": "+903 星标",
+      "signal_en": "+903 stars",
       "source": "GitHub Trending",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "occurred_at": "2026-12-27T22:27:55.211Z",
+      "occurred_at": "2026-12-28T06:56:54.407Z",
       "entity_id": "repo:Panniantong/Agent-Reach"
     },
     {
@@ -89,26 +89,104 @@
         "en": "Thysrael/Horizon star surge"
       },
       "subtitle": {
-        "zh": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-        "en": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
+        "zh": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "en": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
       },
       "signal": {
-        "zh": "+527 星标",
-        "en": "+527 stars"
+        "zh": "+721 星标",
+        "en": "+721 stars"
       },
       "title_zh": "Thysrael/Horizon 星标异动",
       "title_en": "Thysrael/Horizon star surge",
-      "subtitle_zh": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "subtitle_en": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "signal_zh": "+527 星标",
-      "signal_en": "+527 stars",
+      "subtitle_zh": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "subtitle_en": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "signal_zh": "+721 星标",
+      "signal_en": "+721 stars",
       "source": "GitHub Trending",
       "url": "https://github.com/Thysrael/Horizon",
-      "occurred_at": "2026-12-27T22:27:55.211Z",
+      "occurred_at": "2026-12-28T06:56:54.407Z",
       "entity_id": "repo:Thysrael/Horizon"
     },
     {
       "id": "5",
+      "type": "feed_must_read",
+      "title": {
+        "zh": "0.181.0-alpha.33",
+        "en": "0.181.0-alpha.33"
+      },
+      "subtitle": {
+        "zh": "Release 0.181.0-alpha.33",
+        "en": "Release 0.181.0-alpha.33"
+      },
+      "signal": {
+        "zh": "资讯",
+        "en": "feed"
+      },
+      "title_zh": "0.181.0-alpha.33",
+      "title_en": "0.181.0-alpha.33",
+      "subtitle_zh": "Release 0.181.0-alpha.33",
+      "subtitle_en": "Release 0.181.0-alpha.33",
+      "signal_zh": "资讯",
+      "signal_en": "feed",
+      "source": "openai/codex releases",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33",
+      "occurred_at": "2026-12-28T06:57:00.000Z",
+      "entity_id": "feed:2437"
+    },
+    {
+      "id": "6",
+      "type": "github_surge",
+      "title": {
+        "zh": "0x0funky/agent-sprite-forge 星标异动",
+        "en": "0x0funky/agent-sprite-forge star surge"
+      },
+      "subtitle": {
+        "zh": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+      },
+      "signal": {
+        "zh": "+674 星标",
+        "en": "+674 stars"
+      },
+      "title_zh": "0x0funky/agent-sprite-forge 星标异动",
+      "title_en": "0x0funky/agent-sprite-forge star surge",
+      "subtitle_zh": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "subtitle_en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "signal_zh": "+674 星标",
+      "signal_en": "+674 stars",
+      "source": "GitHub Trending",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "occurred_at": "2026-12-28T06:56:54.407Z",
+      "entity_id": "repo:0x0funky/agent-sprite-forge"
+    },
+    {
+      "id": "7",
+      "type": "github_surge",
+      "title": {
+        "zh": "opendatalab/MinerU 星标异动",
+        "en": "opendatalab/MinerU star surge"
+      },
+      "subtitle": {
+        "zh": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+      },
+      "signal": {
+        "zh": "+450 星标",
+        "en": "+450 stars"
+      },
+      "title_zh": "opendatalab/MinerU 星标异动",
+      "title_en": "opendatalab/MinerU star surge",
+      "subtitle_zh": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "subtitle_en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "signal_zh": "+450 星标",
+      "signal_en": "+450 stars",
+      "source": "GitHub Trending",
+      "url": "https://github.com/opendatalab/MinerU",
+      "occurred_at": "2026-12-28T06:56:54.407Z",
+      "entity_id": "repo:opendatalab/MinerU"
+    },
+    {
+      "id": "8",
       "type": "feed_must_read",
       "title": {
         "zh": "0.181.0-alpha.32",
@@ -134,7 +212,33 @@
       "entity_id": "feed:2435"
     },
     {
-      "id": "6",
+      "id": "9",
+      "type": "github_surge",
+      "title": {
+        "zh": "lusor-ai/lusor 星标异动",
+        "en": "lusor-ai/lusor star surge"
+      },
+      "subtitle": {
+        "zh": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "en": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale."
+      },
+      "signal": {
+        "zh": "+338 星标",
+        "en": "+338 stars"
+      },
+      "title_zh": "lusor-ai/lusor 星标异动",
+      "title_en": "lusor-ai/lusor star surge",
+      "subtitle_zh": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "subtitle_en": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "signal_zh": "+338 星标",
+      "signal_en": "+338 stars",
+      "source": "GitHub Trending",
+      "url": "https://github.com/lusor-ai/lusor",
+      "occurred_at": "2026-12-28T06:56:54.407Z",
+      "entity_id": "repo:lusor-ai/lusor"
+    },
+    {
+      "id": "10",
       "type": "github_surge",
       "title": {
         "zh": "sergebulaev/linkedin-skills 星标异动",
@@ -145,48 +249,22 @@
         "en": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT."
       },
       "signal": {
-        "zh": "+342 星标",
-        "en": "+342 stars"
+        "zh": "+333 星标",
+        "en": "+333 stars"
       },
       "title_zh": "sergebulaev/linkedin-skills 星标异动",
       "title_en": "sergebulaev/linkedin-skills star surge",
       "subtitle_zh": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "subtitle_en": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "signal_zh": "+342 星标",
-      "signal_en": "+342 stars",
+      "signal_zh": "+333 星标",
+      "signal_en": "+333 stars",
       "source": "GitHub Trending",
       "url": "https://github.com/sergebulaev/linkedin-skills",
-      "occurred_at": "2026-12-27T22:27:55.211Z",
+      "occurred_at": "2026-12-28T06:56:54.407Z",
       "entity_id": "repo:sergebulaev/linkedin-skills"
     },
     {
-      "id": "7",
-      "type": "github_surge",
-      "title": {
-        "zh": "0x0funky/agent-sprite-forge 星标异动",
-        "en": "0x0funky/agent-sprite-forge star surge"
-      },
-      "subtitle": {
-        "zh": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-        "en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
-      },
-      "signal": {
-        "zh": "+323 星标",
-        "en": "+323 stars"
-      },
-      "title_zh": "0x0funky/agent-sprite-forge 星标异动",
-      "title_en": "0x0funky/agent-sprite-forge star surge",
-      "subtitle_zh": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "subtitle_en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "signal_zh": "+323 星标",
-      "signal_en": "+323 stars",
-      "source": "GitHub Trending",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "occurred_at": "2026-12-27T22:27:55.211Z",
-      "entity_id": "repo:0x0funky/agent-sprite-forge"
-    },
-    {
-      "id": "8",
+      "id": "11",
       "type": "feed_must_read",
       "title": {
         "zh": "0.181.0-alpha.31",
@@ -212,59 +290,59 @@
       "entity_id": "feed:2436"
     },
     {
-      "id": "9",
+      "id": "12",
       "type": "github_surge",
       "title": {
-        "zh": "opendatalab/MinerU 星标异动",
-        "en": "opendatalab/MinerU star surge"
+        "zh": "yushui2022/Moltskin-Browser 星标异动",
+        "en": "yushui2022/Moltskin-Browser star surge"
       },
       "subtitle": {
-        "zh": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+        "zh": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+        "en": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP)."
       },
       "signal": {
-        "zh": "+304 星标",
-        "en": "+304 stars"
+        "zh": "+299 星标",
+        "en": "+299 stars"
       },
-      "title_zh": "opendatalab/MinerU 星标异动",
-      "title_en": "opendatalab/MinerU star surge",
-      "subtitle_zh": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "subtitle_en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "signal_zh": "+304 星标",
-      "signal_en": "+304 stars",
+      "title_zh": "yushui2022/Moltskin-Browser 星标异动",
+      "title_en": "yushui2022/Moltskin-Browser star surge",
+      "subtitle_zh": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "subtitle_en": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "signal_zh": "+299 星标",
+      "signal_en": "+299 stars",
       "source": "GitHub Trending",
-      "url": "https://github.com/opendatalab/MinerU",
-      "occurred_at": "2026-12-27T22:27:55.211Z",
-      "entity_id": "repo:opendatalab/MinerU"
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "occurred_at": "2026-12-28T06:56:54.407Z",
+      "entity_id": "repo:yushui2022/Moltskin-Browser"
     },
     {
-      "id": "10",
+      "id": "13",
       "type": "github_surge",
       "title": {
-        "zh": "lusor-ai/lusor 星标异动",
-        "en": "lusor-ai/lusor star surge"
+        "zh": "openai/whisper 星标异动",
+        "en": "openai/whisper star surge"
       },
       "subtitle": {
-        "zh": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-        "en": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale."
+        "zh": "Robust Speech Recognition via Large-Scale Weak Supervision",
+        "en": "Robust Speech Recognition via Large-Scale Weak Supervision"
       },
       "signal": {
-        "zh": "+298 星标",
-        "en": "+298 stars"
+        "zh": "+265 星标",
+        "en": "+265 stars"
       },
-      "title_zh": "lusor-ai/lusor 星标异动",
-      "title_en": "lusor-ai/lusor star surge",
-      "subtitle_zh": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-      "subtitle_en": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-      "signal_zh": "+298 星标",
-      "signal_en": "+298 stars",
+      "title_zh": "openai/whisper 星标异动",
+      "title_en": "openai/whisper star surge",
+      "subtitle_zh": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "subtitle_en": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "signal_zh": "+265 星标",
+      "signal_en": "+265 stars",
       "source": "GitHub Trending",
-      "url": "https://github.com/lusor-ai/lusor",
-      "occurred_at": "2026-12-27T22:27:55.211Z",
-      "entity_id": "repo:lusor-ai/lusor"
+      "url": "https://github.com/openai/whisper",
+      "occurred_at": "2026-12-28T06:56:54.407Z",
+      "entity_id": "repo:openai/whisper"
     },
     {
-      "id": "11",
+      "id": "14",
       "type": "feed_must_read",
       "title": {
         "zh": "0.181.0-alpha.30",
@@ -290,59 +368,59 @@
       "entity_id": "feed:2431"
     },
     {
-      "id": "12",
+      "id": "15",
       "type": "github_surge",
       "title": {
-        "zh": "openai/whisper 星标异动",
-        "en": "openai/whisper star surge"
+        "zh": "google/or-tools 星标异动",
+        "en": "google/or-tools star surge"
       },
       "subtitle": {
-        "zh": "Robust Speech Recognition via Large-Scale Weak Supervision",
-        "en": "Robust Speech Recognition via Large-Scale Weak Supervision"
+        "zh": "Google's Operations Research tools:",
+        "en": "Google's Operations Research tools:"
       },
       "signal": {
-        "zh": "+297 星标",
-        "en": "+297 stars"
+        "zh": "+236 星标",
+        "en": "+236 stars"
       },
-      "title_zh": "openai/whisper 星标异动",
-      "title_en": "openai/whisper star surge",
-      "subtitle_zh": "Robust Speech Recognition via Large-Scale Weak Supervision",
-      "subtitle_en": "Robust Speech Recognition via Large-Scale Weak Supervision",
-      "signal_zh": "+297 星标",
-      "signal_en": "+297 stars",
+      "title_zh": "google/or-tools 星标异动",
+      "title_en": "google/or-tools star surge",
+      "subtitle_zh": "Google's Operations Research tools:",
+      "subtitle_en": "Google's Operations Research tools:",
+      "signal_zh": "+236 星标",
+      "signal_en": "+236 stars",
       "source": "GitHub Trending",
-      "url": "https://github.com/openai/whisper",
-      "occurred_at": "2026-12-27T22:27:55.211Z",
-      "entity_id": "repo:openai/whisper"
+      "url": "https://github.com/google/or-tools",
+      "occurred_at": "2026-12-28T06:56:54.407Z",
+      "entity_id": "repo:google/or-tools"
     },
     {
-      "id": "13",
+      "id": "16",
       "type": "github_surge",
       "title": {
-        "zh": "yushui2022/Moltskin-Browser 星标异动",
-        "en": "yushui2022/Moltskin-Browser star surge"
+        "zh": "google-gemini/demolab 星标异动",
+        "en": "google-gemini/demolab star surge"
       },
       "subtitle": {
-        "zh": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-        "en": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP)."
+        "zh": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "en": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
       },
       "signal": {
-        "zh": "+227 星标",
-        "en": "+227 stars"
+        "zh": "+218 星标",
+        "en": "+218 stars"
       },
-      "title_zh": "yushui2022/Moltskin-Browser 星标异动",
-      "title_en": "yushui2022/Moltskin-Browser star surge",
-      "subtitle_zh": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "subtitle_en": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "signal_zh": "+227 星标",
-      "signal_en": "+227 stars",
+      "title_zh": "google-gemini/demolab 星标异动",
+      "title_en": "google-gemini/demolab star surge",
+      "subtitle_zh": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "subtitle_en": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "signal_zh": "+218 星标",
+      "signal_en": "+218 stars",
       "source": "GitHub Trending",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "occurred_at": "2026-12-27T22:27:55.211Z",
-      "entity_id": "repo:yushui2022/Moltskin-Browser"
+      "url": "https://github.com/google-gemini/demolab",
+      "occurred_at": "2026-12-28T06:56:54.407Z",
+      "entity_id": "repo:google-gemini/demolab"
     },
     {
-      "id": "14",
+      "id": "17",
       "type": "feed_must_read",
       "title": {
         "zh": "Publishing Git repos with a static site generator",
@@ -368,7 +446,7 @@
       "entity_id": "feed:2429"
     },
     {
-      "id": "15",
+      "id": "18",
       "type": "github_surge",
       "title": {
         "zh": "NVIDIA/warp 星标异动",
@@ -379,48 +457,48 @@
         "en": "A Python framework for GPU-accelerated simulation, robotics, and machine learning."
       },
       "signal": {
-        "zh": "+221 星标",
-        "en": "+221 stars"
+        "zh": "+195 星标",
+        "en": "+195 stars"
       },
       "title_zh": "NVIDIA/warp 星标异动",
       "title_en": "NVIDIA/warp star surge",
       "subtitle_zh": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "subtitle_en": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "signal_zh": "+221 星标",
-      "signal_en": "+221 stars",
+      "signal_zh": "+195 星标",
+      "signal_en": "+195 stars",
       "source": "GitHub Trending",
       "url": "https://github.com/NVIDIA/warp",
-      "occurred_at": "2026-12-27T22:27:55.211Z",
+      "occurred_at": "2026-12-28T06:56:54.407Z",
       "entity_id": "repo:NVIDIA/warp"
     },
     {
-      "id": "16",
+      "id": "19",
       "type": "github_surge",
       "title": {
-        "zh": "google/or-tools 星标异动",
-        "en": "google/or-tools star surge"
+        "zh": "agegr/pi-web 星标异动",
+        "en": "agegr/pi-web star surge"
       },
       "subtitle": {
-        "zh": "Google's Operations Research tools:",
-        "en": "Google's Operations Research tools:"
+        "zh": "Web UI for the pi coding agent",
+        "en": "Web UI for the pi coding agent"
       },
       "signal": {
-        "zh": "+199 星标",
-        "en": "+199 stars"
+        "zh": "+146 星标",
+        "en": "+146 stars"
       },
-      "title_zh": "google/or-tools 星标异动",
-      "title_en": "google/or-tools star surge",
-      "subtitle_zh": "Google's Operations Research tools:",
-      "subtitle_en": "Google's Operations Research tools:",
-      "signal_zh": "+199 星标",
-      "signal_en": "+199 stars",
+      "title_zh": "agegr/pi-web 星标异动",
+      "title_en": "agegr/pi-web star surge",
+      "subtitle_zh": "Web UI for the pi coding agent",
+      "subtitle_en": "Web UI for the pi coding agent",
+      "signal_zh": "+146 星标",
+      "signal_en": "+146 stars",
       "source": "GitHub Trending",
-      "url": "https://github.com/google/or-tools",
-      "occurred_at": "2026-12-27T22:27:55.211Z",
-      "entity_id": "repo:google/or-tools"
+      "url": "https://github.com/agegr/pi-web",
+      "occurred_at": "2026-12-28T06:56:54.407Z",
+      "entity_id": "repo:agegr/pi-web"
     },
     {
-      "id": "17",
+      "id": "20",
       "type": "feed_must_read",
       "title": {
         "zh": "Endings and Beginnings",
@@ -444,84 +522,6 @@
       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
       "occurred_at": "2026-12-27T11:54:04.000Z",
       "entity_id": "feed:2430"
-    },
-    {
-      "id": "18",
-      "type": "github_surge",
-      "title": {
-        "zh": "google-gemini/demolab 星标异动",
-        "en": "google-gemini/demolab star surge"
-      },
-      "subtitle": {
-        "zh": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-        "en": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
-      },
-      "signal": {
-        "zh": "+192 星标",
-        "en": "+192 stars"
-      },
-      "title_zh": "google-gemini/demolab 星标异动",
-      "title_en": "google-gemini/demolab star surge",
-      "subtitle_zh": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "subtitle_en": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "signal_zh": "+192 星标",
-      "signal_en": "+192 stars",
-      "source": "GitHub Trending",
-      "url": "https://github.com/google-gemini/demolab",
-      "occurred_at": "2026-12-27T22:27:55.211Z",
-      "entity_id": "repo:google-gemini/demolab"
-    },
-    {
-      "id": "19",
-      "type": "github_surge",
-      "title": {
-        "zh": "agegr/pi-web 星标异动",
-        "en": "agegr/pi-web star surge"
-      },
-      "subtitle": {
-        "zh": "Web UI for the pi coding agent",
-        "en": "Web UI for the pi coding agent"
-      },
-      "signal": {
-        "zh": "+57 星标",
-        "en": "+57 stars"
-      },
-      "title_zh": "agegr/pi-web 星标异动",
-      "title_en": "agegr/pi-web star surge",
-      "subtitle_zh": "Web UI for the pi coding agent",
-      "subtitle_en": "Web UI for the pi coding agent",
-      "signal_zh": "+57 星标",
-      "signal_en": "+57 stars",
-      "source": "GitHub Trending",
-      "url": "https://github.com/agegr/pi-web",
-      "occurred_at": "2026-12-27T22:27:55.211Z",
-      "entity_id": "repo:agegr/pi-web"
-    },
-    {
-      "id": "20",
-      "type": "feed_must_read",
-      "title": {
-        "zh": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-        "en": "You Can't Force People to Fix Things: An Interview with Colin Percival"
-      },
-      "subtitle": {
-        "zh": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of ac…",
-        "en": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of ac…"
-      },
-      "signal": {
-        "zh": "资讯",
-        "en": "feed"
-      },
-      "title_zh": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "title_en": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "subtitle_zh": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of ac…",
-      "subtitle_en": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of ac…",
-      "signal_zh": "资讯",
-      "signal_en": "feed",
-      "source": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-      "occurred_at": "2026-12-27T10:05:56.000Z",
-      "entity_id": "feed:2432"
     }
   ]
 }
