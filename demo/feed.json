@@ -26,6 +26,90 @@
       "saved": false
     },
     {
+      "id": "2443",
+      "title": {
+        "zh": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong"
+      },
+      "summary": {
+        "zh": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+        "en": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog ."
+      },
+      "title_zh": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "summary_zh": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+      "summary_en": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+      "title_text": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "summary_text": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+      "source_id": "5",
+      "source_name": "GitHub AI & ML",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "published_at": "2026-12-29T16:00:00.000Z",
+      "tags": [
+        "Security"
+      ],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2444",
+      "title": {
+        "zh": "60 of our biggest announcements in 2026",
+        "en": "60 of our biggest announcements in 2026"
+      },
+      "summary": {
+        "zh": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+        "en": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more."
+      },
+      "title_zh": "60 of our biggest announcements in 2026",
+      "title_en": "60 of our biggest announcements in 2026",
+      "summary_zh": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "summary_en": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "title_text": "60 of our biggest announcements in 2026",
+      "summary_text": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "source_id": "9",
+      "source_name": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "published_at": "2026-12-29T15:00:00.000Z",
+      "tags": [
+        "AI",
+        "Gemini models",
+        "Gemini App",
+        "Search"
+      ],
+      "read_at": null,
+      "saved": false
+    },
+    {
+      "id": "2445",
+      "title": {
+        "zh": "The latest AI news we announced in December 2026",
+        "en": "The latest AI news we announced in December 2026"
+      },
+      "summary": {
+        "zh": "Here are Google’s latest AI updates from December 2026",
+        "en": "Here are Google’s latest AI updates from December 2026"
+      },
+      "title_zh": "The latest AI news we announced in December 2026",
+      "title_en": "The latest AI news we announced in December 2026",
+      "summary_zh": "Here are Google’s latest AI updates from December 2026",
+      "summary_en": "Here are Google’s latest AI updates from December 2026",
+      "title_text": "The latest AI news we announced in December 2026",
+      "summary_text": "Here are Google’s latest AI updates from December 2026",
+      "source_id": "9",
+      "source_name": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "published_at": "2026-12-29T15:00:00.000Z",
+      "tags": [
+        "AI",
+        "Gemini models",
+        "Google Labs",
+        "Photos"
+      ],
+      "read_at": null,
+      "saved": false
+    },
+    {
       "id": "2442",
       "title": {
         "zh": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
@@ -1915,81 +1999,6 @@
       "tags": [
         "Release"
       ],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "2337",
-      "title": {
-        "zh": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
-        "en": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC"
-      },
-      "summary": {
-        "zh": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with short-lived OIDC tokens, so you no longer have to store cloud access keys as CI secrets. Tag a task with ci:oidc:aws , ci:oidc:gcp , or ci:oidc:azure . Before the task runs, Vercel CI exchanges its token for that cloud and writes credentials where the cl…",
-        "en": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with short-lived OIDC tokens, so you no longer have to store cloud access keys as CI secrets. Tag a task with ci:oidc:aws , ci:oidc:gcp , or ci:oidc:azure . Before the task runs, Vercel CI exchanges its token for that cloud and writes credentials where the cl…"
-      },
-      "title_zh": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
-      "title_en": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
-      "summary_zh": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with short-lived OIDC tokens, so you no longer have to store cloud access keys as CI secrets. Tag a task with ci:oidc:aws , ci:oidc:gcp , or ci:oidc:azure . Before the task runs, Vercel CI exchanges its token for that cloud and writes credentials where the cl…",
-      "summary_en": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with short-lived OIDC tokens, so you no longer have to store cloud access keys as CI secrets. Tag a task with ci:oidc:aws , ci:oidc:gcp , or ci:oidc:azure . Before the task runs, Vercel CI exchanges its token for that cloud and writes credentials where the cl…",
-      "title_text": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
-      "summary_text": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with short-lived OIDC tokens, so you no longer have to store cloud access keys as CI secrets. Tag a task with ci:oidc:aws , ci:oidc:gcp , or ci:oidc:azure . Before the task runs, Vercel CI exchanges its token for that cloud and writes credentials where the cl…",
-      "source_id": "7",
-      "source_name": "Vercel Blog",
-      "url": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
-      "published_at": "2026-12-21T13:00:00.000Z",
-      "tags": [],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "2316",
-      "title": {
-        "zh": "Code scanning webhook for completed SARIF uploads",
-        "en": "Code scanning webhook for completed SARIF uploads"
-      },
-      "summary": {
-        "zh": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog .",
-        "en": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog ."
-      },
-      "title_zh": "Code scanning webhook for completed SARIF uploads",
-      "title_en": "Code scanning webhook for completed SARIF uploads",
-      "summary_zh": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog .",
-      "summary_en": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog .",
-      "title_text": "Code scanning webhook for completed SARIF uploads",
-      "summary_text": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog .",
-      "source_id": "4",
-      "source_name": "GitHub Changelog",
-      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
-      "published_at": "2026-12-21T08:46:08.000Z",
-      "tags": [
-        "Release",
-        "Application Security"
-      ],
-      "read_at": null,
-      "saved": false
-    },
-    {
-      "id": "2338",
-      "title": {
-        "zh": "Debug request latency with vercel httpstat",
-        "en": "Debug request latency with vercel httpstat"
-      },
-      "summary": {
-        "zh": "You can now check how quickly your deployment responds with the Vercel CLI and curl . With CLI 69.5.0 or later, run this from a linked project directory: If the standalone httpstat tool isn’t installed, the CLI automatically uses curl . Its output shows the HTTP status code and elapsed times in seconds for DNS lookup,…",
-        "en": "You can now check how quickly your deployment responds with the Vercel CLI and curl . With CLI 69.5.0 or later, run this from a linked project directory: If the standalone httpstat tool isn’t installed, the CLI automatically uses curl . Its output shows the HTTP status code and elapsed times in seconds for DNS lookup,…"
-      },
-      "title_zh": "Debug request latency with vercel httpstat",
-      "title_en": "Debug request latency with vercel httpstat",
-      "summary_zh": "You can now check how quickly your deployment responds with the Vercel CLI and curl . With CLI 69.5.0 or later, run this from a linked project directory: If the standalone httpstat tool isn’t installed, the CLI automatically uses curl . Its output shows the HTTP status code and elapsed times in seconds for DNS lookup,…",
-      "summary_en": "You can now check how quickly your deployment responds with the Vercel CLI and curl . With CLI 69.5.0 or later, run this from a linked project directory: If the standalone httpstat tool isn’t installed, the CLI automatically uses curl . Its output shows the HTTP status code and elapsed times in seconds for DNS lookup,…",
-      "title_text": "Debug request latency with vercel httpstat",
-      "summary_text": "You can now check how quickly your deployment responds with the Vercel CLI and curl . With CLI 69.5.0 or later, run this from a linked project directory: If the standalone httpstat tool isn’t installed, the CLI automatically uses curl . Its output shows the HTTP status code and elapsed times in seconds for DNS lookup,…",
-      "source_id": "7",
-      "source_name": "Vercel Blog",
-      "url": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
-      "published_at": "2026-12-21T07:00:00.000Z",
-      "tags": [],
       "read_at": null,
       "saved": false
     }

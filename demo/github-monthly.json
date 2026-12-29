@@ -36,12 +36,12 @@
         "pentest",
         "pentesting"
       ],
-      "stars": 28819,
-      "stars_delta": 767,
-      "forks": 5069,
-      "forks_delta": 144,
+      "stars": 30049,
+      "stars_delta": 1230,
+      "forks": 5295,
+      "forks_delta": 226,
       "html_url": "https://github.com/BitterSecurity/Decepticon",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
       "purpose": {
         "zh": "Autonomous Hacking Agent for Red Team",
         "en": "Autonomous Hacking Agent for Red Team"
@@ -64,6 +64,38 @@
     },
     {
       "rank": 2,
+      "full_name": "google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 11867,
+      "stars_delta": 9950,
+      "forks": 738,
+      "forks_delta": 0,
+      "html_url": "https://github.com/google-gemini/demolab",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
+      "purpose": {
+        "zh": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "en": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+      },
+      "strengths": {
+        "zh": "Gemini DemoLab A library of creative, frontend, and experimental agent skills from the Gemini team. About Skills are a lightweight, open technique for giving your coding agent reusable craft, design direction, and workflow guidanc…",
+        "en": "Gemini DemoLab A library of creative, frontend, and experimental agent skills from the Gemini team. About Skills are a lightweight, open technique for giving your coding agent reusable craft, design direction, and workflow guidanc…"
+      },
+      "innovations": {
+        "zh": "…web interfaces, and interactive demos. Skills in this repo Skill Description :--- :--- deep-research Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, verify primary so…",
+        "en": "…web interfaces, and interactive demos. Skills in this repo Skill Description :--- :--- deep-research Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, verify primary so…"
+      },
+      "purpose_zh": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "purpose_en": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "strengths_zh": "Gemini DemoLab A library of creative, frontend, and experimental agent skills from the Gemini team. About Skills are a lightweight, open technique for giving your coding agent reusable craft, design direction, and workflow guidanc…",
+      "strengths_en": "Gemini DemoLab A library of creative, frontend, and experimental agent skills from the Gemini team. About Skills are a lightweight, open technique for giving your coding agent reusable craft, design direction, and workflow guidanc…",
+      "innovations_zh": "…web interfaces, and interactive demos. Skills in this repo Skill Description :--- :--- deep-research Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, verify primary so…",
+      "innovations_en": "…web interfaces, and interactive demos. Skills in this repo Skill Description :--- :--- deep-research Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, verify primary so…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 3,
       "full_name": "jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
@@ -75,12 +107,12 @@
         "moe",
         "nvidia"
       ],
-      "stars": 10847,
-      "stars_delta": 92,
-      "forks": 1884,
-      "forks_delta": 17,
+      "stars": 10975,
+      "stars_delta": 128,
+      "forks": 1913,
+      "forks_delta": 29,
       "html_url": "https://github.com/jesdga95/basalt",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
       "purpose": {
         "zh": "Local inference engine optimized for NVIDIA Blackwell",
         "en": "Local inference engine optimized for NVIDIA Blackwell"
@@ -102,7 +134,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "full_name": "BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
@@ -128,12 +160,12 @@
         "sqlite",
         "typescript"
       ],
-      "stars": 56902,
-      "stars_delta": 565,
-      "forks": 20385,
-      "forks_delta": 233,
+      "stars": 57980,
+      "stars_delta": 1078,
+      "forks": 20786,
+      "forks_delta": 401,
       "html_url": "https://github.com/BaaRai/ARTEX",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
       "purpose": {
         "zh": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "en": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
@@ -152,59 +184,6 @@
       "strengths_en": "ARTEX Autonomous penetration testing that keeps its receipts. Self-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it. Quic…",
       "innovations_zh": "…not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into two linked graphs: one for what you know about the target, one for how the test…",
       "innovations_en": "…not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into two linked graphs: one for what you know about the target, one for how the test…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 4,
-      "full_name": "langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "coze",
-        "deepseek",
-        "dify",
-        "dingtalk",
-        "discord",
-        "feishu",
-        "kook",
-        "langbot",
-        "lark",
-        "line",
-        "llm",
-        "n8n",
-        "ollama",
-        "openai",
-        "plugins",
-        "qq",
-        "rag",
-        "telegram",
-        "wechat"
-      ],
-      "stars": 27770,
-      "stars_delta": 81,
-      "forks": 2616,
-      "forks_delta": 7,
-      "html_url": "https://github.com/langbot-app/LangBot",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
-      "purpose": {
-        "zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-        "en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
-      },
-      "strengths": {
-        "zh": "LangBot AI agents that work in your chats. Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your community, take routine work off your team and answer customer questions. Open s…",
-        "en": "LangBot AI agents that work in your chats. Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your community, take routine work off your team and answer customer questions. Open s…"
-      },
-      "innovations": {
-        "zh": "…Tiếng Việt / Türkçe / Português / हिन्दी / العربية --- What LangBot Can Do - Look after your community: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new members ask where to begin…",
-        "en": "…Tiếng Việt / Türkçe / Português / हिन्दी / العربية --- What LangBot Can Do - Look after your community: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new members ask where to begin…"
-      },
-      "purpose_zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "purpose_en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "strengths_zh": "LangBot AI agents that work in your chats. Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your community, take routine work off your team and answer customer questions. Open s…",
-      "strengths_en": "LangBot AI agents that work in your chats. Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your community, take routine work off your team and answer customer questions. Open s…",
-      "innovations_zh": "…Tiếng Việt / Türkçe / Português / हिन्दी / العربية --- What LangBot Can Do - Look after your community: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new members ask where to begin…",
-      "innovations_en": "…Tiếng Việt / Türkçe / Português / हिन्दी / العربية --- What LangBot Can Do - Look after your community: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new members ask where to begin…",
       "insights_source": "readme-excerpt"
     },
     {
@@ -234,12 +213,12 @@
         "worktrees",
         "yc-backed"
       ],
-      "stars": 221140,
-      "stars_delta": 1267,
-      "forks": 14411,
-      "forks_delta": 79,
+      "stars": 222741,
+      "stars_delta": 1601,
+      "forks": 14550,
+      "forks_delta": 139,
       "html_url": "https://github.com/stablyai/orca",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
       "purpose": {
         "zh": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
@@ -262,16 +241,69 @@
     },
     {
       "rank": 6,
+      "full_name": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "coze",
+        "deepseek",
+        "dify",
+        "dingtalk",
+        "discord",
+        "feishu",
+        "kook",
+        "langbot",
+        "lark",
+        "line",
+        "llm",
+        "n8n",
+        "ollama",
+        "openai",
+        "plugins",
+        "qq",
+        "rag",
+        "telegram",
+        "wechat"
+      ],
+      "stars": 27882,
+      "stars_delta": 112,
+      "forks": 2626,
+      "forks_delta": 10,
+      "html_url": "https://github.com/langbot-app/LangBot",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
+      "purpose": {
+        "zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+      },
+      "strengths": {
+        "zh": "LangBot AI agents that work in your chats. Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your community, take routine work off your team and answer customer questions. Open s…",
+        "en": "LangBot AI agents that work in your chats. Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your community, take routine work off your team and answer customer questions. Open s…"
+      },
+      "innovations": {
+        "zh": "…Tiếng Việt / Türkçe / Português / हिन्दी / العربية --- What LangBot Can Do - Look after your community: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new members ask where to begin…",
+        "en": "…Tiếng Việt / Türkçe / Português / हिन्दी / العربية --- What LangBot Can Do - Look after your community: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new members ask where to begin…"
+      },
+      "purpose_zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "purpose_en": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "strengths_zh": "LangBot AI agents that work in your chats. Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your community, take routine work off your team and answer customer questions. Open s…",
+      "strengths_en": "LangBot AI agents that work in your chats. Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your community, take routine work off your team and answer customer questions. Open s…",
+      "innovations_zh": "…Tiếng Việt / Türkçe / Português / हिन्दी / العربية --- What LangBot Can Do - Look after your community: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new members ask where to begin…",
+      "innovations_en": "…Tiếng Việt / Türkçe / Português / हिन्दी / العربية --- What LangBot Can Do - Look after your community: Answer questions, join discussions and help keep order in Discord, Telegram or QQ groups. When new members ask where to begin…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 7,
       "full_name": "openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "topics": [],
-      "stars": 13491,
-      "stars_delta": 49,
-      "forks": 1568,
-      "forks_delta": 10,
+      "stars": 13542,
+      "stars_delta": 51,
+      "forks": 1574,
+      "forks_delta": 6,
       "html_url": "https://github.com/openai/plugins",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
       "purpose": {
         "zh": "OpenAI Plugins",
         "en": "OpenAI Plugins"
@@ -293,46 +325,6 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 7,
-      "full_name": "p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "topics": [
-        "abliteration",
-        "anti-censorship",
-        "anticensorship",
-        "censorship",
-        "censorship-resistance",
-        "llm",
-        "transformer"
-      ],
-      "stars": 50265,
-      "stars_delta": 59,
-      "forks": 11539,
-      "forks_delta": 31,
-      "html_url": "https://github.com/p-e-w/heretic",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
-      "purpose": {
-        "zh": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-        "en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
-      },
-      "strengths": {
-        "zh": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…",
-        "en": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…"
-      },
-      "innovations": {
-        "zh": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…",
-        "en": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…"
-      },
-      "purpose_zh": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "purpose_en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "strengths_zh": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…",
-      "strengths_en": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…",
-      "innovations_zh": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…",
-      "innovations_en": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…",
-      "insights_source": "readme-excerpt"
-    },
-    {
       "rank": 8,
       "full_name": "VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
@@ -348,12 +340,12 @@
         "vibe-design",
         "vibecoding"
       ],
-      "stars": 148176,
-      "stars_delta": 277,
-      "forks": 15731,
-      "forks_delta": 18,
+      "stars": 148694,
+      "stars_delta": 518,
+      "forks": 15757,
+      "forks_delta": 26,
       "html_url": "https://github.com/VoltAgent/awesome-design-md",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
       "purpose": {
         "zh": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "en": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
@@ -384,12 +376,12 @@
         "gemini-api",
         "skills"
       ],
-      "stars": 8590,
-      "stars_delta": 48,
-      "forks": 837,
-      "forks_delta": 3,
+      "stars": 8652,
+      "stars_delta": 62,
+      "forks": 843,
+      "forks_delta": 6,
       "html_url": "https://github.com/google-gemini/gemini-skills",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
       "purpose": {
         "zh": "Skills for the Gemini API, SDK and model/agent interactions",
         "en": "Skills for the Gemini API, SDK and model/agent interactions"
@@ -437,12 +429,12 @@
         "skills",
         "zed-extension"
       ],
-      "stars": 45083,
-      "stars_delta": 68,
-      "forks": 2966,
+      "stars": 45188,
+      "stars_delta": 105,
+      "forks": 2971,
       "forks_delta": 5,
       "html_url": "https://github.com/mksglu/context-mode",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
       "purpose": {
         "zh": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "en": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
@@ -465,6 +457,46 @@
     },
     {
       "rank": 11,
+      "full_name": "p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "topics": [
+        "abliteration",
+        "anti-censorship",
+        "anticensorship",
+        "censorship",
+        "censorship-resistance",
+        "llm",
+        "transformer"
+      ],
+      "stars": 50340,
+      "stars_delta": 75,
+      "forks": 11575,
+      "forks_delta": 36,
+      "html_url": "https://github.com/p-e-w/heretic",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
+      "purpose": {
+        "zh": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+        "en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
+      },
+      "strengths": {
+        "zh": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…",
+        "en": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…"
+      },
+      "innovations": {
+        "zh": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…",
+        "en": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…"
+      },
+      "purpose_zh": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "purpose_en": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "strengths_zh": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…",
+      "strengths_en": "THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information. Heretic Training-free language model modification Remove censorship, suppress slop, reduce sycophancy, and more. All in an af…",
+      "innovations_zh": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…",
+      "innovations_en": "…ardware[^1] [^1]: Heretic supports on-the-fly 4-bit model quantization with bitsandbytes, which can reduce the amount of VRAM required to process a model to the same amount that is used to run a typical quantized version of it, at…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 12,
       "full_name": "ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
@@ -481,12 +513,12 @@
         "flutter",
         "llm"
       ],
-      "stars": 83864,
-      "stars_delta": 518,
-      "forks": 3484,
-      "forks_delta": 23,
+      "stars": 84661,
+      "stars_delta": 797,
+      "forks": 3504,
+      "forks_delta": 20,
       "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
       "purpose": {
         "zh": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
         "en": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
@@ -508,17 +540,17 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 12,
+      "rank": 13,
       "full_name": "MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
       "topics": [],
-      "stars": 14536,
-      "stars_delta": 43,
-      "forks": 1487,
-      "forks_delta": 3,
+      "stars": 14602,
+      "stars_delta": 66,
+      "forks": 1489,
+      "forks_delta": 2,
       "html_url": "https://github.com/MengTo/Skills",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
       "purpose": {
         "zh": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
         "en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents"
@@ -540,7 +572,49 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 13,
+      "rank": 14,
+      "full_name": "Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "topics": [
+        "aggregator",
+        "feishu-bot",
+        "llm",
+        "mcp",
+        "news",
+        "openclaw",
+        "personal-assistant",
+        "python",
+        "webhook"
+      ],
+      "stars": 23630,
+      "stars_delta": 7322,
+      "forks": 3058,
+      "forks_delta": 0,
+      "html_url": "https://github.com/Thysrael/Horizon",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
+      "purpose": {
+        "zh": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+        "en": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
+      },
+      "strengths": {
+        "zh": "🌅 Horizon Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Group English…",
+        "en": "🌅 Horizon Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Group English…"
+      },
+      "innovations": {
+        "zh": "…ry What's New - v2.0.0: Custom Profiles All releases → · Changelog Why Horizon? Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then b…",
+        "en": "…ry What's New - v2.0.0: Custom Profiles All releases → · Changelog Why Horizon? Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then b…"
+      },
+      "purpose_zh": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "purpose_en": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "strengths_zh": "🌅 Horizon Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Group English…",
+      "strengths_en": "🌅 Horizon Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Group English…",
+      "innovations_zh": "…ry What's New - v2.0.0: Custom Profiles All releases → · Changelog Why Horizon? Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then b…",
+      "innovations_en": "…ry What's New - v2.0.0: Custom Profiles All releases → · Changelog Why Horizon? Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then b…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 15,
       "full_name": "thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
@@ -556,12 +630,12 @@
         "mastra",
         "react"
       ],
-      "stars": 28232,
-      "stars_delta": 137,
-      "forks": 1828,
-      "forks_delta": 4,
+      "stars": 28421,
+      "stars_delta": 189,
+      "forks": 1836,
+      "forks_delta": 8,
       "html_url": "https://github.com/thesysdev/openui",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
       "purpose": {
         "zh": "The Open Standard for Generative UI",
         "en": "The Open Standard for Generative UI"
@@ -583,7 +657,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 14,
+      "rank": 16,
       "full_name": "wondelai/skills",
       "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
       "language": "Shell",
@@ -608,12 +682,12 @@
         "skillsmp",
         "ux"
       ],
-      "stars": 4542,
-      "stars_delta": 77,
-      "forks": 425,
-      "forks_delta": 1,
+      "stars": 4629,
+      "stars_delta": 87,
+      "forks": 427,
+      "forks_delta": 2,
       "html_url": "https://github.com/wondelai/skills",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
       "purpose": {
         "zh": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
         "en": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents."
@@ -632,91 +706,6 @@
       "strengths_en": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books 67 agent skills for Claude, Claude Code, Claude Cowork, Codex, Cursor, OpenClaw, Hermes Agent and other agentskills.io-compatible agents —…",
       "innovations_zh": "…are guided journeys that orchestrate the frameworks step by step to create, improve, or grow a business, website, or app, and to improve code quality, remove technical debt, design code architecture, optimize a conversion flow, o…",
       "innovations_en": "…are guided journeys that orchestrate the frameworks step by step to create, improve, or grow a business, website, or app, and to improve code quality, remove technical debt, design code architecture, optimize a conversion flow, o…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 15,
-      "full_name": "mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-agent",
-        "artificial-intelligence",
-        "automation",
-        "claude-code-plugin",
-        "claude-code-skills",
-        "claude-skills",
-        "codex",
-        "cursor",
-        "dsh-plugin",
-        "instagram",
-        "llms",
-        "mcp-server",
-        "openclaw",
-        "osint",
-        "python3",
-        "reddit",
-        "tiktok",
-        "twitter",
-        "youtube"
-      ],
-      "stars": 88544,
-      "stars_delta": 86,
-      "forks": 7863,
-      "forks_delta": 8,
-      "html_url": "https://github.com/mvanhorn/last30days-skill",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
-      "purpose": {
-        "zh": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-        "en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
-      },
-      "strengths": {
-        "zh": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…",
-        "en": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…"
-      },
-      "innovations": {
-        "zh": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…",
-        "en": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…"
-      },
-      "purpose_zh": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "purpose_en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "strengths_zh": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…",
-      "strengths_en": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…",
-      "innovations_zh": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…",
-      "innovations_en": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 16,
-      "full_name": "cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 28525,
-      "stars_delta": 124,
-      "forks": 3124,
-      "forks_delta": 19,
-      "html_url": "https://github.com/cursor/plugins",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
-      "purpose": {
-        "zh": "Cursor plugin specification and official plugins",
-        "en": "Cursor plugin specification and official plugins"
-      },
-      "strengths": {
-        "zh": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…",
-        "en": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…"
-      },
-      "innovations": {
-        "zh": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…",
-        "en": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…"
-      },
-      "purpose_zh": "Cursor plugin specification and official plugins",
-      "purpose_en": "Cursor plugin specification and official plugins",
-      "strengths_zh": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…",
-      "strengths_en": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…",
-      "innovations_zh": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…",
-      "innovations_en": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…",
       "insights_source": "readme-excerpt"
     },
     {
@@ -746,12 +735,12 @@
         "pakistani-developer",
         "vibe-coding"
       ],
-      "stars": 76771,
-      "stars_delta": 90,
-      "forks": 7387,
-      "forks_delta": 3,
+      "stars": 76895,
+      "stars_delta": 124,
+      "forks": 7394,
+      "forks_delta": 7,
       "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
       "purpose": {
         "zh": "from vibe coding to agentic engineering - practice makes claude perfect",
         "en": "from vibe coding to agentic engineering - practice makes claude perfect"
@@ -774,6 +763,124 @@
     },
     {
       "rank": 18,
+      "full_name": "EL4CTEO/blender-skills",
+      "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+      "language": "Python",
+      "topics": [
+        "3d",
+        "agent-skills",
+        "ai-agents",
+        "blender",
+        "blender-python",
+        "bpy",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "game-assets",
+        "gemini-cli",
+        "godot",
+        "mcp",
+        "pbr",
+        "rigging",
+        "roblox",
+        "unity",
+        "unreal-engine"
+      ],
+      "stars": 8239,
+      "stars_delta": 5075,
+      "forks": 704,
+      "forks_delta": 0,
+      "html_url": "https://github.com/EL4CTEO/blender-skills",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
+      "purpose": {
+        "zh": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+        "en": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA."
+      },
+      "strengths": {
+        "zh": "Give your coding agent 28 Blender skills and 45 headless tools to build scenes, animate, render and verify exports in Blender 5.2 LTS and 5.3. Each skill teaches the agent how to approach a Blender task, which tools to run and how…",
+        "en": "Give your coding agent 28 Blender skills and 45 headless tools to build scenes, animate, render and verify exports in Blender 5.2 LTS and 5.3. Each skill teaches the agent how to approach a Blender task, which tools to run and how…"
+      },
+      "innovations": {
+        "zh": "…· Installation guide · Changelog What can I ask for? Start with Ask your agent Review --------- An empty scene “Build a pine forest on a hillside. Let me change the density and seed.” An editable Geometry Nodes setup and a lit pre…",
+        "en": "…· Installation guide · Changelog What can I ask for? Start with Ask your agent Review --------- An empty scene “Build a pine forest on a hillside. Let me change the density and seed.” An editable Geometry Nodes setup and a lit pre…"
+      },
+      "purpose_zh": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+      "purpose_en": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+      "strengths_zh": "Give your coding agent 28 Blender skills and 45 headless tools to build scenes, animate, render and verify exports in Blender 5.2 LTS and 5.3. Each skill teaches the agent how to approach a Blender task, which tools to run and how…",
+      "strengths_en": "Give your coding agent 28 Blender skills and 45 headless tools to build scenes, animate, render and verify exports in Blender 5.2 LTS and 5.3. Each skill teaches the agent how to approach a Blender task, which tools to run and how…",
+      "innovations_zh": "…· Installation guide · Changelog What can I ask for? Start with Ask your agent Review --------- An empty scene “Build a pine forest on a hillside. Let me change the density and seed.” An editable Geometry Nodes setup and a lit pre…",
+      "innovations_en": "…· Installation guide · Changelog What can I ask for? Start with Ask your agent Review --------- An empty scene “Build a pine forest on a hillside. Let me change the density and seed.” An editable Geometry Nodes setup and a lit pre…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 19,
+      "full_name": "Wan-Video/Wan2.2",
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "language": "Python",
+      "topics": [
+        "aigc",
+        "video-generation"
+      ],
+      "stars": 21437,
+      "stars_delta": 88,
+      "forks": 3085,
+      "forks_delta": 15,
+      "html_url": "https://github.com/Wan-Video/Wan2.2",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
+      "purpose": {
+        "zh": "Wan: Open and Advanced Large-Scale Video Generative Models",
+        "en": "Wan: Open and Advanced Large-Scale Video Generative Models"
+      },
+      "strengths": {
+        "zh": "Wan2.2 💜 Wan &nbsp&nbsp ｜ &nbsp&nbsp 🖥️ GitHub &nbsp&nbsp &nbsp&nbsp🤗 Hugging Face &nbsp&nbsp &nbsp&nbsp🤖 ModelScope &nbsp&nbsp &nbsp&nbsp 📑 Paper &nbsp&nbsp &nbsp&nbsp 📑 Blog &nbsp&nbsp &nbsp&nbsp 💬 Discord &nbsp&nbsp 📕 使…",
+        "en": "Wan2.2 💜 Wan &nbsp&nbsp ｜ &nbsp&nbsp 🖥️ GitHub &nbsp&nbsp &nbsp&nbsp🤗 Hugging Face &nbsp&nbsp &nbsp&nbsp🤖 ModelScope &nbsp&nbsp &nbsp&nbsp 📑 Paper &nbsp&nbsp &nbsp&nbsp 📑 Blog &nbsp&nbsp &nbsp&nbsp 💬 Discord &nbsp&nbsp 📕 使…"
+      },
+      "innovations": {
+        "zh": "…excited to introduce Wan2.2, a major upgrade to our foundational video models. With Wan2.2, we have focused on incorporating the following innovations: - 👍 Effective MoE Architecture: Wan2.2 introduces a Mixture-of-Experts (MoE)…",
+        "en": "…excited to introduce Wan2.2, a major upgrade to our foundational video models. With Wan2.2, we have focused on incorporating the following innovations: - 👍 Effective MoE Architecture: Wan2.2 introduces a Mixture-of-Experts (MoE)…"
+      },
+      "purpose_zh": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "purpose_en": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "strengths_zh": "Wan2.2 💜 Wan &nbsp&nbsp ｜ &nbsp&nbsp 🖥️ GitHub &nbsp&nbsp &nbsp&nbsp🤗 Hugging Face &nbsp&nbsp &nbsp&nbsp🤖 ModelScope &nbsp&nbsp &nbsp&nbsp 📑 Paper &nbsp&nbsp &nbsp&nbsp 📑 Blog &nbsp&nbsp &nbsp&nbsp 💬 Discord &nbsp&nbsp 📕 使…",
+      "strengths_en": "Wan2.2 💜 Wan &nbsp&nbsp ｜ &nbsp&nbsp 🖥️ GitHub &nbsp&nbsp &nbsp&nbsp🤗 Hugging Face &nbsp&nbsp &nbsp&nbsp🤖 ModelScope &nbsp&nbsp &nbsp&nbsp 📑 Paper &nbsp&nbsp &nbsp&nbsp 📑 Blog &nbsp&nbsp &nbsp&nbsp 💬 Discord &nbsp&nbsp 📕 使…",
+      "innovations_zh": "…excited to introduce Wan2.2, a major upgrade to our foundational video models. With Wan2.2, we have focused on incorporating the following innovations: - 👍 Effective MoE Architecture: Wan2.2 introduces a Mixture-of-Experts (MoE)…",
+      "innovations_en": "…excited to introduce Wan2.2, a major upgrade to our foundational video models. With Wan2.2, we have focused on incorporating the following innovations: - 👍 Effective MoE Architecture: Wan2.2 introduces a Mixture-of-Experts (MoE)…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 20,
+      "full_name": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 30156,
+      "stars_delta": 1631,
+      "forks": 3226,
+      "forks_delta": 102,
+      "html_url": "https://github.com/cursor/plugins",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
+      "purpose": {
+        "zh": "Cursor plugin specification and official plugins",
+        "en": "Cursor plugin specification and official plugins"
+      },
+      "strengths": {
+        "zh": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…",
+        "en": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…"
+      },
+      "innovations": {
+        "zh": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…",
+        "en": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…"
+      },
+      "purpose_zh": "Cursor plugin specification and official plugins",
+      "purpose_en": "Cursor plugin specification and official plugins",
+      "strengths_zh": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…",
+      "strengths_en": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…",
+      "innovations_zh": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…",
+      "innovations_en": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 21,
       "full_name": "unslothai/unsloth",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
@@ -799,12 +906,12 @@
         "ui",
         "unsloth"
       ],
-      "stars": 85653,
-      "stars_delta": 44,
-      "forks": 8037,
-      "forks_delta": 3,
+      "stars": 85735,
+      "stars_delta": 82,
+      "forks": 8050,
+      "forks_delta": 13,
       "html_url": "https://github.com/unslothai/unsloth",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
       "purpose": {
         "zh": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
         "en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
@@ -826,130 +933,98 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 19,
-      "full_name": "sickn33/agentic-awesome-skills",
-      "description": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "rank": 22,
+      "full_name": "mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "topics": [
         "agent-skills",
-        "agentic-skills",
-        "ai-agent-skills",
-        "ai-agents",
-        "ai-coding",
-        "ai-workflows",
-        "antigravity",
-        "antigravity-skills",
-        "claude-code",
+        "ai-agent",
+        "artificial-intelligence",
+        "automation",
+        "claude-code-plugin",
         "claude-code-skills",
-        "codex-cli",
-        "codex-skills",
+        "claude-skills",
+        "codex",
         "cursor",
-        "cursor-skills",
-        "developer-tools",
-        "gemini-cli",
-        "gemini-skills",
-        "kiro",
-        "mcp",
-        "skill-library"
+        "dsh-plugin",
+        "instagram",
+        "llms",
+        "mcp-server",
+        "openclaw",
+        "osint",
+        "python3",
+        "reddit",
+        "tiktok",
+        "twitter",
+        "youtube"
       ],
-      "stars": 55835,
-      "stars_delta": 112,
-      "forks": 7987,
-      "forks_delta": 11,
-      "html_url": "https://github.com/sickn33/agentic-awesome-skills",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
+      "stars": 88707,
+      "stars_delta": 163,
+      "forks": 7878,
+      "forks_delta": 15,
+      "html_url": "https://github.com/mvanhorn/last30days-skill",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
       "purpose": {
-        "zh": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-        "en": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+        "zh": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+        "en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
       },
       "strengths": {
-        "zh": "Agentic Awesome Skills AI Skills & AAS Core &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; Agentic Awesome Skills is a library of 3,913+ installable skills for AI coding agents. Each SKILL.md file gives yo…",
-        "en": "Agentic Awesome Skills AI Skills & AAS Core &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; Agentic Awesome Skills is a library of 3,913+ installable skills for AI coding agents. Each SKILL.md file gives yo…"
+        "zh": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…",
+        "en": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…"
       },
       "innovations": {
-        "zh": "…ompare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?” - Browse the catalog by topic or explore the full index on GitHub. - Install individual skills with GitHub CLI and p…",
-        "en": "…ompare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?” - Browse the catalog by topic or explore the full index on GitHub. - Install individual skills with GitHub CLI and p…"
+        "zh": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…",
+        "en": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…"
       },
-      "purpose_zh": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "purpose_en": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "strengths_zh": "Agentic Awesome Skills AI Skills & AAS Core &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; Agentic Awesome Skills is a library of 3,913+ installable skills for AI coding agents. Each SKILL.md file gives yo…",
-      "strengths_en": "Agentic Awesome Skills AI Skills & AAS Core &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; &#8201; Agentic Awesome Skills is a library of 3,913+ installable skills for AI coding agents. Each SKILL.md file gives yo…",
-      "innovations_zh": "…ompare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?” - Browse the catalog by topic or explore the full index on GitHub. - Install individual skills with GitHub CLI and p…",
-      "innovations_en": "…ompare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?” - Browse the catalog by topic or explore the full index on GitHub. - Install individual skills with GitHub CLI and p…",
+      "purpose_zh": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "purpose_en": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "strengths_zh": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…",
+      "strengths_en": "/last30days English Français Deutsch Español Português (Brasil) 日本語 简体中文 العربية An AI agent-led search engine scored by upvotes, likes, and real money - not editors. This README tracks the current v4 pipeline. The runtime skill s…",
+      "innovations_zh": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…",
+      "innovations_en": "…Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts: (-g installs globally for your user, available across all projects. Drop it to scope per-project.) More install options (claude.ai web, OpenClaw, manual) in th…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 20,
-      "full_name": "jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "rank": 23,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "topics": [
-        "apple-silicon",
-        "inference-server",
-        "llm",
-        "macos",
-        "mlx",
-        "openai-api"
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "gemini",
+        "grok",
+        "grok-build",
+        "pixel-art",
+        "sprite-generator"
       ],
-      "stars": 26525,
-      "stars_delta": 31,
-      "forks": 2566,
-      "forks_delta": 4,
-      "html_url": "https://github.com/jundot/omlx",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
+      "stars": 12779,
+      "stars_delta": 4310,
+      "forks": 1058,
+      "forks_delta": 0,
+      "html_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "snapshot_at": "2026-12-29T20:10:02.554Z",
       "purpose": {
-        "zh": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-        "en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
+        "zh": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
       },
       "strengths": {
-        "zh": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…",
-        "en": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…"
+        "zh": "Agent Sprite Forge Languages: English 繁體中文 简体中文 日本語 한국어 Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. New…",
+        "en": "Agent Sprite Forge Languages: English 繁體中文 简体中文 日本語 한국어 Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. New…"
       },
       "innovations": {
-        "zh": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
-        "en": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…"
+        "zh": "…living map to walk through. See how · ▶ Watch the film Quickstart · Playable games · Real pixels · Pixel looks · Hibit style · Prompts · Routes and providers · Pipeline · Maps · Showcase · Tools · Changelog One still → a whole gam…",
+        "en": "…living map to walk through. See how · ▶ Watch the film Quickstart · Playable games · Real pixels · Pixel looks · Hibit style · Prompts · Routes and providers · Pipeline · Maps · Showcase · Tools · Changelog One still → a whole gam…"
       },
-      "purpose_zh": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "purpose_en": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "strengths_zh": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…",
-      "strengths_en": "oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Be…",
-      "innovations_zh": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
-      "innovations_en": "…ory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context sta…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 21,
-      "full_name": "Wan-Video/Wan2.2",
-      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
-      "language": "Python",
-      "topics": [
-        "aigc",
-        "video-generation"
-      ],
-      "stars": 21349,
-      "stars_delta": 72,
-      "forks": 3070,
-      "forks_delta": 8,
-      "html_url": "https://github.com/Wan-Video/Wan2.2",
-      "snapshot_at": "2026-12-29T07:24:20.246Z",
-      "purpose": {
-        "zh": "Wan: Open and Advanced Large-Scale Video Generative Models",
-        "en": "Wan: Open and Advanced Large-Scale Video Generative Models"
-      },
-      "strengths": {
-        "zh": "Wan2.2 💜 Wan &nbsp&nbsp ｜ &nbsp&nbsp 🖥️ GitHub &nbsp&nbsp &nbsp&nbsp🤗 Hugging Face &nbsp&nbsp &nbsp&nbsp🤖 ModelScope &nbsp&nbsp &nbsp&nbsp 📑 Paper &nbsp&nbsp &nbsp&nbsp 📑 Blog &nbsp&nbsp &nbsp&nbsp 💬 Discord &nbsp&nbsp 📕 使…",
-        "en": "Wan2.2 💜 Wan &nbsp&nbsp ｜ &nbsp&nbsp 🖥️ GitHub &nbsp&nbsp &nbsp&nbsp🤗 Hugging Face &nbsp&nbsp &nbsp&nbsp🤖 ModelScope &nbsp&nbsp &nbsp&nbsp 📑 Paper &nbsp&nbsp &nbsp&nbsp 📑 Blog &nbsp&nbsp &nbsp&nbsp 💬 Discord &nbsp&nbsp 📕 使…"
-      },
-      "innovations": {
-        "zh": "…excited to introduce Wan2.2, a major upgrade to our foundational video models. With Wan2.2, we have focused on incorporating the following innovations: - 👍 Effective MoE Architecture: Wan2.2 introduces a Mixture-of-Experts (MoE)…",
-        "en": "…excited to introduce Wan2.2, a major upgrade to our foundational video models. With Wan2.2, we have focused on incorporating the following innovations: - 👍 Effective MoE Architecture: Wan2.2 introduces a Mixture-of-Experts (MoE)…"
-      },
-      "purpose_zh": "Wan: Open and Advanced Large-Scale Video Generative Models",
-      "purpose_en": "Wan: Open and Advanced Large-Scale Video Generative Models",
-      "strengths_zh": "Wan2.2 💜 Wan &nbsp&nbsp ｜ &nbsp&nbsp 🖥️ GitHub &nbsp&nbsp &nbsp&nbsp🤗 Hugging Face &nbsp&nbsp &nbsp&nbsp🤖 ModelScope &nbsp&nbsp &nbsp&nbsp 📑 Paper &nbsp&nbsp &nbsp&nbsp 📑 Blog &nbsp&nbsp &nbsp&nbsp 💬 Discord &nbsp&nbsp 📕 使…",
-      "strengths_en": "Wan2.2 💜 Wan &nbsp&nbsp ｜ &nbsp&nbsp 🖥️ GitHub &nbsp&nbsp &nbsp&nbsp🤗 Hugging Face &nbsp&nbsp &nbsp&nbsp🤖 ModelScope &nbsp&nbsp &nbsp&nbsp 📑 Paper &nbsp&nbsp &nbsp&nbsp 📑 Blog &nbsp&nbsp &nbsp&nbsp 💬 Discord &nbsp&nbsp 📕 使…",
-      "innovations_zh": "…excited to introduce Wan2.2, a major upgrade to our foundational video models. With Wan2.2, we have focused on incorporating the following innovations: - 👍 Effective MoE Architecture: Wan2.2 introduces a Mixture-of-Experts (MoE)…",
-      "innovations_en": "…excited to introduce Wan2.2, a major upgrade to our foundational video models. With Wan2.2, we have focused on incorporating the following innovations: - 👍 Effective MoE Architecture: Wan2.2 introduces a Mixture-of-Experts (MoE)…",
+      "purpose_zh": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "purpose_en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "strengths_zh": "Agent Sprite Forge Languages: English 繁體中文 简体中文 日本語 한국어 Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. New…",
+      "strengths_en": "Agent Sprite Forge Languages: English 繁體中文 简体中文 日本語 한국어 Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. New…",
+      "innovations_zh": "…living map to walk through. See how · ▶ Watch the film Quickstart · Playable games · Real pixels · Pixel looks · Hibit style · Prompts · Routes and providers · Pipeline · Maps · Showcase · Tools · Changelog One still → a whole gam…",
+      "innovations_en": "…living map to walk through. See how · ▶ Watch the film Quickstart · Playable games · Real pixels · Pixel looks · Hibit style · Prompts · Routes and providers · Pipeline · Maps · Showcase · Tools · Changelog One still → a whole gam…",
       "insights_source": "readme-excerpt"
     }
   ]
