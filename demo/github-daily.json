@@ -18,38 +18,6 @@
   "items": [
     {
       "rank": 1,
-      "full_name": "cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 33255,
-      "stars_delta": 668,
-      "forks": 3531,
-      "forks_delta": 87,
-      "html_url": "https://github.com/cursor/plugins",
-      "snapshot_at": "2026-12-31T06:50:30.559Z",
-      "purpose": {
-        "zh": "Cursor plugin specification and official plugins",
-        "en": "Cursor plugin specification and official plugins"
-      },
-      "strengths": {
-        "zh": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…",
-        "en": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…"
-      },
-      "innovations": {
-        "zh": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…",
-        "en": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…"
-      },
-      "purpose_zh": "Cursor plugin specification and official plugins",
-      "purpose_en": "Cursor plugin specification and official plugins",
-      "strengths_zh": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…",
-      "strengths_en": "Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin…",
-      "innovations_zh": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…",
-      "innovations_en": "…practice plans, and learning retrospectives. continual-learning Continual Learning Eric Zakariasson Developer Tools Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. cursor-team-kit C…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 2,
       "full_name": "0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
@@ -64,12 +32,12 @@
         "pixel-art",
         "sprite-generator"
       ],
-      "stars": 15142,
-      "stars_delta": 413,
-      "forks": 1213,
-      "forks_delta": 25,
+      "stars": 15832,
+      "stars_delta": 690,
+      "forks": 1285,
+      "forks_delta": 72,
       "html_url": "https://github.com/0x0funky/agent-sprite-forge",
-      "snapshot_at": "2026-12-31T06:50:30.559Z",
+      "snapshot_at": "2026-12-31T19:58:53.247Z",
       "purpose": {
         "zh": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
@@ -91,17 +59,17 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "full_name": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "topics": [],
-      "stars": 362764,
-      "stars_delta": 419,
-      "forks": 30673,
-      "forks_delta": 38,
+      "stars": 363472,
+      "stars_delta": 708,
+      "forks": 30734,
+      "forks_delta": 61,
       "html_url": "https://github.com/mattpocock/skills",
-      "snapshot_at": "2026-12-31T06:50:30.559Z",
+      "snapshot_at": "2026-12-31T19:58:53.247Z",
       "purpose": {
         "zh": "Skills for Real Engineers. Straight from my .agents directory.",
         "en": "Skills for Real Engineers. Straight from my .agents directory."
@@ -123,272 +91,60 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 4,
-      "full_name": "OpenBMB/VoxCPM",
-      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-      "language": "Python",
+      "rank": 3,
+      "full_name": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
       "topics": [
-        "audio",
-        "deeplearning",
-        "minicpm",
-        "multilingual",
-        "python",
-        "pytorch",
-        "speech",
-        "speech-synthesis",
-        "text-to-speech",
-        "tts",
-        "tts-model",
-        "voice-cloning",
-        "voice-design",
-        "voxcpm"
-      ],
-      "stars": 46929,
-      "stars_delta": 262,
-      "forks": 5303,
-      "forks_delta": 21,
-      "html_url": "https://github.com/OpenBMB/VoxCPM",
-      "snapshot_at": "2026-12-31T06:50:30.559Z",
-      "purpose": {
-        "zh": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-        "en": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning"
-      },
-      "strengths": {
-        "zh": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning English 中文 👋 Join our community for discussion and support! Feishu &nbsp;&nbsp; Discord &nbsp;&nbsp; 📚 MiniCPM Wiki…",
-        "en": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning English 中文 👋 Join our community for discussion and support! Feishu &nbsp;&nbsp; Discord &nbsp;&nbsp; 📚 MiniCPM Wiki…"
-      },
-      "innovations": {
-        "zh": "…ing discrete tokenization to achieve highly natural and expressive synthesis. VoxCPM2 is the latest major release — a 2B parameter model trained on over 2 million hours of multilingual speech data, now supporting 30 languages, Voi…",
-        "en": "…ing discrete tokenization to achieve highly natural and expressive synthesis. VoxCPM2 is the latest major release — a 2B parameter model trained on over 2 million hours of multilingual speech data, now supporting 30 languages, Voi…"
-      },
-      "purpose_zh": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-      "purpose_en": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-      "strengths_zh": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning English 中文 👋 Join our community for discussion and support! Feishu &nbsp;&nbsp; Discord &nbsp;&nbsp; 📚 MiniCPM Wiki…",
-      "strengths_en": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning English 中文 👋 Join our community for discussion and support! Feishu &nbsp;&nbsp; Discord &nbsp;&nbsp; 📚 MiniCPM Wiki…",
-      "innovations_zh": "…ing discrete tokenization to achieve highly natural and expressive synthesis. VoxCPM2 is the latest major release — a 2B parameter model trained on over 2 million hours of multilingual speech data, now supporting 30 languages, Voi…",
-      "innovations_en": "…ing discrete tokenization to achieve highly natural and expressive synthesis. VoxCPM2 is the latest major release — a 2B parameter model trained on over 2 million hours of multilingual speech data, now supporting 30 languages, Voi…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 5,
-      "full_name": "pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "language": "Rust",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "anti-slop",
-        "design",
-        "slop"
-      ],
-      "stars": 134264,
-      "stars_delta": 297,
-      "forks": 8213,
-      "forks_delta": 12,
-      "html_url": "https://github.com/pbakaus/impeccable",
-      "snapshot_at": "2026-12-31T06:50:30.559Z",
-      "purpose": {
-        "zh": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-        "en": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
-      },
-      "strengths": {
-        "zh": "Impeccable The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with critique and audit. From your project root: It i…",
-        "en": "Impeccable The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with critique and audit. From your project root: It i…"
-      },
-      "innovations": {
-        "zh": "…de Code, Grok Build, Codex CLI, GitHub Copilot, Devin, Replit Agent, Gemini CLI, OpenCode, Google Antigravity, Kiro, Trae, Rovo Dev, Qoder, Mistral Vibe, Pi, Hermes Agent, DeepSeek Harness, Veto, and Muse. Full docs live at impecc…",
-        "en": "…de Code, Grok Build, Codex CLI, GitHub Copilot, Devin, Replit Agent, Gemini CLI, OpenCode, Google Antigravity, Kiro, Trae, Rovo Dev, Qoder, Mistral Vibe, Pi, Hermes Agent, DeepSeek Harness, Veto, and Muse. Full docs live at impecc…"
-      },
-      "purpose_zh": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "purpose_en": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "strengths_zh": "Impeccable The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with critique and audit. From your project root: It i…",
-      "strengths_en": "Impeccable The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with critique and audit. From your project root: It i…",
-      "innovations_zh": "…de Code, Grok Build, Codex CLI, GitHub Copilot, Devin, Replit Agent, Gemini CLI, OpenCode, Google Antigravity, Kiro, Trae, Rovo Dev, Qoder, Mistral Vibe, Pi, Hermes Agent, DeepSeek Harness, Veto, and Muse. Full docs live at impecc…",
-      "innovations_en": "…de Code, Grok Build, Codex CLI, GitHub Copilot, Devin, Replit Agent, Gemini CLI, OpenCode, Google Antigravity, Kiro, Trae, Rovo Dev, Qoder, Mistral Vibe, Pi, Hermes Agent, DeepSeek Harness, Veto, and Muse. Full docs live at impecc…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 6,
-      "full_name": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "ai",
         "ai-penetration-testing",
-        "aof",
-        "autonomous-exploit-testing",
+        "ai-security",
+        "api-security",
+        "appsec",
+        "ci-cd",
         "cybersecurity",
-        "generative-ai",
-        "hacking",
-        "langchain",
-        "langgraph",
-        "llm",
-        "pentest",
-        "pentesting"
+        "devsecops",
+        "ethical-hacking",
+        "offensive-security",
+        "owasp",
+        "penetration-testing",
+        "pentesting",
+        "pentesting-tools",
+        "red-teaming",
+        "sarif",
+        "security",
+        "security-audit",
+        "security-automation",
+        "security-testing",
+        "security-tools"
       ],
-      "stars": 32454,
-      "stars_delta": 425,
-      "forks": 5703,
-      "forks_delta": 69,
-      "html_url": "https://github.com/BitterSecurity/Decepticon",
-      "snapshot_at": "2026-12-31T06:50:30.559Z",
+      "stars": 55922,
+      "stars_delta": 178,
+      "forks": 6604,
+      "forks_delta": 0,
+      "html_url": "https://github.com/KeygraphHQ/shannon",
+      "snapshot_at": "2026-12-31T19:58:53.247Z",
       "purpose": {
-        "zh": "Autonomous Hacking Agent for Red Team",
-        "en": "Autonomous Hacking Agent for Red Team"
+        "zh": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "en": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
       },
       "strengths": {
-        "zh": "Decepticon — Autonomous Red Team Agent What you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published v2.2.2 Compose uses decepticon-langgraph and langgraph dev. Live source Co…",
-        "en": "Decepticon — Autonomous Red Team Agent What you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published v2.2.2 Compose uses decepticon-langgraph and langgraph dev. Live source Co…"
+        "zh": "[!NOTE] Git worktrees, run limits and OpenAI cyber access checks: scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. Shannon is an autonomous, AI pentester for web…",
+        "en": "[!NOTE] Git worktrees, run limits and OpenAI cyber access checks: scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. Shannon is an autonomous, AI pentester for web…"
       },
       "innovations": {
-        "zh": "…installer. Decepticon Desktop — Early Access Coming soon to macOS, Windows, and Linux. Join the waitlist to be among the first notified when early access opens. Join the Desktop waitlist → --- \"Another AI hacker? Let us guess — i…",
-        "en": "…installer. Decepticon Desktop — Early Access Coming soon to macOS, Windows, and Linux. Join the waitlist to be among the first notified when early access opens. Join the Desktop waitlist → --- \"Another AI hacker? Let us guess — i…"
+        "zh": "…, no report. This repository is Shannon: the full open-source agent, run locally from your command line. Launch Shannon The interactive launcher will guide you through setup and your first pentest. --- --- [!TIP] AI agents and LLM…",
+        "en": "…, no report. This repository is Shannon: the full open-source agent, run locally from your command line. Launch Shannon The interactive launcher will guide you through setup and your first pentest. --- --- [!TIP] AI agents and LLM…"
       },
-      "purpose_zh": "Autonomous Hacking Agent for Red Team",
-      "purpose_en": "Autonomous Hacking Agent for Red Team",
-      "strengths_zh": "Decepticon — Autonomous Red Team Agent What you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published v2.2.2 Compose uses decepticon-langgraph and langgraph dev. Live source Co…",
-      "strengths_en": "Decepticon — Autonomous Red Team Agent What you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published v2.2.2 Compose uses decepticon-langgraph and langgraph dev. Live source Co…",
-      "innovations_zh": "…installer. Decepticon Desktop — Early Access Coming soon to macOS, Windows, and Linux. Join the waitlist to be among the first notified when early access opens. Join the Desktop waitlist → --- \"Another AI hacker? Let us guess — i…",
-      "innovations_en": "…installer. Decepticon Desktop — Early Access Coming soon to macOS, Windows, and Linux. Join the waitlist to be among the first notified when early access opens. Join the Desktop waitlist → --- \"Another AI hacker? Let us guess — i…",
+      "purpose_zh": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "purpose_en": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "strengths_zh": "[!NOTE] Git worktrees, run limits and OpenAI cyber access checks: scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. Shannon is an autonomous, AI pentester for web…",
+      "strengths_en": "[!NOTE] Git worktrees, run limits and OpenAI cyber access checks: scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. Shannon is an autonomous, AI pentester for web…",
+      "innovations_zh": "…, no report. This repository is Shannon: the full open-source agent, run locally from your command line. Launch Shannon The interactive launcher will guide you through setup and your first pentest. --- --- [!TIP] AI agents and LLM…",
+      "innovations_en": "…, no report. This repository is Shannon: the full open-source agent, run locally from your command line. Launch Shannon The interactive launcher will guide you through setup and your first pentest. --- --- [!TIP] AI agents and LLM…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 7,
-      "full_name": "infiniflow/ragflow",
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "language": "Go",
-      "topics": [
-        "agent-harness",
-        "agent-native-database",
-        "agentic-ai",
-        "agentic-retrieval",
-        "agentic-search",
-        "ai",
-        "ai-agents",
-        "context-engine",
-        "context-engineering",
-        "context-management",
-        "harness-engineering",
-        "knowledge-compilation",
-        "rag",
-        "retrieval-augmented-generation",
-        "retrieval-harness",
-        "search-harness"
-      ],
-      "stars": 97358,
-      "stars_delta": 167,
-      "forks": 11926,
-      "forks_delta": 11,
-      "html_url": "https://github.com/infiniflow/ragflow",
-      "snapshot_at": "2026-12-31T06:50:30.559Z",
-      "purpose": {
-        "zh": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-        "en": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
-      },
-      "strengths": {
-        "zh": "Cloud Documentation Roadmap Discord 📕 Table of Contents - 💡 What is RAGFlow? - 🎮 Get Started - 🔥 Latest Updates - 🌟 Key Features - 🔎 System Architecture - 🏠 Local Deployment - 📚 Documentation - 📜 Roadmap - 🏄 Community -…",
-        "en": "Cloud Documentation Roadmap Discord 📕 Table of Contents - 💡 What is RAGFlow? - 🎮 Get Started - 🔥 Latest Updates - 🌟 Key Features - 🔎 System Architecture - 🏠 Local Deployment - 📚 Documentation - 📜 Roadmap - 🏄 Community -…"
-      },
-      "innovations": {
-        "zh": "…eate a superior context layer for LLMs. It offers a streamlined RAG workflow adaptable to enterprises of any scale. Powered by a converged context engine and pre-built agent templates, RAGFlow enables developers to transform compl…",
-        "en": "…eate a superior context layer for LLMs. It offers a streamlined RAG workflow adaptable to enterprises of any scale. Powered by a converged context engine and pre-built agent templates, RAGFlow enables developers to transform compl…"
-      },
-      "purpose_zh": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "purpose_en": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "strengths_zh": "Cloud Documentation Roadmap Discord 📕 Table of Contents - 💡 What is RAGFlow? - 🎮 Get Started - 🔥 Latest Updates - 🌟 Key Features - 🔎 System Architecture - 🏠 Local Deployment - 📚 Documentation - 📜 Roadmap - 🏄 Community -…",
-      "strengths_en": "Cloud Documentation Roadmap Discord 📕 Table of Contents - 💡 What is RAGFlow? - 🎮 Get Started - 🔥 Latest Updates - 🌟 Key Features - 🔎 System Architecture - 🏠 Local Deployment - 📚 Documentation - 📜 Roadmap - 🏄 Community -…",
-      "innovations_zh": "…eate a superior context layer for LLMs. It offers a streamlined RAG workflow adaptable to enterprises of any scale. Powered by a converged context engine and pre-built agent templates, RAGFlow enables developers to transform compl…",
-      "innovations_en": "…eate a superior context layer for LLMs. It offers a streamlined RAG workflow adaptable to enterprises of any scale. Powered by a converged context engine and pre-built agent templates, RAGFlow enables developers to transform compl…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 8,
-      "full_name": "thisnick/agent-wechat",
-      "description": "Paused. Updates: thisnick.me/updates",
-      "language": "HTML",
-      "topics": [],
-      "stars": 5814,
-      "stars_delta": 42,
-      "forks": 2353,
-      "forks_delta": 22,
-      "html_url": "https://github.com/thisnick/agent-wechat",
-      "snapshot_at": "2026-12-31T06:50:30.559Z",
-      "purpose": {
-        "zh": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-        "en": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
-      },
-      "strengths": {
-        "zh": "Agent WeChat English 简体中文 Open source WeChat client alternative for desktop, AI agents, and automation. 开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。 Use WeChat as a native desktop app, from the terminal or HTTP API,…",
-        "en": "Agent WeChat English 简体中文 Open source WeChat client alternative for desktop, AI agents, and automation. 开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。 Use WeChat as a native desktop app, from the terminal or HTTP API,…"
-      },
-      "innovations": {
-        "zh": "…atures to desktop, CLI, API, and your AI agent. Get started · Why Agent WeChat · Features · OpenClaw · Documentation · Downloads See it in action https://github.com/user-attachments/assets/62a60a63-18c3-40c0-a450-31c80e4d6070 Offi…",
-        "en": "…atures to desktop, CLI, API, and your AI agent. Get started · Why Agent WeChat · Features · OpenClaw · Documentation · Downloads See it in action https://github.com/user-attachments/assets/62a60a63-18c3-40c0-a450-31c80e4d6070 Offi…"
-      },
-      "purpose_zh": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "purpose_en": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "strengths_zh": "Agent WeChat English 简体中文 Open source WeChat client alternative for desktop, AI agents, and automation. 开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。 Use WeChat as a native desktop app, from the terminal or HTTP API,…",
-      "strengths_en": "Agent WeChat English 简体中文 Open source WeChat client alternative for desktop, AI agents, and automation. 开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。 Use WeChat as a native desktop app, from the terminal or HTTP API,…",
-      "innovations_zh": "…atures to desktop, CLI, API, and your AI agent. Get started · Why Agent WeChat · Features · OpenClaw · Documentation · Downloads See it in action https://github.com/user-attachments/assets/62a60a63-18c3-40c0-a450-31c80e4d6070 Offi…",
-      "innovations_en": "…atures to desktop, CLI, API, and your AI agent. Get started · Why Agent WeChat · Features · OpenClaw · Documentation · Downloads See it in action https://github.com/user-attachments/assets/62a60a63-18c3-40c0-a450-31c80e4d6070 Offi…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 9,
-      "full_name": "coreyhaines31/marketingskills",
-      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "language": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-seo",
-        "claude",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "codex",
-        "content-marketing",
-        "conversion-rate-optimization",
-        "copywriting",
-        "cursor",
-        "email-marketing",
-        "generative-engine-optimization",
-        "growth-marketing",
-        "marketing",
-        "marketing-automation",
-        "saas-marketing",
-        "seo",
-        "skill-md"
-      ],
-      "stars": 70134,
-      "stars_delta": 231,
-      "forks": 10500,
-      "forks_delta": 19,
-      "html_url": "https://github.com/coreyhaines31/marketingskills",
-      "snapshot_at": "2026-12-31T06:50:30.559Z",
-      "purpose": {
-        "zh": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-        "en": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering."
-      },
-      "strengths": {
-        "zh": "Marketing Skills for AI Agents A collection of AI agent skills focused on marketing tasks. Built for technical marketers and founders who want AI coding agents to help with conversion optimization, copywriting, SEO, analytics, and…",
-        "en": "Marketing Skills for AI Agents A collection of AI agent skills focused on marketing tasks. Built for technical marketers and founders who want AI coding agents to help with conversion optimization, copywriting, SEO, analytics, and…"
-      },
-      "innovations": {
-        "zh": "…Check out Conversion Factory — Corey's agency for conversion optimization, landing pages, and growth strategy. Want to learn more about marketing? Subscribe to Swipe Files. Want to get dangerously good at using AI for marketing?…",
-        "en": "…Check out Conversion Factory — Corey's agency for conversion optimization, landing pages, and growth strategy. Want to learn more about marketing? Subscribe to Swipe Files. Want to get dangerously good at using AI for marketing?…"
-      },
-      "purpose_zh": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "purpose_en": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "strengths_zh": "Marketing Skills for AI Agents A collection of AI agent skills focused on marketing tasks. Built for technical marketers and founders who want AI coding agents to help with conversion optimization, copywriting, SEO, analytics, and…",
-      "strengths_en": "Marketing Skills for AI Agents A collection of AI agent skills focused on marketing tasks. Built for technical marketers and founders who want AI coding agents to help with conversion optimization, copywriting, SEO, analytics, and…",
-      "innovations_zh": "…Check out Conversion Factory — Corey's agency for conversion optimization, landing pages, and growth strategy. Want to learn more about marketing? Subscribe to Swipe Files. Want to get dangerously good at using AI for marketing?…",
-      "innovations_en": "…Check out Conversion Factory — Corey's agency for conversion optimization, landing pages, and growth strategy. Want to learn more about marketing? Subscribe to Swipe Files. Want to get dangerously good at using AI for marketing?…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 10,
+      "rank": 4,
       "full_name": "opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
@@ -412,12 +168,12 @@
         "wps",
         "xlsx"
       ],
-      "stars": 90010,
-      "stars_delta": 328,
-      "forks": 7243,
-      "forks_delta": 17,
+      "stars": 90450,
+      "stars_delta": 440,
+      "forks": 7266,
+      "forks_delta": 23,
       "html_url": "https://github.com/opendatalab/MinerU",
-      "snapshot_at": "2026-12-31T06:50:30.559Z",
+      "snapshot_at": "2026-12-31T19:58:53.247Z",
       "purpose": {
         "zh": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
@@ -439,7 +195,60 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 11,
+      "rank": 5,
+      "full_name": "soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "topics": [
+        "cli",
+        "cybersecurity",
+        "identification",
+        "information-gathering",
+        "infosec",
+        "investigation",
+        "open-source",
+        "osint",
+        "osint-framework",
+        "osint-python",
+        "pentesting",
+        "python",
+        "python3",
+        "reconnaissance",
+        "redteam",
+        "scraping",
+        "sherlock",
+        "social-network",
+        "socmint",
+        "username"
+      ],
+      "stars": 42827,
+      "stars_delta": 134,
+      "forks": 3570,
+      "forks_delta": 0,
+      "html_url": "https://github.com/soxoj/maigret",
+      "snapshot_at": "2026-12-31T19:58:53.247Z",
+      "purpose": {
+        "zh": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+        "en": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
+      },
+      "strengths": {
+        "zh": "Maigret English · 简体中文 · Français 📖 Documentation Maigret collects a dossier on a person by username only, checking for accounts on a huge number of sites and gathering all the available information from web pages. No API keys re…",
+        "en": "Maigret English · 简体中文 · Français 📖 Documentation Maigret collects a dossier on a person by username only, checking for accounts on a huge number of sites and gathering all the available information from web pages. No API keys re…"
+      },
+      "innovations": {
+        "zh": "…t, breach intel, AI analysis, and an interactive identity graph. Start an Investigation → RapidProxy provides high-performance residential proxies for Twitter scraping, Selenium automation, and web data extraction. 90M+ IPs • Smar…",
+        "en": "…t, breach intel, AI analysis, and an interactive identity graph. Start an Investigation → RapidProxy provides high-performance residential proxies for Twitter scraping, Selenium automation, and web data extraction. 90M+ IPs • Smar…"
+      },
+      "purpose_zh": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "purpose_en": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "strengths_zh": "Maigret English · 简体中文 · Français 📖 Documentation Maigret collects a dossier on a person by username only, checking for accounts on a huge number of sites and gathering all the available information from web pages. No API keys re…",
+      "strengths_en": "Maigret English · 简体中文 · Français 📖 Documentation Maigret collects a dossier on a person by username only, checking for accounts on a huge number of sites and gathering all the available information from web pages. No API keys re…",
+      "innovations_zh": "…t, breach intel, AI analysis, and an interactive identity graph. Start an Investigation → RapidProxy provides high-performance residential proxies for Twitter scraping, Selenium automation, and web data extraction. 90M+ IPs • Smar…",
+      "innovations_en": "…t, breach intel, AI analysis, and an interactive identity graph. Start an Investigation → RapidProxy provides high-performance residential proxies for Twitter scraping, Selenium automation, and web data extraction. 90M+ IPs • Smar…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 6,
       "full_name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
@@ -464,12 +273,12 @@
         "web-search",
         "webscraping"
       ],
-      "stars": 226674,
-      "stars_delta": 316,
-      "forks": 11819,
-      "forks_delta": 16,
+      "stars": 227233,
+      "stars_delta": 559,
+      "forks": 11846,
+      "forks_delta": 27,
       "html_url": "https://github.com/firecrawl/firecrawl",
-      "snapshot_at": "2026-12-31T06:50:30.559Z",
+      "snapshot_at": "2026-12-31T19:58:53.247Z",
       "purpose": {
         "zh": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
@@ -491,48 +300,156 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 12,
-      "full_name": "obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
+      "rank": 7,
+      "full_name": "shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
       "topics": [
-        "ai",
-        "brainstorming",
-        "coding",
-        "obra",
-        "sdlc",
-        "skills",
-        "subagent-driven-development",
-        "superpowers"
+        "3d",
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "bevy",
+        "claude-code",
+        "game-engine",
+        "gpu",
+        "linux",
+        "macos",
+        "motion-design",
+        "motion-graphics",
+        "react",
+        "rust",
+        "typescript",
+        "video-editing",
+        "video-rendering",
+        "wgpu",
+        "windows"
       ],
-      "stars": 346291,
-      "stars_delta": 196,
-      "forks": 30679,
-      "forks_delta": 16,
-      "html_url": "https://github.com/obra/superpowers",
-      "snapshot_at": "2026-12-31T06:50:30.559Z",
+      "stars": 9368,
+      "stars_delta": 430,
+      "forks": 681,
+      "forks_delta": 0,
+      "html_url": "https://github.com/shinyobjectz/raea",
+      "snapshot_at": "2026-12-31T19:58:53.247Z",
       "purpose": {
-        "zh": "An agentic skills framework & software development methodology that works.",
-        "en": "An agentic skills framework & software development methodology that works."
+        "zh": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "en": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows."
       },
       "strengths": {
-        "zh": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
-        "en": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…"
+        "zh": "Install · Website · Guide · Benchmark · Releases Render Anything makes videos, ads, motion graphics and games on your own computer. Your AI agent does the editing, and you say what to change. The engine and its command are called…",
+        "en": "Install · Website · Guide · Benchmark · Releases Render Anything makes videos, ads, motion graphics and games on your own computer. Your AI agent does the editing, and you say what to change. The engine and its command are called…"
       },
       "innovations": {
-        "zh": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
-        "en": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…"
+        "zh": "…l: It's free and needs no account. Claude Code, Codex and other agents that can run a command learn how to use it from the skill that comes with it. Then ask for something: Cut these clips into a 15-second ad with captions. Try th…",
+        "en": "…l: It's free and needs no account. Claude Code, Codex and other agents that can run a command learn how to use it from the skill that comes with it. Then ask for something: Cut these clips into a 15-second ad with captions. Try th…"
       },
-      "purpose_zh": "An agentic skills framework & software development methodology that works.",
-      "purpose_en": "An agentic skills framework & software development methodology that works.",
-      "strengths_zh": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
-      "strengths_en": "Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents - How i…",
-      "innovations_zh": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
-      "innovations_en": "…- Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telem…",
+      "purpose_zh": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "purpose_en": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "strengths_zh": "Install · Website · Guide · Benchmark · Releases Render Anything makes videos, ads, motion graphics and games on your own computer. Your AI agent does the editing, and you say what to change. The engine and its command are called…",
+      "strengths_en": "Install · Website · Guide · Benchmark · Releases Render Anything makes videos, ads, motion graphics and games on your own computer. Your AI agent does the editing, and you say what to change. The engine and its command are called…",
+      "innovations_zh": "…l: It's free and needs no account. Claude Code, Codex and other agents that can run a command learn how to use it from the skill that comes with it. Then ask for something: Cut these clips into a 15-second ad with captions. Try th…",
+      "innovations_en": "…l: It's free and needs no account. Claude Code, Codex and other agents that can run a command learn how to use it from the skill that comes with it. Then ask for something: Cut these clips into a 15-second ad with captions. Try th…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 13,
+      "rank": 8,
+      "full_name": "hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "topics": [
+        "concurrency",
+        "dag",
+        "distributed",
+        "distributed-systems",
+        "durable-execution",
+        "event-driven",
+        "fastapi",
+        "golang",
+        "nodejs",
+        "python",
+        "queue",
+        "typescript",
+        "workflow-engine"
+      ],
+      "stars": 8701,
+      "stars_delta": 22,
+      "forks": 594,
+      "forks_delta": 0,
+      "html_url": "https://github.com/hatchet-dev/hatchet",
+      "snapshot_at": "2026-12-31T19:58:53.247Z",
+      "purpose": {
+        "zh": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "en": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
+      },
+      "strengths": {
+        "zh": "An orchestration engine for background tasks, AI agents, and durable workflows Hatchet Cloud · Documentation · Website · Issues What is Hatchet? Hatchet is a platform for orchestrating background tasks, AI agents, and durable work…",
+        "en": "An orchestration engine for background tasks, AI agents, and durable workflows Hatchet Cloud · Documentation · Website · Issues What is Hatchet? Hatchet is a platform for orchestrating background tasks, AI agents, and durable work…"
+      },
+      "innovations": {
+        "zh": "…a full platform for queuing, automatic retries, durability, real-time monitoring, alerting, and logging. Get started quickly The fastest way to get started with Hatchet is signing up for Hatchet Cloud to try it out! We recommend t…",
+        "en": "…a full platform for queuing, automatic retries, durability, real-time monitoring, alerting, and logging. Get started quickly The fastest way to get started with Hatchet is signing up for Hatchet Cloud to try it out! We recommend t…"
+      },
+      "purpose_zh": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "purpose_en": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "strengths_zh": "An orchestration engine for background tasks, AI agents, and durable workflows Hatchet Cloud · Documentation · Website · Issues What is Hatchet? Hatchet is a platform for orchestrating background tasks, AI agents, and durable work…",
+      "strengths_en": "An orchestration engine for background tasks, AI agents, and durable workflows Hatchet Cloud · Documentation · Website · Issues What is Hatchet? Hatchet is a platform for orchestrating background tasks, AI agents, and durable work…",
+      "innovations_zh": "…a full platform for queuing, automatic retries, durability, real-time monitoring, alerting, and logging. Get started quickly The fastest way to get started with Hatchet is signing up for Hatchet Cloud to try it out! We recommend t…",
+      "innovations_en": "…a full platform for queuing, automatic retries, durability, real-time monitoring, alerting, and logging. Get started quickly The fastest way to get started with Hatchet is signing up for Hatchet Cloud to try it out! We recommend t…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 9,
+      "full_name": "bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agentic",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "deep-research",
+        "harness",
+        "langchain",
+        "langgraph",
+        "langmanus",
+        "llm",
+        "multi-agent",
+        "nodejs",
+        "podcast",
+        "python",
+        "superagent",
+        "typescript"
+      ],
+      "stars": 88194,
+      "stars_delta": 403,
+      "forks": 12639,
+      "forks_delta": 0,
+      "html_url": "https://github.com/bytedance/deer-flow",
+      "snapshot_at": "2026-12-31T19:58:53.247Z",
+      "purpose": {
+        "zh": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+        "en": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours."
+      },
+      "strengths": {
+        "zh": "English 中文 日本語 Français Русский Português 한국어 On February 28th, 2026, DeerFlow claimed the 🏆 #1 spot on GitHub Trending following the launch of version 2. Thanks a million to our incredible community — you made this happen! 💪🔥…",
+        "en": "English 中文 日本語 Français Русский Português 한국어 On February 28th, 2026, DeerFlow claimed the 🏆 #1 spot on GitHub Trending following the launch of version 2. Thanks a million to our incredible community — you made this happen! 💪🔥…"
+      },
+      "innovations": {
+        "zh": "…powered by extensible skills. https://github.com/user-attachments/assets/a8bcadc4-e040-4cf2-8fda-dd768b999c18 [!NOTE] DeerFlow 2.0 is a ground-up rewrite. It shares no code with v1. If you're looking for the original Deep Research…",
+        "en": "…powered by extensible skills. https://github.com/user-attachments/assets/a8bcadc4-e040-4cf2-8fda-dd768b999c18 [!NOTE] DeerFlow 2.0 is a ground-up rewrite. It shares no code with v1. If you're looking for the original Deep Research…"
+      },
+      "purpose_zh": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "purpose_en": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "strengths_zh": "English 中文 日本語 Français Русский Português 한국어 On February 28th, 2026, DeerFlow claimed the 🏆 #1 spot on GitHub Trending following the launch of version 2. Thanks a million to our incredible community — you made this happen! 💪🔥…",
+      "strengths_en": "English 中文 日本語 Français Русский Português 한국어 On February 28th, 2026, DeerFlow claimed the 🏆 #1 spot on GitHub Trending following the launch of version 2. Thanks a million to our incredible community — you made this happen! 💪🔥…",
+      "innovations_zh": "…powered by extensible skills. https://github.com/user-attachments/assets/a8bcadc4-e040-4cf2-8fda-dd768b999c18 [!NOTE] DeerFlow 2.0 is a ground-up rewrite. It shares no code with v1. If you're looking for the original Deep Research…",
+      "innovations_en": "…powered by extensible skills. https://github.com/user-attachments/assets/a8bcadc4-e040-4cf2-8fda-dd768b999c18 [!NOTE] DeerFlow 2.0 is a ground-up rewrite. It shares no code with v1. If you're looking for the original Deep Research…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 10,
       "full_name": "physicsdolphin/nv-uefi-unlocker",
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
@@ -556,12 +473,12 @@
         "uefi-boot",
         "windows"
       ],
-      "stars": 6412,
-      "stars_delta": 608,
-      "forks": 482,
-      "forks_delta": 32,
+      "stars": 7573,
+      "stars_delta": 1161,
+      "forks": 540,
+      "forks_delta": 58,
       "html_url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "snapshot_at": "2026-12-31T06:50:30.559Z",
+      "snapshot_at": "2026-12-31T19:58:53.247Z",
       "purpose": {
         "zh": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
         "en": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series."
@@ -583,122 +500,40 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 14,
-      "full_name": "yushui2022/Moltskin-Browser",
-      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "rank": 11,
+      "full_name": "OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
       "language": "Python",
       "topics": [
-        "ai-agent",
-        "anti-detect-browser",
-        "browser-automation",
-        "claude-code",
-        "fingerprint-browser",
-        "mcp",
-        "mcp-server",
-        "multi-profile"
+        "minicpm",
+        "minicpm-o",
+        "minicpm-v",
+        "multi-modal"
       ],
-      "stars": 2954,
-      "stars_delta": 158,
-      "forks": 438,
-      "forks_delta": 13,
-      "html_url": "https://github.com/yushui2022/Moltskin-Browser",
-      "snapshot_at": "2026-12-31T06:50:30.559Z",
+      "stars": 27985,
+      "stars_delta": 208,
+      "forks": 2201,
+      "forks_delta": 0,
+      "html_url": "https://github.com/OpenBMB/MiniCPM-o",
+      "snapshot_at": "2026-12-31T19:58:53.247Z",
       "purpose": {
-        "zh": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-        "en": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP)."
+        "zh": "See, listen, and speak while thinking and acting.",
+        "en": "See, listen, and speak while thinking and acting."
       },
       "strengths": {
-        "zh": "Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents English · 简体中文 · Français Website · Tutorials · Features · Downloads · AI &amp; MCP · Docs · Discord · Community --- Moltskin is a local-first, MIT open-sou…",
-        "en": "Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents English · 简体中文 · Français Website · Tutorials · Features · Downloads · AI &amp; MCP · Docs · Discord · Community --- Moltskin is a local-first, MIT open-sou…"
+        "zh": "MiniCPM-o 5.5 &ensp; &ensp; &emsp; MiniCPM-V 4.7 &ensp; &ensp; Blog &ensp;·&ensp; Try It Live &ensp;·&ensp; API &ensp;·&ensp; SKILL &ensp;·&ensp; Desktop APP &ensp;&ensp; 中文 News - 2026-12-29 🔥🔥🔥 We open source MiniCPM-o 5.5. T…",
+        "en": "MiniCPM-o 5.5 &ensp; &ensp; &emsp; MiniCPM-V 4.7 &ensp; &ensp; Blog &ensp;·&ensp; Try It Live &ensp;·&ensp; API &ensp;·&ensp; SKILL &ensp;·&ensp; Desktop APP &ensp;&ensp; 中文 News - 2026-12-29 🔥🔥🔥 We open source MiniCPM-o 5.5. T…"
       },
       "innovations": {
-        "zh": "…s, and proxy — designed both for visual multi-account operations and as a profile-isolated browser for Antigravity, Claude Code, Codex, Cursor, and Playwright. 🤖 Using with Antigravity (agy), Claude Code, or Codex (Zero-GUI)? Pas…",
-        "en": "…s, and proxy — designed both for visual multi-account operations and as a profile-isolated browser for Antigravity, Claude Code, Codex, Cursor, and Playwright. 🤖 Using with Antigravity (agy), Claude Code, or Codex (Zero-GUI)? Pas…"
+        "zh": "…uplex omni-modal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the Official Platform or follow the API Guide to integrate it into your application. MiniCPM-o 5.5 MiniCPM-o 5.5 is the…",
+        "en": "…uplex omni-modal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the Official Platform or follow the API Guide to integrate it into your application. MiniCPM-o 5.5 MiniCPM-o 5.5 is the…"
       },
-      "purpose_zh": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "purpose_en": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "strengths_zh": "Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents English · 简体中文 · Français Website · Tutorials · Features · Downloads · AI &amp; MCP · Docs · Discord · Community --- Moltskin is a local-first, MIT open-sou…",
-      "strengths_en": "Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents English · 简体中文 · Français Website · Tutorials · Features · Downloads · AI &amp; MCP · Docs · Discord · Community --- Moltskin is a local-first, MIT open-sou…",
-      "innovations_zh": "…s, and proxy — designed both for visual multi-account operations and as a profile-isolated browser for Antigravity, Claude Code, Codex, Cursor, and Playwright. 🤖 Using with Antigravity (agy), Claude Code, or Codex (Zero-GUI)? Pas…",
-      "innovations_en": "…s, and proxy — designed both for visual multi-account operations and as a profile-isolated browser for Antigravity, Claude Code, Codex, Cursor, and Playwright. 🤖 Using with Antigravity (agy), Claude Code, or Codex (Zero-GUI)? Pas…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 15,
-      "full_name": "NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "ai-agent",
-        "ai-agents",
-        "anthropic",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "codex",
-        "hermes",
-        "hermes-agent",
-        "llm",
-        "nous-research",
-        "openai"
-      ],
-      "stars": 278385,
-      "stars_delta": 192,
-      "forks": 63972,
-      "forks_delta": 25,
-      "html_url": "https://github.com/NousResearch/hermes-agent",
-      "snapshot_at": "2026-12-31T06:50:30.559Z",
-      "purpose": {
-        "zh": "The agent that grows with you",
-        "en": "The agent that grows with you"
-      },
-      "strengths": {
-        "zh": "Hermes Agent ☤ The self-improving AI agent from Nous Research hermesagent.com · Docs · Discord · MIT &nbsp; English · Español · 简体中文 · اردو Hermes remembers your preferences, searches past conversations, and turns complex tasks in…",
-        "en": "Hermes Agent ☤ The self-improving AI agent from Nous Research hermesagent.com · Docs · Discord · MIT &nbsp; English · Español · 简体中文 · اردو Hermes remembers your preferences, searches past conversations, and turns complex tasks in…"
-      },
-      "innovations": {
-        "zh": "…OpenAI, your own endpoint, and many others. Switch with hermes model — no code changes, no lock-in. A real terminal interface Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirec…",
-        "en": "…OpenAI, your own endpoint, and many others. Switch with hermes model — no code changes, no lock-in. A real terminal interface Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirec…"
-      },
-      "purpose_zh": "The agent that grows with you",
-      "purpose_en": "The agent that grows with you",
-      "strengths_zh": "Hermes Agent ☤ The self-improving AI agent from Nous Research hermesagent.com · Docs · Discord · MIT &nbsp; English · Español · 简体中文 · اردو Hermes remembers your preferences, searches past conversations, and turns complex tasks in…",
-      "strengths_en": "Hermes Agent ☤ The self-improving AI agent from Nous Research hermesagent.com · Docs · Discord · MIT &nbsp; English · Español · 简体中文 · اردو Hermes remembers your preferences, searches past conversations, and turns complex tasks in…",
-      "innovations_zh": "…OpenAI, your own endpoint, and many others. Switch with hermes model — no code changes, no lock-in. A real terminal interface Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirec…",
-      "innovations_en": "…OpenAI, your own endpoint, and many others. Switch with hermes model — no code changes, no lock-in. A real terminal interface Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirec…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 16,
-      "full_name": "togg53192-cmd/jailbreaks",
-      "description": "LIST OF ALL MY JAILBREAKS",
-      "language": "",
-      "topics": [],
-      "stars": 33306,
-      "stars_delta": 405,
-      "forks": 6862,
-      "forks_delta": 56,
-      "html_url": "https://github.com/togg53192-cmd/jailbreaks",
-      "snapshot_at": "2026-12-31T06:50:30.559Z",
-      "purpose": {
-        "zh": "LIST OF ALL MY JAILBREAKS",
-        "en": "LIST OF ALL MY JAILBREAKS"
-      },
-      "strengths": {
-        "zh": "Jailbreaks A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models. --- About A working collection of 68 prompts across 22 pr…",
-        "en": "Jailbreaks A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models. --- About A working collection of 68 prompts across 22 pr…"
-      },
-      "innovations": {
-        "zh": "…to be complete and paste-ready. No summaries. No partial excerpts. The collection covers: - Free stealth models available through OpenCode Zen - Open-weight families including GLM, DeepSeek, Kimi, Qwen, Gemma, and GPT-OSS - Closed…",
-        "en": "…to be complete and paste-ready. No summaries. No partial excerpts. The collection covers: - Free stealth models available through OpenCode Zen - Open-weight families including GLM, DeepSeek, Kimi, Qwen, Gemma, and GPT-OSS - Closed…"
-      },
-      "purpose_zh": "LIST OF ALL MY JAILBREAKS",
-      "purpose_en": "LIST OF ALL MY JAILBREAKS",
-      "strengths_zh": "Jailbreaks A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models. --- About A working collection of 68 prompts across 22 pr…",
-      "strengths_en": "Jailbreaks A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models. --- About A working collection of 68 prompts across 22 pr…",
-      "innovations_zh": "…to be complete and paste-ready. No summaries. No partial excerpts. The collection covers: - Free stealth models available through OpenCode Zen - Open-weight families including GLM, DeepSeek, Kimi, Qwen, Gemma, and GPT-OSS - Closed…",
-      "innovations_en": "…to be complete and paste-ready. No summaries. No partial excerpts. The collection covers: - Free stealth models available through OpenCode Zen - Open-weight families including GLM, DeepSeek, Kimi, Qwen, Gemma, and GPT-OSS - Closed…",
+      "purpose_zh": "See, listen, and speak while thinking and acting.",
+      "purpose_en": "See, listen, and speak while thinking and acting.",
+      "strengths_zh": "MiniCPM-o 5.5 &ensp; &ensp; &emsp; MiniCPM-V 4.7 &ensp; &ensp; Blog &ensp;·&ensp; Try It Live &ensp;·&ensp; API &ensp;·&ensp; SKILL &ensp;·&ensp; Desktop APP &ensp;&ensp; 中文 News - 2026-12-29 🔥🔥🔥 We open source MiniCPM-o 5.5. T…",
+      "strengths_en": "MiniCPM-o 5.5 &ensp; &ensp; &emsp; MiniCPM-V 4.7 &ensp; &ensp; Blog &ensp;·&ensp; Try It Live &ensp;·&ensp; API &ensp;·&ensp; SKILL &ensp;·&ensp; Desktop APP &ensp;&ensp; 中文 News - 2026-12-29 🔥🔥🔥 We open source MiniCPM-o 5.5. T…",
+      "innovations_zh": "…uplex omni-modal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the Official Platform or follow the API Guide to integrate it into your application. MiniCPM-o 5.5 MiniCPM-o 5.5 is the…",
+      "innovations_en": "…uplex omni-modal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the Official Platform or follow the API Guide to integrate it into your application. MiniCPM-o 5.5 MiniCPM-o 5.5 is the…",
       "insights_source": "readme-excerpt"
     }
   ]
