@@ -18,44 +18,53 @@
   "items": [
     {
       "rank": 1,
-      "full_name": "0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "language": "Python",
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
       "topics": [
-        "agent-skills",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "gemini",
-        "grok",
-        "grok-build",
-        "pixel-art",
-        "sprite-generator"
+        "ad10x",
+        "ada",
+        "ampere",
+        "ga10x",
+        "gpc",
+        "gpu-unlock",
+        "linux",
+        "nv-uefi-unlocker",
+        "nvidia-gpu",
+        "rebar",
+        "tensor",
+        "tpc",
+        "tu10x",
+        "tu11x",
+        "turing",
+        "uefi",
+        "uefi-boot",
+        "windows"
       ],
-      "stars": 16190,
-      "stars_delta": 358,
-      "forks": 1312,
-      "forks_delta": 27,
-      "html_url": "https://github.com/0x0funky/agent-sprite-forge",
-      "snapshot_at": "2027-01-01T07:14:52.057Z",
+      "stars": 9246,
+      "stars_delta": 1140,
+      "forks": 627,
+      "forks_delta": 60,
+      "html_url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "snapshot_at": "2027-01-01T20:03:27.998Z",
       "purpose": {
-        "zh": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-        "en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+        "zh": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "en": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series."
       },
       "strengths": {
-        "zh": "Agent Sprite Forge Languages: English 繁體中文 简体中文 日本語 한국어 Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. New…",
-        "en": "Agent Sprite Forge Languages: English 繁體中文 简体中文 日本語 한국어 Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. New…"
+        "zh": "nv-uefi-unlocker 之 老黄刀法回退器 · 常见问题 FAQ UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧） UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！ UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了 中文 English 你的 GeForce 正以半速跑…",
+        "en": "nv-uefi-unlocker 之 老黄刀法回退器 · 常见问题 FAQ UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧） UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！ UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了 中文 English 你的 GeForce 正以半速跑…"
       },
       "innovations": {
-        "zh": "…living map to walk through. See how · ▶ Watch the film Quickstart · Playable games · Real pixels · Pixel looks · Hibit style · Prompts · Routes and providers · Pipeline · Maps · Showcase · Tools · Changelog One still → a whole gam…",
-        "en": "…living map to walk through. See how · ▶ Watch the film Quickstart · Playable games · Real pixels · Pixel looks · Hibit style · Prompts · Routes and providers · Pipeline · Maps · Showcase · Tools · Changelog One still → a whole gam…"
+        "zh": "…作系统，无需刷写 VBIOS；断电后恢复原状。 先看 → 常见问题（USB 文件放置 / 回锁与睡眠 / 雷电与 eGPU / Secure Boot / 安全约束——绝大多数操作问题已有答案；背景概念见 什么是 UEFI / DXE / 链式引导） 观看项目宣传片 ↗ 官方视频：工具概览 ↗ · 完整实操走录 ↗ 实测 FP16 / BF16 / TF32 张量吞吐最高约 2.6× · FP8 最高约 1.9× · 图像 / 视频生成 +14–75% ·…",
+        "en": "…作系统，无需刷写 VBIOS；断电后恢复原状。 先看 → 常见问题（USB 文件放置 / 回锁与睡眠 / 雷电与 eGPU / Secure Boot / 安全约束——绝大多数操作问题已有答案；背景概念见 什么是 UEFI / DXE / 链式引导） 观看项目宣传片 ↗ 官方视频：工具概览 ↗ · 完整实操走录 ↗ 实测 FP16 / BF16 / TF32 张量吞吐最高约 2.6× · FP8 最高约 1.9× · 图像 / 视频生成 +14–75% ·…"
       },
-      "purpose_zh": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "purpose_en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "strengths_zh": "Agent Sprite Forge Languages: English 繁體中文 简体中文 日本語 한국어 Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. New…",
-      "strengths_en": "Agent Sprite Forge Languages: English 繁體中文 简体中文 日本語 한국어 Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. New…",
-      "innovations_zh": "…living map to walk through. See how · ▶ Watch the film Quickstart · Playable games · Real pixels · Pixel looks · Hibit style · Prompts · Routes and providers · Pipeline · Maps · Showcase · Tools · Changelog One still → a whole gam…",
-      "innovations_en": "…living map to walk through. See how · ▶ Watch the film Quickstart · Playable games · Real pixels · Pixel looks · Hibit style · Prompts · Routes and providers · Pipeline · Maps · Showcase · Tools · Changelog One still → a whole gam…",
+      "purpose_zh": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "purpose_en": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "strengths_zh": "nv-uefi-unlocker 之 老黄刀法回退器 · 常见问题 FAQ UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧） UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！ UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了 中文 English 你的 GeForce 正以半速跑…",
+      "strengths_en": "nv-uefi-unlocker 之 老黄刀法回退器 · 常见问题 FAQ UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧） UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！ UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了 中文 English 你的 GeForce 正以半速跑…",
+      "innovations_zh": "…作系统，无需刷写 VBIOS；断电后恢复原状。 先看 → 常见问题（USB 文件放置 / 回锁与睡眠 / 雷电与 eGPU / Secure Boot / 安全约束——绝大多数操作问题已有答案；背景概念见 什么是 UEFI / DXE / 链式引导） 观看项目宣传片 ↗ 官方视频：工具概览 ↗ · 完整实操走录 ↗ 实测 FP16 / BF16 / TF32 张量吞吐最高约 2.6× · FP8 最高约 1.9× · 图像 / 视频生成 +14–75% ·…",
+      "innovations_en": "…作系统，无需刷写 VBIOS；断电后恢复原状。 先看 → 常见问题（USB 文件放置 / 回锁与睡眠 / 雷电与 eGPU / Secure Boot / 安全约束——绝大多数操作问题已有答案；背景概念见 什么是 UEFI / DXE / 链式引导） 观看项目宣传片 ↗ 官方视频：工具概览 ↗ · 完整实操走录 ↗ 实测 FP16 / BF16 / TF32 张量吞吐最高约 2.6× · FP8 最高约 1.9× · 图像 / 视频生成 +14–75% ·…",
       "insights_source": "readme-excerpt"
     },
     {
@@ -64,12 +73,12 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "topics": [],
-      "stars": 363848,
-      "stars_delta": 376,
-      "forks": 30773,
-      "forks_delta": 39,
+      "stars": 364549,
+      "stars_delta": 701,
+      "forks": 30830,
+      "forks_delta": 57,
       "html_url": "https://github.com/mattpocock/skills",
-      "snapshot_at": "2027-01-01T07:14:52.057Z",
+      "snapshot_at": "2027-01-01T20:03:27.998Z",
       "purpose": {
         "zh": "Skills for Real Engineers. Straight from my .agents directory.",
         "en": "Skills for Real Engineers. Straight from my .agents directory."
@@ -92,6 +101,183 @@
     },
     {
       "rank": 3,
+      "full_name": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-crawler",
+        "ai-scraping",
+        "ai-search",
+        "crawler",
+        "data-extraction",
+        "html-to-markdown",
+        "llm",
+        "markdown",
+        "scraper",
+        "scraping",
+        "web-crawler",
+        "web-data",
+        "web-data-extraction",
+        "web-scraper",
+        "web-scraping",
+        "web-search",
+        "webscraping"
+      ],
+      "stars": 228163,
+      "stars_delta": 566,
+      "forks": 11914,
+      "forks_delta": 42,
+      "html_url": "https://github.com/firecrawl/firecrawl",
+      "snapshot_at": "2027-01-01T20:03:27.998Z",
+      "purpose": {
+        "zh": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+      },
+      "strengths": {
+        "zh": "--- 🔥 Firecrawl Knowledge infrastructure to make your agents smarter. Firecrawl connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. I…",
+        "en": "--- 🔥 Firecrawl Knowledge infrastructure to make your agents smarter. Firecrawl connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. I…"
+      },
+      "innovations": {
+        "zh": "…tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. - Firecrawl Local. One binary on your own machine…",
+        "en": "…tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. - Firecrawl Local. One binary on your own machine…"
+      },
+      "purpose_zh": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "purpose_en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "strengths_zh": "--- 🔥 Firecrawl Knowledge infrastructure to make your agents smarter. Firecrawl connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. I…",
+      "strengths_en": "--- 🔥 Firecrawl Knowledge infrastructure to make your agents smarter. Firecrawl connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. I…",
+      "innovations_zh": "…tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. - Firecrawl Local. One binary on your own machine…",
+      "innovations_en": "…tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. - Firecrawl Local. One binary on your own machine…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 4,
+      "full_name": "t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "language": "Go",
+      "topics": [
+        "ai-assistant",
+        "docker",
+        "golang",
+        "homelab",
+        "nas",
+        "native",
+        "port-forwarding",
+        "rdp",
+        "self-hosted",
+        "sftp",
+        "ssh",
+        "ssh-client",
+        "terminal",
+        "viva",
+        "vnc",
+        "web-terminal"
+      ],
+      "stars": 6835,
+      "stars_delta": 160,
+      "forks": 622,
+      "forks_delta": 0,
+      "html_url": "https://github.com/t8y2/motty",
+      "snapshot_at": "2027-01-01T20:03:27.998Z",
+      "purpose": {
+        "zh": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "en": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker."
+      },
+      "strengths": {
+        "zh": "English 简体中文 日本語 Русский A real session: the file panel, a shell following a deploy log, and the assistant reading the same terminal. Motty is a desktop SSH client. The terminal, the SFTP panel, port forwards, remote desktops and…",
+        "en": "English 简体中文 日本語 Русский A real session: the file panel, a shell following a deploy log, and the assistant reading the same terminal. Motty is a desktop SSH client. The terminal, the SFTP panel, port forwards, remote desktops and…"
+      },
+      "innovations": {
+        "zh": "…S, a headless server or any machine where you would rather not install a desktop app. The full documentation lives at ; this file covers the project, the packages and how to build it. Sponsors Infistar puts Claude, GPT, Gemini, Gr…",
+        "en": "…S, a headless server or any machine where you would rather not install a desktop app. The full documentation lives at ; this file covers the project, the packages and how to build it. Sponsors Infistar puts Claude, GPT, Gemini, Gr…"
+      },
+      "purpose_zh": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "purpose_en": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "strengths_zh": "English 简体中文 日本語 Русский A real session: the file panel, a shell following a deploy log, and the assistant reading the same terminal. Motty is a desktop SSH client. The terminal, the SFTP panel, port forwards, remote desktops and…",
+      "strengths_en": "English 简体中文 日本語 Русский A real session: the file panel, a shell following a deploy log, and the assistant reading the same terminal. Motty is a desktop SSH client. The terminal, the SFTP panel, port forwards, remote desktops and…",
+      "innovations_zh": "…S, a headless server or any machine where you would rather not install a desktop app. The full documentation lives at ; this file covers the project, the packages and how to build it. Sponsors Infistar puts Claude, GPT, Gemini, Gr…",
+      "innovations_en": "…S, a headless server or any machine where you would rather not install a desktop app. The full documentation lives at ; this file covers the project, the packages and how to build it. Sponsors Infistar puts Claude, GPT, Gemini, Gr…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 5,
+      "full_name": "AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "topics": [
+        "gguf",
+        "llm",
+        "localai",
+        "mlx",
+        "skill",
+        "unsloth"
+      ],
+      "stars": 42398,
+      "stars_delta": 37,
+      "forks": 2809,
+      "forks_delta": 0,
+      "html_url": "https://github.com/AlexsJones/llmfit",
+      "snapshot_at": "2027-01-01T20:03:27.998Z",
+      "purpose": {
+        "zh": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "en": "Hundreds of models & providers. One command to find what runs on your hardware."
+      },
+      "strengths": {
+        "zh": "llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models a…",
+        "en": "llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models a…"
+      },
+      "innovations": {
+        "zh": "…ubernetes), a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, lays one model out as replicas, or packs several different models onto the sam…",
+        "en": "…ubernetes), a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, lays one model out as replicas, or packs several different models onto the sam…"
+      },
+      "purpose_zh": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "purpose_en": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "strengths_zh": "llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models a…",
+      "strengths_en": "llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models a…",
+      "innovations_zh": "…ubernetes), a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, lays one model out as replicas, or packs several different models onto the sam…",
+      "innovations_en": "…ubernetes), a Ray dashboard, or a hand-written cluster.toml. It ranks a model family's vLLM-servable variants against the GPUs that are free right now, lays one model out as replicas, or packs several different models onto the sam…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 6,
+      "full_name": "OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "language": "Python",
+      "topics": [
+        "minicpm",
+        "minicpm-o",
+        "minicpm-v",
+        "multi-modal"
+      ],
+      "stars": 28305,
+      "stars_delta": 166,
+      "forks": 2226,
+      "forks_delta": 11,
+      "html_url": "https://github.com/OpenBMB/MiniCPM-o",
+      "snapshot_at": "2027-01-01T20:03:27.998Z",
+      "purpose": {
+        "zh": "See, listen, and speak while thinking and acting.",
+        "en": "See, listen, and speak while thinking and acting."
+      },
+      "strengths": {
+        "zh": "MiniCPM-o 5.5 &ensp; &ensp; &emsp; MiniCPM-V 4.7 &ensp; &ensp; Blog &ensp;·&ensp; Try It Live &ensp;·&ensp; API &ensp;·&ensp; SKILL &ensp;·&ensp; Desktop APP &ensp;&ensp; 中文 News - 2026-12-29 🔥🔥🔥 We open source MiniCPM-o 5.5. T…",
+        "en": "MiniCPM-o 5.5 &ensp; &ensp; &emsp; MiniCPM-V 4.7 &ensp; &ensp; Blog &ensp;·&ensp; Try It Live &ensp;·&ensp; API &ensp;·&ensp; SKILL &ensp;·&ensp; Desktop APP &ensp;&ensp; 中文 News - 2026-12-29 🔥🔥🔥 We open source MiniCPM-o 5.5. T…"
+      },
+      "innovations": {
+        "zh": "…uplex omni-modal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the Official Platform or follow the API Guide to integrate it into your application. MiniCPM-o 5.5 MiniCPM-o 5.5 is the…",
+        "en": "…uplex omni-modal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the Official Platform or follow the API Guide to integrate it into your application. MiniCPM-o 5.5 MiniCPM-o 5.5 is the…"
+      },
+      "purpose_zh": "See, listen, and speak while thinking and acting.",
+      "purpose_en": "See, listen, and speak while thinking and acting.",
+      "strengths_zh": "MiniCPM-o 5.5 &ensp; &ensp; &emsp; MiniCPM-V 4.7 &ensp; &ensp; Blog &ensp;·&ensp; Try It Live &ensp;·&ensp; API &ensp;·&ensp; SKILL &ensp;·&ensp; Desktop APP &ensp;&ensp; 中文 News - 2026-12-29 🔥🔥🔥 We open source MiniCPM-o 5.5. T…",
+      "strengths_en": "MiniCPM-o 5.5 &ensp; &ensp; &emsp; MiniCPM-V 4.7 &ensp; &ensp; Blog &ensp;·&ensp; Try It Live &ensp;·&ensp; API &ensp;·&ensp; SKILL &ensp;·&ensp; Desktop APP &ensp;&ensp; 中文 News - 2026-12-29 🔥🔥🔥 We open source MiniCPM-o 5.5. T…",
+      "innovations_zh": "…uplex omni-modal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the Official Platform or follow the API Guide to integrate it into your application. MiniCPM-o 5.5 MiniCPM-o 5.5 is the…",
+      "innovations_en": "…uplex omni-modal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the Official Platform or follow the API Guide to integrate it into your application. MiniCPM-o 5.5 MiniCPM-o 5.5 is the…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 7,
       "full_name": "KeygraphHQ/shannon",
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
@@ -117,12 +303,12 @@
         "security-testing",
         "security-tools"
       ],
-      "stars": 56109,
-      "stars_delta": 187,
-      "forks": 6624,
-      "forks_delta": 20,
+      "stars": 56362,
+      "stars_delta": 253,
+      "forks": 6648,
+      "forks_delta": 24,
       "html_url": "https://github.com/KeygraphHQ/shannon",
-      "snapshot_at": "2027-01-01T07:14:52.057Z",
+      "snapshot_at": "2027-01-01T20:03:27.998Z",
       "purpose": {
         "zh": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
         "en": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
@@ -144,58 +330,7 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 4,
-      "full_name": "opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "language": "Python",
-      "topics": [
-        "ai4science",
-        "document-analysis",
-        "docx",
-        "extract-data",
-        "iwork",
-        "layout-analysis",
-        "ocr",
-        "parser",
-        "pdf",
-        "pdf-converter",
-        "pdf-extractor-llm",
-        "pdf-extractor-pretrain",
-        "pdf-extractor-rag",
-        "pdf-parser",
-        "pptx",
-        "python",
-        "wps",
-        "xlsx"
-      ],
-      "stars": 90767,
-      "stars_delta": 317,
-      "forks": 7285,
-      "forks_delta": 19,
-      "html_url": "https://github.com/opendatalab/MinerU",
-      "snapshot_at": "2027-01-01T07:14:52.057Z",
-      "purpose": {
-        "zh": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
-      },
-      "strengths": {
-        "zh": "--- name: mineru description: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read lon…",
-        "en": "--- name: mineru description: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read lon…"
-      },
-      "innovations": {
-        "zh": "…Papers &nbsp; MinerU · MinerU&nbsp;2.5 · MinerU&nbsp;2.5&nbsp;Pro &nbsp;&nbsp;&nbsp;&nbsp; Community &nbsp; Discord · WeChat Overview Turn complex PDFs, images, and office documents into AI-ready Markdown and structured data. Try…",
-        "en": "…Papers &nbsp; MinerU · MinerU&nbsp;2.5 · MinerU&nbsp;2.5&nbsp;Pro &nbsp;&nbsp;&nbsp;&nbsp; Community &nbsp; Discord · WeChat Overview Turn complex PDFs, images, and office documents into AI-ready Markdown and structured data. Try…"
-      },
-      "purpose_zh": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "purpose_en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "strengths_zh": "--- name: mineru description: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read lon…",
-      "strengths_en": "--- name: mineru description: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read lon…",
-      "innovations_zh": "…Papers &nbsp; MinerU · MinerU&nbsp;2.5 · MinerU&nbsp;2.5&nbsp;Pro &nbsp;&nbsp;&nbsp;&nbsp; Community &nbsp; Discord · WeChat Overview Turn complex PDFs, images, and office documents into AI-ready Markdown and structured data. Try…",
-      "innovations_en": "…Papers &nbsp; MinerU · MinerU&nbsp;2.5 · MinerU&nbsp;2.5&nbsp;Pro &nbsp;&nbsp;&nbsp;&nbsp; Community &nbsp; Discord · WeChat Overview Turn complex PDFs, images, and office documents into AI-ready Markdown and structured data. Try…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 5,
+      "rank": 8,
       "full_name": "soxoj/maigret",
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
@@ -221,12 +356,12 @@
         "socmint",
         "username"
       ],
-      "stars": 43133,
-      "stars_delta": 306,
-      "forks": 3586,
-      "forks_delta": 16,
+      "stars": 43593,
+      "stars_delta": 460,
+      "forks": 3623,
+      "forks_delta": 37,
       "html_url": "https://github.com/soxoj/maigret",
-      "snapshot_at": "2027-01-01T07:14:52.057Z",
+      "snapshot_at": "2027-01-01T20:03:27.998Z",
       "purpose": {
         "zh": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
         "en": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
@@ -248,111 +383,177 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 6,
-      "full_name": "firecrawl/firecrawl",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "language": "TypeScript",
+      "rank": 9,
+      "full_name": "google/osv-scanner",
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "language": "Go",
+      "topics": [
+        "osv",
+        "osv-scanner",
+        "osv-schema",
+        "scanner",
+        "security-audit",
+        "security-tools",
+        "vulnerability-scanner"
+      ],
+      "stars": 12554,
+      "stars_delta": 160,
+      "forks": 973,
+      "forks_delta": 0,
+      "html_url": "https://github.com/google/osv-scanner",
+      "snapshot_at": "2027-01-01T20:03:27.998Z",
+      "purpose": {
+        "zh": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+        "en": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev"
+      },
+      "strengths": {
+        "zh": "--- Use OSV-Scanner to find existing vulnerabilities affecting your project's dependencies. OSV-Scanner provides an officially supported frontend to the OSV database and CLI interface to OSV-Scalibr that connects a project’s list…",
+        "en": "--- Use OSV-Scanner to find existing vulnerabilities affecting your project's dependencies. OSV-Scanner provides an officially supported frontend to the OSV database and CLI interface to OSV-Scalibr that connects a project’s list…"
+      },
+      "innovations": {
+        "zh": "…: - Languages: C/C++, Dart, Elixir, Go, Java, Javascript, PHP, Python, R, Ruby, Rust. - Package Managers: npm, pip, yarn, maven, go modules, cargo, gem, composer, nuget and others. - Operating Systems: Detects vulnerabilities in O…",
+        "en": "…: - Languages: C/C++, Dart, Elixir, Go, Java, Javascript, PHP, Python, R, Ruby, Rust. - Package Managers: npm, pip, yarn, maven, go modules, cargo, gem, composer, nuget and others. - Operating Systems: Detects vulnerabilities in O…"
+      },
+      "purpose_zh": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "purpose_en": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "strengths_zh": "--- Use OSV-Scanner to find existing vulnerabilities affecting your project's dependencies. OSV-Scanner provides an officially supported frontend to the OSV database and CLI interface to OSV-Scalibr that connects a project’s list…",
+      "strengths_en": "--- Use OSV-Scanner to find existing vulnerabilities affecting your project's dependencies. OSV-Scanner provides an officially supported frontend to the OSV database and CLI interface to OSV-Scalibr that connects a project’s list…",
+      "innovations_zh": "…: - Languages: C/C++, Dart, Elixir, Go, Java, Javascript, PHP, Python, R, Ruby, Rust. - Package Managers: npm, pip, yarn, maven, go modules, cargo, gem, composer, nuget and others. - Operating Systems: Detects vulnerabilities in O…",
+      "innovations_en": "…: - Languages: C/C++, Dart, Elixir, Go, Java, Javascript, PHP, Python, R, Ruby, Rust. - Package Managers: npm, pip, yarn, maven, go modules, cargo, gem, composer, nuget and others. - Operating Systems: Detects vulnerabilities in O…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 10,
+      "full_name": "LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "topics": [
+        "browser",
+        "browser-engine"
+      ],
+      "stars": 73546,
+      "stars_delta": 168,
+      "forks": 3562,
+      "forks_delta": 0,
+      "html_url": "https://github.com/LadybirdBrowser/ladybird",
+      "snapshot_at": "2027-01-01T20:03:27.998Z",
+      "purpose": {
+        "zh": "Truly independent web browser",
+        "en": "Truly independent web browser"
+      },
+      "strengths": {
+        "zh": "Ladybird Ladybird is a truly independent web browser, using a novel engine based on web standards. [!IMPORTANT] Ladybird is alpha software, so some websites won’t work, and it will crash sometimes. When that happens, tell us! You…",
+        "en": "Ladybird Ladybird is a truly independent web browser, using a novel engine based on web standards. [!IMPORTANT] Ladybird is alpha software, so some websites won’t work, and it will crash sometimes. When that happens, tell us! You…"
+      },
+      "innovations": {
+        "zh": "…We aim to build a complete, usable browser for the modern web. Ladybird uses a multi-process architecture with a main UI process, WebContent renderer processes, and helper processes for tasks such as networking, image decoding, c…",
+        "en": "…We aim to build a complete, usable browser for the modern web. Ladybird uses a multi-process architecture with a main UI process, WebContent renderer processes, and helper processes for tasks such as networking, image decoding, c…"
+      },
+      "purpose_zh": "Truly independent web browser",
+      "purpose_en": "Truly independent web browser",
+      "strengths_zh": "Ladybird Ladybird is a truly independent web browser, using a novel engine based on web standards. [!IMPORTANT] Ladybird is alpha software, so some websites won’t work, and it will crash sometimes. When that happens, tell us! You…",
+      "strengths_en": "Ladybird Ladybird is a truly independent web browser, using a novel engine based on web standards. [!IMPORTANT] Ladybird is alpha software, so some websites won’t work, and it will crash sometimes. When that happens, tell us! You…",
+      "innovations_zh": "…We aim to build a complete, usable browser for the modern web. Ladybird uses a multi-process architecture with a main UI process, WebContent renderer processes, and helper processes for tasks such as networking, image decoding, c…",
+      "innovations_en": "…We aim to build a complete, usable browser for the modern web. Ladybird uses a multi-process architecture with a main UI process, WebContent renderer processes, and helper processes for tasks such as networking, image decoding, c…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 11,
+      "full_name": "unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "image-generation",
+        "llama",
+        "llm",
+        "llms",
+        "openai",
+        "python",
+        "qwen",
+        "reinforcement-learning",
+        "self-hosted",
+        "stable-diffusion",
+        "text-to-speech",
+        "tts",
+        "ui",
+        "unsloth"
+      ],
+      "stars": 86514,
+      "stars_delta": 244,
+      "forks": 8121,
+      "forks_delta": 0,
+      "html_url": "https://github.com/unslothai/unsloth",
+      "snapshot_at": "2027-01-01T20:03:27.998Z",
+      "purpose": {
+        "zh": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+        "en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
+      },
+      "strengths": {
+        "zh": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…",
+        "en": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…"
+      },
+      "innovations": {
+        "zh": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…",
+        "en": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…"
+      },
+      "purpose_zh": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "purpose_en": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "strengths_zh": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…",
+      "strengths_en": "Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Dow…",
+      "innovations_zh": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…",
+      "innovations_en": "…fer to install manually: macOS, Linux, WSL: Windows: Docker: The Unsloth Docker image unsloth/unsloth is available on Docker. Read guide. Homebrew: Winget (Windows): If endpoint protection blocks irm ... iex on a managed PC, use w…",
+      "insights_source": "readme-excerpt"
+    },
+    {
+      "rank": 12,
+      "full_name": "huggingface/speech-to-speech",
+      "description": "Build voice agents with open-source models",
+      "language": "Python",
       "topics": [
         "ai",
-        "ai-agents",
-        "ai-crawler",
-        "ai-scraping",
-        "ai-search",
-        "crawler",
-        "data-extraction",
-        "html-to-markdown",
-        "llm",
-        "markdown",
-        "scraper",
-        "scraping",
-        "web-crawler",
-        "web-data",
-        "web-data-extraction",
-        "web-scraper",
-        "web-scraping",
-        "web-search",
-        "webscraping"
+        "assistant",
+        "language-model",
+        "machine-learning",
+        "python",
+        "speech",
+        "speech-synthesis",
+        "speech-to-text",
+        "speech-translation"
       ],
-      "stars": 227597,
-      "stars_delta": 364,
-      "forks": 11872,
-      "forks_delta": 26,
-      "html_url": "https://github.com/firecrawl/firecrawl",
-      "snapshot_at": "2027-01-01T07:14:52.057Z",
+      "stars": 14653,
+      "stars_delta": 225,
+      "forks": 1803,
+      "forks_delta": 0,
+      "html_url": "https://github.com/huggingface/speech-to-speech",
+      "snapshot_at": "2027-01-01T20:03:27.998Z",
       "purpose": {
-        "zh": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+        "zh": "Build voice agents with open-source models",
+        "en": "Build voice agents with open-source models"
       },
       "strengths": {
-        "zh": "--- 🔥 Firecrawl Knowledge infrastructure to make your agents smarter. Firecrawl connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. I…",
-        "en": "--- 🔥 Firecrawl Knowledge infrastructure to make your agents smarter. Firecrawl connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. I…"
+        "zh": "&nbsp; Speech To Speech: Build voice agents with open-source models A low-latency voice agent built from open models that runs entirely on your computer. One command starts a conversation: no API key, no cloud service. The default…",
+        "en": "&nbsp; Speech To Speech: Build voice agents with open-source models A low-latency voice agent built from open models that runs entirely on your computer. One command starts a conversation: no API key, no cloud service. The default…"
       },
       "innovations": {
-        "zh": "…tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. - Firecrawl Local. One binary on your own machine…",
-        "en": "…tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. - Firecrawl Local. One binary on your own machine…"
+        "zh": "…o apps built for OpenAI's Realtime API can point at your own machine instead. This pipeline runs in production as the conversation backend for thousands of Reachy Mini robots. Quickstart Use CPython 3.11–3.14 (3.11 recommended): T…",
+        "en": "…o apps built for OpenAI's Realtime API can point at your own machine instead. This pipeline runs in production as the conversation backend for thousands of Reachy Mini robots. Quickstart Use CPython 3.11–3.14 (3.11 recommended): T…"
       },
-      "purpose_zh": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "purpose_en": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "strengths_zh": "--- 🔥 Firecrawl Knowledge infrastructure to make your agents smarter. Firecrawl connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. I…",
-      "strengths_en": "--- 🔥 Firecrawl Knowledge infrastructure to make your agents smarter. Firecrawl connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. I…",
-      "innovations_zh": "…tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. - Firecrawl Local. One binary on your own machine…",
-      "innovations_en": "…tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. - Firecrawl Local. One binary on your own machine…",
+      "purpose_zh": "Build voice agents with open-source models",
+      "purpose_en": "Build voice agents with open-source models",
+      "strengths_zh": "&nbsp; Speech To Speech: Build voice agents with open-source models A low-latency voice agent built from open models that runs entirely on your computer. One command starts a conversation: no API key, no cloud service. The default…",
+      "strengths_en": "&nbsp; Speech To Speech: Build voice agents with open-source models A low-latency voice agent built from open models that runs entirely on your computer. One command starts a conversation: no API key, no cloud service. The default…",
+      "innovations_zh": "…o apps built for OpenAI's Realtime API can point at your own machine instead. This pipeline runs in production as the conversation backend for thousands of Reachy Mini robots. Quickstart Use CPython 3.11–3.14 (3.11 recommended): T…",
+      "innovations_en": "…o apps built for OpenAI's Realtime API can point at your own machine instead. This pipeline runs in production as the conversation backend for thousands of Reachy Mini robots. Quickstart Use CPython 3.11–3.14 (3.11 recommended): T…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 7,
-      "full_name": "shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "language": "TypeScript",
-      "topics": [
-        "3d",
-        "agent-skills",
-        "ai-agents",
-        "ai-video",
-        "bevy",
-        "claude-code",
-        "game-engine",
-        "gpu",
-        "linux",
-        "macos",
-        "motion-design",
-        "motion-graphics",
-        "react",
-        "rust",
-        "typescript",
-        "video-editing",
-        "video-rendering",
-        "wgpu",
-        "windows"
-      ],
-      "stars": 9856,
-      "stars_delta": 488,
-      "forks": 703,
-      "forks_delta": 22,
-      "html_url": "https://github.com/shinyobjectz/raea",
-      "snapshot_at": "2027-01-01T07:14:52.057Z",
-      "purpose": {
-        "zh": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-        "en": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows."
-      },
-      "strengths": {
-        "zh": "Install · Website · Guide · Benchmark · Releases Render Anything makes videos, ads, motion graphics and games on your own computer. Your AI agent does the editing, and you say what to change. The engine and its command are called…",
-        "en": "Install · Website · Guide · Benchmark · Releases Render Anything makes videos, ads, motion graphics and games on your own computer. Your AI agent does the editing, and you say what to change. The engine and its command are called…"
-      },
-      "innovations": {
-        "zh": "…l: It's free and needs no account. Claude Code, Codex and other agents that can run a command learn how to use it from the skill that comes with it. Then ask for something: Cut these clips into a 15-second ad with captions. Try th…",
-        "en": "…l: It's free and needs no account. Claude Code, Codex and other agents that can run a command learn how to use it from the skill that comes with it. Then ask for something: Cut these clips into a 15-second ad with captions. Try th…"
-      },
-      "purpose_zh": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "purpose_en": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "strengths_zh": "Install · Website · Guide · Benchmark · Releases Render Anything makes videos, ads, motion graphics and games on your own computer. Your AI agent does the editing, and you say what to change. The engine and its command are called…",
-      "strengths_en": "Install · Website · Guide · Benchmark · Releases Render Anything makes videos, ads, motion graphics and games on your own computer. Your AI agent does the editing, and you say what to change. The engine and its command are called…",
-      "innovations_zh": "…l: It's free and needs no account. Claude Code, Codex and other agents that can run a command learn how to use it from the skill that comes with it. Then ask for something: Cut these clips into a 15-second ad with captions. Try th…",
-      "innovations_en": "…l: It's free and needs no account. Claude Code, Codex and other agents that can run a command learn how to use it from the skill that comes with it. Then ask for something: Cut these clips into a 15-second ad with captions. Try th…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 8,
+      "rank": 13,
       "full_name": "hatchet-dev/hatchet",
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "language": "Go",
@@ -371,12 +572,12 @@
         "typescript",
         "workflow-engine"
       ],
-      "stars": 8846,
-      "stars_delta": 145,
-      "forks": 603,
-      "forks_delta": 9,
+      "stars": 9068,
+      "stars_delta": 222,
+      "forks": 616,
+      "forks_delta": 13,
       "html_url": "https://github.com/hatchet-dev/hatchet",
-      "snapshot_at": "2027-01-01T07:14:52.057Z",
+      "snapshot_at": "2027-01-01T20:03:27.998Z",
       "purpose": {
         "zh": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
         "en": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
@@ -398,142 +599,105 @@
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 9,
-      "full_name": "bytedance/deer-flow",
-      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "rank": 14,
+      "full_name": "NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
       "language": "Python",
       "topics": [
-        "agent",
-        "agentic",
-        "agentic-framework",
-        "agentic-workflow",
-        "ai",
+        "agent-evaluation",
+        "agent-plugins",
+        "agent-security",
+        "agent-skills",
+        "agentic-ai",
         "ai-agents",
-        "deep-research",
+        "benchmark",
+        "ci-templates",
+        "claude-code",
+        "codex",
+        "evaluation",
+        "github-actions",
+        "harbor-framework",
         "harness",
-        "langchain",
-        "langgraph",
-        "langmanus",
-        "llm",
-        "multi-agent",
-        "nodejs",
-        "podcast",
-        "python",
-        "superagent",
-        "typescript"
+        "plugin",
+        "plugin-evaluation",
+        "security-scanner",
+        "skill-evaluation",
+        "skill-evaluator",
+        "skills"
       ],
-      "stars": 88424,
-      "stars_delta": 230,
-      "forks": 12668,
-      "forks_delta": 29,
-      "html_url": "https://github.com/bytedance/deer-flow",
-      "snapshot_at": "2027-01-01T07:14:52.057Z",
+      "stars": 5714,
+      "stars_delta": 153,
+      "forks": 506,
+      "forks_delta": 0,
+      "html_url": "https://github.com/NVIDIA/SkillEvaluator",
+      "snapshot_at": "2027-01-01T20:03:27.998Z",
       "purpose": {
-        "zh": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-        "en": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours."
+        "zh": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+        "en": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository."
       },
       "strengths": {
-        "zh": "English 中文 日本語 Français Русский Português 한국어 On February 28th, 2026, DeerFlow claimed the 🏆 #1 spot on GitHub Trending following the launch of version 2. Thanks a million to our incredible community — you made this happen! 💪🔥…",
-        "en": "English 中文 日本語 Français Русский Português 한국어 On February 28th, 2026, DeerFlow claimed the 🏆 #1 spot on GitHub Trending following the launch of version 2. Thanks a million to our incredible community — you made this happen! 💪🔥…"
+        "zh": "Evaluate and improve AI agent skills and plugins: quality, security, overlap, compatibility, and real impact across agents 📺 Livestream: Ask the Experts: Evaluating Agent Skills SkillEvaluator checks AI agent skills and plugins,…",
+        "en": "Evaluate and improve AI agent skills and plugins: quality, security, overlap, compatibility, and real impact across agents 📺 Livestream: Ask the Experts: Evaluating Agent Skills SkillEvaluator checks AI agent skills and plugins,…"
       },
       "innovations": {
-        "zh": "…powered by extensible skills. https://github.com/user-attachments/assets/a8bcadc4-e040-4cf2-8fda-dd768b999c18 [!NOTE] DeerFlow 2.0 is a ground-up rewrite. It shares no code with v1. If you're looking for the original Deep Research…",
-        "en": "…powered by extensible skills. https://github.com/user-attachments/assets/a8bcadc4-e040-4cf2-8fda-dd768b999c18 [!NOTE] DeerFlow 2.0 is a ground-up rewrite. It shares no code with v1. If you're looking for the original Deep Research…"
+        "zh": "…checks before merge without maintaining evaluation code. Agent skills are folders of instructions and supporting files defined by the Agent Skills specification. SkillEvaluator is part of the NVIDIA Verified Skills pipeline. Skil…",
+        "en": "…checks before merge without maintaining evaluation code. Agent skills are folders of instructions and supporting files defined by the Agent Skills specification. SkillEvaluator is part of the NVIDIA Verified Skills pipeline. Skil…"
       },
-      "purpose_zh": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "purpose_en": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "strengths_zh": "English 中文 日本語 Français Русский Português 한국어 On February 28th, 2026, DeerFlow claimed the 🏆 #1 spot on GitHub Trending following the launch of version 2. Thanks a million to our incredible community — you made this happen! 💪🔥…",
-      "strengths_en": "English 中文 日本語 Français Русский Português 한국어 On February 28th, 2026, DeerFlow claimed the 🏆 #1 spot on GitHub Trending following the launch of version 2. Thanks a million to our incredible community — you made this happen! 💪🔥…",
-      "innovations_zh": "…powered by extensible skills. https://github.com/user-attachments/assets/a8bcadc4-e040-4cf2-8fda-dd768b999c18 [!NOTE] DeerFlow 2.0 is a ground-up rewrite. It shares no code with v1. If you're looking for the original Deep Research…",
-      "innovations_en": "…powered by extensible skills. https://github.com/user-attachments/assets/a8bcadc4-e040-4cf2-8fda-dd768b999c18 [!NOTE] DeerFlow 2.0 is a ground-up rewrite. It shares no code with v1. If you're looking for the original Deep Research…",
+      "purpose_zh": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "purpose_en": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "strengths_zh": "Evaluate and improve AI agent skills and plugins: quality, security, overlap, compatibility, and real impact across agents 📺 Livestream: Ask the Experts: Evaluating Agent Skills SkillEvaluator checks AI agent skills and plugins,…",
+      "strengths_en": "Evaluate and improve AI agent skills and plugins: quality, security, overlap, compatibility, and real impact across agents 📺 Livestream: Ask the Experts: Evaluating Agent Skills SkillEvaluator checks AI agent skills and plugins,…",
+      "innovations_zh": "…checks before merge without maintaining evaluation code. Agent skills are folders of instructions and supporting files defined by the Agent Skills specification. SkillEvaluator is part of the NVIDIA Verified Skills pipeline. Skil…",
+      "innovations_en": "…checks before merge without maintaining evaluation code. Agent skills are folders of instructions and supporting files defined by the Agent Skills specification. SkillEvaluator is part of the NVIDIA Verified Skills pipeline. Skil…",
       "insights_source": "readme-excerpt"
     },
     {
-      "rank": 10,
-      "full_name": "physicsdolphin/nv-uefi-unlocker",
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "language": "Rust",
+      "rank": 15,
+      "full_name": "DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "language": "JavaScript",
       "topics": [
-        "ad10x",
-        "ada",
-        "ampere",
-        "ga10x",
-        "gpc",
-        "gpu-unlock",
-        "linux",
-        "nv-uefi-unlocker",
-        "nvidia-gpu",
-        "rebar",
-        "tensor",
-        "tpc",
-        "tu10x",
-        "tu11x",
-        "turing",
-        "uefi",
-        "uefi-boot",
-        "windows"
+        "3d",
+        "animations",
+        "component-library",
+        "components",
+        "components-library",
+        "components-react",
+        "css-animations",
+        "javascript",
+        "react",
+        "react-components",
+        "reactjs",
+        "tailwind",
+        "tailwindcss",
+        "ui-components",
+        "ui-library",
+        "web"
       ],
-      "stars": 8106,
-      "stars_delta": 533,
-      "forks": 567,
-      "forks_delta": 27,
-      "html_url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "snapshot_at": "2027-01-01T07:14:52.057Z",
+      "stars": 56498,
+      "stars_delta": 374,
+      "forks": 2950,
+      "forks_delta": 0,
+      "html_url": "https://github.com/DavidHDev/react-bits",
+      "snapshot_at": "2027-01-01T20:03:27.998Z",
       "purpose": {
-        "zh": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-        "en": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series."
+        "zh": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+        "en": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents."
       },
       "strengths": {
-        "zh": "nv-uefi-unlocker 之 老黄刀法回退器 · 常见问题 FAQ UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧） UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！ UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了 中文 English 你的 GeForce 正以半速跑…",
-        "en": "nv-uefi-unlocker 之 老黄刀法回退器 · 常见问题 FAQ UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧） UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！ UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了 中文 English 你的 GeForce 正以半速跑…"
+        "zh": "Animated React components for websites people remember. 220+ free animated components and backgrounds for React. Tune them yourself, or hand them to your agent. Documentation · Installation · MCP · Tools · Pro What's inside Every…",
+        "en": "Animated React components for websites people remember. 220+ free animated components and backgrounds for React. Tune them yourself, or hand them to your agent. Documentation · Installation · MCP · Tools · Pro What's inside Every…"
       },
       "innovations": {
-        "zh": "…作系统，无需刷写 VBIOS；断电后恢复原状。 先看 → 常见问题（USB 文件放置 / 回锁与睡眠 / 雷电与 eGPU / Secure Boot / 安全约束——绝大多数操作问题已有答案；背景概念见 什么是 UEFI / DXE / 链式引导） 观看项目宣传片 ↗ 官方视频：工具概览 ↗ · 完整实操走录 ↗ 实测 FP16 / BF16 / TF32 张量吞吐最高约 2.6× · FP8 最高约 1.9× · 图像 / 视频生成 +14–75% ·…",
-        "en": "…作系统，无需刷写 VBIOS；断电后恢复原状。 先看 → 常见问题（USB 文件放置 / 回锁与睡眠 / 雷电与 eGPU / Secure Boot / 安全约束——绝大多数操作问题已有答案；背景概念见 什么是 UEFI / DXE / 链式引导） 观看项目宣传片 ↗ 官方视频：工具概览 ↗ · 完整实操走录 ↗ 实测 FP16 / BF16 / TF32 张量吞吐最高约 2.6× · FP8 最高约 1.9× · 图像 / 视频生成 +14–75% ·…"
+        "zh": "…------------------------------------------- ----: ----------------------------------------------------------------- Text Animations 33 Split text, typewriters, rotating words and scroll reveals Animations 39 Cursor effects, hover…",
+        "en": "…------------------------------------------- ----: ----------------------------------------------------------------- Text Animations 33 Split text, typewriters, rotating words and scroll reveals Animations 39 Cursor effects, hover…"
       },
-      "purpose_zh": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "purpose_en": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "strengths_zh": "nv-uefi-unlocker 之 老黄刀法回退器 · 常见问题 FAQ UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧） UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！ UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了 中文 English 你的 GeForce 正以半速跑…",
-      "strengths_en": "nv-uefi-unlocker 之 老黄刀法回退器 · 常见问题 FAQ UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧） UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！ UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了 中文 English 你的 GeForce 正以半速跑…",
-      "innovations_zh": "…作系统，无需刷写 VBIOS；断电后恢复原状。 先看 → 常见问题（USB 文件放置 / 回锁与睡眠 / 雷电与 eGPU / Secure Boot / 安全约束——绝大多数操作问题已有答案；背景概念见 什么是 UEFI / DXE / 链式引导） 观看项目宣传片 ↗ 官方视频：工具概览 ↗ · 完整实操走录 ↗ 实测 FP16 / BF16 / TF32 张量吞吐最高约 2.6× · FP8 最高约 1.9× · 图像 / 视频生成 +14–75% ·…",
-      "innovations_en": "…作系统，无需刷写 VBIOS；断电后恢复原状。 先看 → 常见问题（USB 文件放置 / 回锁与睡眠 / 雷电与 eGPU / Secure Boot / 安全约束——绝大多数操作问题已有答案；背景概念见 什么是 UEFI / DXE / 链式引导） 观看项目宣传片 ↗ 官方视频：工具概览 ↗ · 完整实操走录 ↗ 实测 FP16 / BF16 / TF32 张量吞吐最高约 2.6× · FP8 最高约 1.9× · 图像 / 视频生成 +14–75% ·…",
-      "insights_source": "readme-excerpt"
-    },
-    {
-      "rank": 11,
-      "full_name": "OpenBMB/MiniCPM-o",
-      "description": "See, listen, and speak while thinking and acting.",
-      "language": "Python",
-      "topics": [
-        "minicpm",
-        "minicpm-o",
-        "minicpm-v",
-        "multi-modal"
-      ],
-      "stars": 28139,
-      "stars_delta": 154,
-      "forks": 2215,
-      "forks_delta": 14,
-      "html_url": "https://github.com/OpenBMB/MiniCPM-o",
-      "snapshot_at": "2027-01-01T07:14:52.057Z",
-      "purpose": {
-        "zh": "See, listen, and speak while thinking and acting.",
-        "en": "See, listen, and speak while thinking and acting."
-      },
-      "strengths": {
-        "zh": "MiniCPM-o 5.5 &ensp; &ensp; &emsp; MiniCPM-V 4.7 &ensp; &ensp; Blog &ensp;·&ensp; Try It Live &ensp;·&ensp; API &ensp;·&ensp; SKILL &ensp;·&ensp; Desktop APP &ensp;&ensp; 中文 News - 2026-12-29 🔥🔥🔥 We open source MiniCPM-o 5.5. T…",
-        "en": "MiniCPM-o 5.5 &ensp; &ensp; &emsp; MiniCPM-V 4.7 &ensp; &ensp; Blog &ensp;·&ensp; Try It Live &ensp;·&ensp; API &ensp;·&ensp; SKILL &ensp;·&ensp; Desktop APP &ensp;&ensp; 中文 News - 2026-12-29 🔥🔥🔥 We open source MiniCPM-o 5.5. T…"
-      },
-      "innovations": {
-        "zh": "…uplex omni-modal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the Official Platform or follow the API Guide to integrate it into your application. MiniCPM-o 5.5 MiniCPM-o 5.5 is the…",
-        "en": "…uplex omni-modal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the Official Platform or follow the API Guide to integrate it into your application. MiniCPM-o 5.5 MiniCPM-o 5.5 is the…"
-      },
-      "purpose_zh": "See, listen, and speak while thinking and acting.",
-      "purpose_en": "See, listen, and speak while thinking and acting.",
-      "strengths_zh": "MiniCPM-o 5.5 &ensp; &ensp; &emsp; MiniCPM-V 4.7 &ensp; &ensp; Blog &ensp;·&ensp; Try It Live &ensp;·&ensp; API &ensp;·&ensp; SKILL &ensp;·&ensp; Desktop APP &ensp;&ensp; 中文 News - 2026-12-29 🔥🔥🔥 We open source MiniCPM-o 5.5. T…",
-      "strengths_en": "MiniCPM-o 5.5 &ensp; &ensp; &emsp; MiniCPM-V 4.7 &ensp; &ensp; Blog &ensp;·&ensp; Try It Live &ensp;·&ensp; API &ensp;·&ensp; SKILL &ensp;·&ensp; Desktop APP &ensp;&ensp; 中文 News - 2026-12-29 🔥🔥🔥 We open source MiniCPM-o 5.5. T…",
-      "innovations_zh": "…uplex omni-modal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the Official Platform or follow the API Guide to integrate it into your application. MiniCPM-o 5.5 MiniCPM-o 5.5 is the…",
-      "innovations_en": "…uplex omni-modal agent model that can listen, watch and speak while thinking and acting. Try MiniCPM-o 5.5 on the Official Platform or follow the API Guide to integrate it into your application. MiniCPM-o 5.5 MiniCPM-o 5.5 is the…",
+      "purpose_zh": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "purpose_en": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "strengths_zh": "Animated React components for websites people remember. 220+ free animated components and backgrounds for React. Tune them yourself, or hand them to your agent. Documentation · Installation · MCP · Tools · Pro What's inside Every…",
+      "strengths_en": "Animated React components for websites people remember. 220+ free animated components and backgrounds for React. Tune them yourself, or hand them to your agent. Documentation · Installation · MCP · Tools · Pro What's inside Every…",
+      "innovations_zh": "…------------------------------------------- ----: ----------------------------------------------------------------- Text Animations 33 Split text, typewriters, rotating words and scroll reveals Animations 39 Cursor effects, hover…",
+      "innovations_en": "…------------------------------------------- ----: ----------------------------------------------------------------- Text Animations 33 Split text, typewriters, rotating words and scroll reveals Animations 39 Cursor effects, hover…",
       "insights_source": "readme-excerpt"
     }
   ]
